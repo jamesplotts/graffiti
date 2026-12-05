@@ -1,0 +1,15 @@
+{
+  "identifier": "jamesplotts/graffiti",
+  "version": "__VERSION__",
+  "name": "Graffiti",
+  "author": "jamesplotts",
+  "description": "155 railcar graffiti overlays (46 full-car-length ground-reach end-to-ends, 19 full-height wholecar murals, wildstyle burners, chrome throw-ups, house-paint rollers, characters, hobo chalk monikers, tags, slogans, stencils, and buffed patches) projected over any livery on every car in the game — with both manual and automatic modes.",
+  "assemblies": [
+    "Graffiti.dll"
+  ],
+  "dependencies": {
+    "required": [
+      "rr/game >=0.6.0"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+bin/
+obj/
+Paths.user
+*.user
+.vs/
+.vscode/
+.venv/
+__pycache__/
+reference/

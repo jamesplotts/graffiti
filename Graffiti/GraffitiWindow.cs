@@ -1,0 +1,445 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Model;
+using UI.Builder;
+using UI.Windows;
+using UnityEngine;
+
+namespace Graffiti
+{
+    // Resizable graffiti picker & world Auto/Manual settings window.
+    // Opened from the car's Customize window or Car Inspector tab.
+    internal sealed class GraffitiWindow : BuilderWindowBase
+    {
+        private static GraffitiWindow _shared;
+        private static Car _car;
+        private static int _activeTab; // 0 = This Car, 1 = Auto & World Settings
+        private static string _rightCat = "All";
+        private static string _leftCat = "All";
+
+        private static readonly string[] ZoneLabels = { "Auto", "Full Side", "Center", "Left Panel", "Right Panel" };
+        private static readonly string[] WeatherLabels = { "Fresh Paint", "Realistic Mix", "Weathered / Faded" };
+
+        public override string Identifier => "jamesplotts.graffiti";
+
+        protected override string Title => _car != null ? "Graffiti: " + _car.DisplayName : "Graffiti";
+
+        public override WindowConfig Config =>
+            WindowConfig.Resizable(new Vector2Int(500, 680), new Vector2Int(380, 420), Window.Position.UpperRight);
+
+        public static void Show(Car car, int tab = 0)
+        {
+            if (_shared == null)
+            {
+                WindowManager manager = WindowManager.Shared;
+                if (manager == null)
+                    return;
+                _shared = manager.CreateWindowWithComponent<GraffitiWindow>();
+            }
+            _car = car;
+            _activeTab = tab;
+            _shared.Show();
+            _shared.RebuildPanel();
+        }
+
+        public static void CloseIfOpen()
+        {
+            if (_shared != null && _shared.Window.IsShown)
+                _shared.Window.CloseWindow();
+        }
+
+        public static void RefreshIfShowing(Car car)
+        {
+            if (_shared != null && _shared.Window.IsShown && (_car == car || car == null))
+                _shared.RebuildPanel();
+        }
+
+        protected override void BuildContent(UIPanelBuilder builder)
+        {
+            // Top tab strip: This Car vs Auto & World Settings
+            builder.HStack(tabs =>
+            {
+                tabs.AddButtonSelectable("This Car", _activeTab == 0, () => { _activeTab = 0; builder.Rebuild(); });
+                tabs.AddButtonSelectable("Auto / Manual Settings", _activeTab == 1, () => { _activeTab = 1; builder.Rebuild(); });
+            });
+            builder.Spacer(6f);
+
+            builder.VScrollView(scroll =>
+            {
+                if (_activeTab == 0)
+                    BuildCarTab(scroll, builder);
+                else
+                    BuildSettingsTab(scroll, builder);
+            });
+        }
+
+        private static void BuildCarTab(UIPanelBuilder scroll, UIPanelBuilder root)
+        {
+            Car car = _car;
+            if (car == null)
+            {
+                scroll.AddLabelEmptyState("Select any car and click Graffiti from its Car tab or Customize window.");
+                return;
+            }
+
+            var state = new CarGraffitiState(car);
+            bool canWrite = state.AuthorizedToWrite;
+
+            scroll.AddField("Status", state.Summary());
+            scroll.AddLabel("<size=85%>Overlays sit on top of the car's existing livery without changing its paint scheme or colors.</size>");
+            scroll.Spacer(4f);
+
+            // Quick car actions
+            scroll.ButtonStrip(strip =>
+            {
+                strip.AddButtonCompact("Randomize Both", () =>
+                {
+                    new CarGraffitiState(car).Randomize(rightSide: true, leftSide: true);
+                    root.Rebuild();
+                });
+                strip.AddButtonCompact("Clean Car", () =>
+                {
+                    new CarGraffitiState(car).SetClean();
+                    root.Rebuild();
+                });
+                if (!string.IsNullOrEmpty(state.ModeOverride))
+                {
+                    strip.AddButtonCompact("Follow Auto/Manual", () =>
+                    {
+                        new CarGraffitiState(car).ResetToAuto();
+                        root.Rebuild();
+                    });
+                }
+            });
+
+            // Coupled consist actions
+            scroll.ButtonStrip(strip =>
+            {
+                strip.AddButtonCompact("Tag Coupled Consist", () =>
+                {
+                    foreach (Car c in car.EnumerateCoupled())
+                    {
+                        if (c != null)
+                            new CarGraffitiState(c).Randomize(rightSide: true, leftSide: true);
+                    }
+                    root.Rebuild();
+                });
+                strip.AddButtonCompact("Clean Coupled Consist", () =>
+                {
+                    foreach (Car c in car.EnumerateCoupled())
+                    {
+                        if (c != null)
+                            new CarGraffitiState(c).SetClean();
+                    }
+                    root.Rebuild();
+                });
+            });
+
+            scroll.Spacer(4f);
+
+            // Resolve what's currently displayed on each side so editing from Auto starts with what you see!
+            state.Resolve(out SideSpec rightSpec, out SideSpec leftSpec);
+
+            scroll.AddSection("Right Side (+X)", sec =>
+                BuildSideSection(sec, root, car, isRight: true, rightSpec, leftSpec, ref _rightCat, canWrite));
+
+            scroll.AddSection("Left Side (-X)", sec =>
+                BuildSideSection(sec, root, car, isRight: false, leftSpec, rightSpec, ref _leftCat, canWrite));
+        }
+
+        private static void BuildSideSection(
+            UIPanelBuilder sec,
+            UIPanelBuilder root,
+            Car car,
+            bool isRight,
+            SideSpec current,
+            SideSpec other,
+            ref string categoryFilter,
+            bool canWrite)
+        {
+            string localCat = categoryFilter;
+            var catOptions = new List<string> { "All" };
+            catOptions.AddRange(GraffitiCatalog.CategoryOrder);
+            int catIdx = Math.Max(0, catOptions.FindIndex(c => string.Equals(c, localCat, StringComparison.OrdinalIgnoreCase)));
+
+            sec.AddField("Filter Style", sec.AddDropdown(catOptions, catIdx, idx =>
+            {
+                string chosen = catOptions[Mathf.Clamp(idx, 0, catOptions.Count - 1)];
+                if (isRight) _rightCat = chosen;
+                else _leftCat = chosen;
+                root.Rebuild();
+            }));
+
+            List<GraffitiEntry> filtered = GraffitiCatalog.ForCategory(localCat);
+            var primaryIds = new List<string> { "" };
+            var primaryLabels = new List<string> { "(None)" };
+            foreach (GraffitiEntry e in filtered)
+            {
+                primaryIds.Add(e.Id);
+                primaryLabels.Add(localCat == "All" ? $"[{e.Category}] {e.Name}" : e.Name);
+            }
+            // Keep currently selected piece visible in the dropdown even if another category filter is active
+            if (!string.IsNullOrEmpty(current.PrimaryId) && !primaryIds.Contains(current.PrimaryId))
+            {
+                GraffitiEntry curEntry = GraffitiCatalog.Find(current.PrimaryId);
+                primaryIds.Insert(1, current.PrimaryId);
+                primaryLabels.Insert(1, curEntry != null ? $"[{curEntry.Category}] {curEntry.Name}" : current.PrimaryId);
+            }
+            int pIdx = Math.Max(0, primaryIds.IndexOf(current.PrimaryId ?? ""));
+
+            sec.AddField("Main Piece", sec.AddDropdown(primaryLabels, pIdx, idx =>
+            {
+                if (!canWrite) return;
+                string id = primaryIds[Mathf.Clamp(idx, 0, primaryIds.Count - 1)];
+                ApplyManualSide(car, isRight, current, other, primaryId: id);
+                root.Rebuild();
+            }));
+
+            // Fast < / > cycling & single-side randomizer so players can browse all 100 overlays live!
+            sec.ButtonStrip(strip =>
+            {
+                strip.AddButtonCompact("< Prev", () =>
+                {
+                    if (!canWrite || primaryIds.Count <= 1) return;
+                    int next = pIdx <= 1 ? primaryIds.Count - 1 : pIdx - 1;
+                    ApplyManualSide(car, isRight, current, other, primaryId: primaryIds[next]);
+                    root.Rebuild();
+                });
+                strip.AddButtonCompact("Next >", () =>
+                {
+                    if (!canWrite || primaryIds.Count <= 1) return;
+                    int next = pIdx + 1 >= primaryIds.Count ? 1 : pIdx + 1;
+                    ApplyManualSide(car, isRight, current, other, primaryId: primaryIds[next]);
+                    root.Rebuild();
+                });
+                strip.AddButtonCompact("Random Side", () =>
+                {
+                    if (!canWrite) return;
+                    var st = new CarGraffitiState(car);
+                    // Preserve the other side before randomizing this side
+                    EnsureManualPreserving(st, isRight ? current : other, isRight ? other : current);
+                    st.Randomize(rightSide: isRight, leftSide: !isRight);
+                    root.Rebuild();
+                });
+                if (isRight)
+                {
+                    strip.AddButtonCompact("Copy to Left", () =>
+                    {
+                        if (!canWrite) return;
+                        new CarGraffitiState(car).MirrorRightToLeft();
+                        root.Rebuild();
+                    });
+                }
+            });
+
+            // Secondary Accent / Hobo Moniker / Tag slot
+            var accentIds = new List<string> { "" };
+            var accentLabels = new List<string> { "(None)" };
+            // Put Monikers, Tags & Slogans, Characters, and Stencils first for quick access!
+            var accentOrdered = GraffitiCatalog.All
+                .OrderBy(e => e.Role == "accent" ? 0 : e.Role == "both" ? 1 : 2)
+                .ThenBy(e => e.Category)
+                .ThenBy(e => e.Name);
+            foreach (GraffitiEntry e in accentOrdered)
+            {
+                if (e.Role == "wholecar" || e.Role == "end2end")
+                    continue;
+                accentIds.Add(e.Id);
+                accentLabels.Add($"[{e.Category}] {e.Name}");
+            }
+            int aIdx = Math.Max(0, accentIds.IndexOf(current.AccentId ?? ""));
+
+            sec.AddField("Accent / Moniker", sec.AddDropdown(accentLabels, aIdx, idx =>
+            {
+                if (!canWrite) return;
+                string id = accentIds[Mathf.Clamp(idx, 0, accentIds.Count - 1)];
+                ApplyManualSide(car, isRight, current, other, accentId: id);
+                root.Rebuild();
+            }));
+
+            // Placement Zone
+            sec.AddField("Placement", sec.AddDropdown(ZoneLabels.ToList(), (int)current.Zone, idx =>
+            {
+                if (!canWrite) return;
+                ApplyManualSide(car, isRight, current, other, zone: (PlacementZone)Mathf.Clamp(idx, 0, ZoneLabels.Length - 1));
+                root.Rebuild();
+            }));
+
+            // Vertical Reach / Height slider (0 = Auto Ground-Reach, or 40%..100% of car side height)
+            float curReach = current.Reach;
+            sec.AddField("Reach / Height", sec.AddSlider(
+                () => curReach <= 0.1f ? 0.62f : curReach,
+                () => curReach <= 0.1f ? "Auto (Ground Reach)" : $"{Mathf.RoundToInt(curReach * 100f)}%",
+                val =>
+                {
+                    if (!canWrite) return;
+                    curReach = val;
+                    ApplyManualSide(car, isRight, current, other, reach: val);
+                },
+                0.38f, 1.0f, wholeNumbers: false));
+
+            // Freshness / Opacity Slider
+            float curOpacity = current.Opacity > 0.05f ? current.Opacity : 0.94f;
+            sec.AddField("Freshness", sec.AddSlider(
+                () => curOpacity,
+                () => $"{Mathf.RoundToInt(curOpacity * 100f)}%",
+                val =>
+                {
+                    if (!canWrite) return;
+                    curOpacity = val;
+                    ApplyManualSide(car, isRight, current, other, opacity: val);
+                },
+                0.30f, 1.0f, wholeNumbers: false));
+        }
+
+        private static void EnsureManualPreserving(CarGraffitiState st, SideSpec right, SideSpec left)
+        {
+            if (st.ModeOverride != "manual")
+            {
+                st.ModeOverride = "manual";
+                st.RightPrimary = right.PrimaryId ?? "";
+                st.RightAccent = right.AccentId ?? "";
+                st.RightZone = right.Zone;
+                st.RightOpacity = right.Opacity > 0.05f ? right.Opacity : 0.94f;
+                st.RightReach = right.Reach;
+                st.LeftPrimary = left.PrimaryId ?? "";
+                st.LeftAccent = left.AccentId ?? "";
+                st.LeftZone = left.Zone;
+                st.LeftOpacity = left.Opacity > 0.05f ? left.Opacity : 0.94f;
+                st.LeftReach = left.Reach;
+            }
+        }
+
+        private static void ApplyManualSide(
+            Car car,
+            bool isRight,
+            SideSpec current,
+            SideSpec other,
+            string primaryId = null,
+            string accentId = null,
+            PlacementZone? zone = null,
+            float? opacity = null,
+            float? reach = null)
+        {
+            var st = new CarGraffitiState(car);
+            EnsureManualPreserving(st, isRight ? current : other, isRight ? other : current);
+
+            if (isRight)
+            {
+                if (primaryId != null) st.RightPrimary = primaryId;
+                if (accentId != null) st.RightAccent = accentId;
+                if (zone.HasValue) st.RightZone = zone.Value;
+                if (opacity.HasValue) st.RightOpacity = opacity.Value;
+                if (reach.HasValue) st.RightReach = reach.Value;
+            }
+            else
+            {
+                if (primaryId != null) st.LeftPrimary = primaryId;
+                if (accentId != null) st.LeftAccent = accentId;
+                if (zone.HasValue) st.LeftZone = zone.Value;
+                if (opacity.HasValue) st.LeftOpacity = opacity.Value;
+                if (reach.HasValue) st.LeftReach = reach.Value;
+            }
+            GraffitiManager.RefreshCar(car);
+        }
+
+        private static void BuildSettingsTab(UIPanelBuilder scroll, UIPanelBuilder root)
+        {
+            bool canWrite = GraffitiSettings.CanWrite;
+
+            scroll.AddSection("Application Mode", sec =>
+            {
+                sec.AddLabel("<size=85%>Choose whether cars stay clean until you paint them manually, or automatically spawn with varied railcar graffiti. Manual edits and cleaned cars are always respected.</size>");
+                sec.HStack(row =>
+                {
+                    row.AddButtonSelectable("Manual Only", !GraffitiSettings.AutoEnabled, () =>
+                    {
+                        if (!canWrite) return;
+                        GraffitiSettings.AutoEnabled = false;
+                        root.Rebuild();
+                    });
+                    row.AddButtonSelectable("Auto-Tag Cars", GraffitiSettings.AutoEnabled, () =>
+                    {
+                        if (!canWrite) return;
+                        GraffitiSettings.AutoEnabled = true;
+                        root.Rebuild();
+                    });
+                });
+
+                if (GraffitiSettings.AutoEnabled)
+                {
+                    sec.Spacer(4f);
+                    sec.AddField("Tagged Car Coverage", sec.AddSlider(
+                        () => GraffitiSettings.AutoCoverage,
+                        () => $"{Mathf.RoundToInt(GraffitiSettings.AutoCoverage * 100f)}%",
+                        v => { if (canWrite) GraffitiSettings.AutoCoverage = v; },
+                        0.05f, 1.0f, wholeNumbers: false));
+
+                    sec.AddField("Secondary Moniker / Tag", sec.AddSlider(
+                        () => GraffitiSettings.AccentChance,
+                        () => $"{Mathf.RoundToInt(GraffitiSettings.AccentChance * 100f)}%",
+                        v => { if (canWrite) GraffitiSettings.AccentChance = v; },
+                        0.0f, 1.0f, wholeNumbers: false));
+
+                    sec.AddField("Paint Freshness", sec.AddDropdown(WeatherLabels.ToList(), Mathf.Clamp(GraffitiSettings.WeatheringPreset, 0, 2), idx =>
+                    {
+                        if (!canWrite) return;
+                        GraffitiSettings.WeatheringPreset = idx;
+                        root.Rebuild();
+                    }));
+                }
+            });
+
+            scroll.AddSection("Auto-Tag Car Types", sec =>
+            {
+                sec.AddFieldToggle("Freight (Box, Gon, Hopper, Tank, Flat)", () => GraffitiSettings.TagFreight, v => { GraffitiSettings.TagFreight = v; }, canWrite);
+                sec.AddFieldToggle("Maintenance of Way (MOW)", () => GraffitiSettings.TagMow, v => { GraffitiSettings.TagMow = v; }, canWrite);
+                sec.AddFieldToggle("Cabooses", () => GraffitiSettings.TagCaboose, v => { GraffitiSettings.TagCaboose = v; }, canWrite);
+                sec.AddFieldToggle("Passenger & Baggage Cars", () => GraffitiSettings.TagPassenger, v => { GraffitiSettings.TagPassenger = v; }, canWrite);
+                sec.AddFieldToggle("Locomotives & Tenders", () => GraffitiSettings.TagLocomotives, v => { GraffitiSettings.TagLocomotives = v; }, canWrite);
+            });
+
+            scroll.AddSection("Allowed Styles (Auto & Randomize)", sec =>
+            {
+                sec.AddLabel("<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full 100-piece mix.</size>");
+                foreach (string cat in GraffitiCatalog.CategoryOrder)
+                {
+                    string c = cat;
+                    int count = GraffitiCatalog.ForCategory(c).Count;
+                    sec.AddFieldToggle($"{c} ({count})", () => GraffitiSettings.IsCategoryEnabled(c), v =>
+                    {
+                        GraffitiSettings.SetCategoryEnabled(c, v);
+                    }, canWrite);
+                }
+            });
+
+            scroll.AddSection("Railroad Tools", sec =>
+            {
+                sec.ButtonStrip(strip =>
+                {
+                    strip.AddButtonCompact("Re-Roll Auto Graffiti", () =>
+                    {
+                        if (!canWrite) return;
+                        GraffitiSettings.WorldSeed = GraffitiSettings.WorldSeed + 1;
+                        root.Rebuild();
+                    });
+                    strip.AddButtonCompact("Clean All Cars", () =>
+                    {
+                        if (!canWrite) return;
+                        TrainController tc = TrainController.Shared;
+                        if (tc != null)
+                        {
+                            foreach (Car c in tc.Cars)
+                            {
+                                if (c != null)
+                                    new CarGraffitiState(c).SetClean();
+                            }
+                        }
+                        root.Rebuild();
+                    });
+                });
+            });
+        }
+    }
+}

@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Folder containing Railroader.exe. Copy this file to Paths.user and edit. -->
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Railroader</GameDir>
+    <!-- Debug builds deploy here. Leave empty to skip copying on build. -->
+    <ModDevDir></ModDevDir>
+  </PropertyGroup>
+</Project>

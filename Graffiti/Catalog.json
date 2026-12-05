@@ -1,0 +1,1397 @@
+[
+  {
+    "id": "e2e_reckon_brick",
+    "file": "e2e_reckon_brick.png",
+    "name": "RECKON Brick Wall & Bulldog",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 4.249
+  },
+  {
+    "id": "e2e_roam_drift",
+    "file": "e2e_roam_drift.png",
+    "name": "ROAM & DRIFT Alley Cats Clouds",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_chop_dek",
+    "file": "e2e_chop_dek.png",
+    "name": "CHOP \u2022 DEK Polka Bubble Splash",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_miles_tracks",
+    "file": "e2e_miles_tracks.png",
+    "name": "MILES \u2022 TRACKS Purple Hopper",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_brutal_iron",
+    "file": "e2e_brutal_iron.png",
+    "name": "BRUTAL \u2022 Skull \u2022 IRON Chrome",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 3.771
+  },
+  {
+    "id": "e2e_razor_reaper",
+    "file": "e2e_razor_reaper.png",
+    "name": "REAPER Razor Metal (Black/Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 4.019
+  },
+  {
+    "id": "e2e_razor_vandal",
+    "file": "e2e_razor_vandal.png",
+    "name": "VANDAL Razor Metal (Black/Cyan)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.921
+  },
+  {
+    "id": "e2e_razor_outlaw",
+    "file": "e2e_razor_outlaw.png",
+    "name": "OUTLAW Razor Metal (Gold/Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.983
+  },
+  {
+    "id": "e2e_razor_demon",
+    "file": "e2e_razor_demon.png",
+    "name": "DEMON Razor Metal (Black/Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.954
+  },
+  {
+    "id": "e2e_crown_sorrow",
+    "file": "e2e_crown_sorrow.png",
+    "name": "Kaze & Sorrow Crowned Skull",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 3.638
+  },
+  {
+    "id": "e2e_crown_vendetta",
+    "file": "e2e_crown_vendetta.png",
+    "name": "Iron & Vendetta Crowned Skull",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.638
+  },
+  {
+    "id": "e2e_crown_nomercy",
+    "file": "e2e_crown_nomercy.png",
+    "name": "Ghost & No Mercy Ice Flames",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.638
+  },
+  {
+    "id": "e2e_crown_forever",
+    "file": "e2e_crown_forever.png",
+    "name": "Outlaw & Forever Neon Flames",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.638
+  },
+  {
+    "id": "e2e_sugar_cobalt",
+    "file": "e2e_sugar_cobalt.png",
+    "name": "Sugar Skull & Cobalt Wildstyle",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 3.908
+  },
+  {
+    "id": "e2e_sugar_crimson",
+    "file": "e2e_sugar_crimson.png",
+    "name": "Sugar Skull & Flame Wildstyle",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 3.908
+  },
+  {
+    "id": "e2e_hopper_razor_white",
+    "file": "e2e_hopper_razor_white.png",
+    "name": "PHANTOM \u2022 Skull \u2022 BONES (White)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 24,
+    "aspect": 3.908
+  },
+  {
+    "id": "e2e_subway_lime_splatter",
+    "file": "e2e_subway_lime_splatter.png",
+    "name": "KRAZ Lime Splatter & Spray Rat",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 22,
+    "aspect": 4.024
+  },
+  {
+    "id": "e2e_slab_ironhorse",
+    "file": "e2e_slab_ironhorse.png",
+    "name": "THE IRON HORSE Flame Slab",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 20,
+    "aspect": 4.414
+  },
+  {
+    "id": "e2e_slab_ramblers",
+    "file": "e2e_slab_ramblers.png",
+    "name": "THE RAMBLERS Flame Slab",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 20,
+    "aspect": 4.423
+  },
+  {
+    "id": "e2e_slab_freightkings",
+    "file": "e2e_slab_freightkings.png",
+    "name": "FREIGHT KINGS Crimson Slab",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 20,
+    "aspect": 4.414
+  },
+  {
+    "id": "e2e_slab_midnight",
+    "file": "e2e_slab_midnight.png",
+    "name": "MIDNIGHT LINE Ice Slab",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 20,
+    "aspect": 4.423
+  },
+  {
+    "id": "e2e_apex_skull_skid",
+    "file": "e2e_apex_skull_skid.png",
+    "name": "APEX \u2022 Bandana Skull \u2022 SKID",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_blaze_shark_iron",
+    "file": "e2e_blaze_shark_iron.png",
+    "name": "BLAZE \u2022 Shark Jaw \u2022 IRON Brick",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 4.129
+  },
+  {
+    "id": "e2e_drifter_cat_kilo",
+    "file": "e2e_drifter_cat_kilo.png",
+    "name": "DRIFTER \u2022 Alley Cat \u2022 KILO",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 4.223
+  },
+  {
+    "id": "e2e_haze_eyes_ghost",
+    "file": "e2e_haze_eyes_ghost.png",
+    "name": "HAZE \u2022 Watchful Eyes \u2022 GHOST",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_freight_rat_rust",
+    "file": "e2e_freight_rat_rust.png",
+    "name": "FREIGHT \u2022 Spray Rat \u2022 RUST Brick",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 4.129
+  },
+  {
+    "id": "e2e_chrome_bomb_1",
+    "file": "e2e_chrome_bomb_1.png",
+    "name": "BUNK \u2022 Gas Mask \u2022 VAMP Chrome",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_chrome_bomb_2",
+    "file": "e2e_chrome_bomb_2.png",
+    "name": "SKID \u2022 Cyber Skull \u2022 FLUX Blue",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.112
+  },
+  {
+    "id": "e2e_bubble_crew_1",
+    "file": "e2e_bubble_crew_1.png",
+    "name": "MOTH \u2022 JINX \u2022 FAZE Bubble Crew",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.154
+  },
+  {
+    "id": "e2e_bubble_crew_2",
+    "file": "e2e_bubble_crew_2.png",
+    "name": "ZEST \u2022 Slime Monster \u2022 ROAM",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_bubble_crew_3",
+    "file": "e2e_bubble_crew_3.png",
+    "name": "SLAP \u2022 Alien UFO \u2022 CORK",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.08
+  },
+  {
+    "id": "e2e_apex_kobra_brick",
+    "file": "e2e_apex_kobra_brick.png",
+    "name": "APEX \u2022 Yard Crow \u2022 KOBRA Brick",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.697
+  },
+  {
+    "id": "e2e_vortex_ufo_sonic",
+    "file": "e2e_vortex_ufo_sonic.png",
+    "name": "VORTEX \u2022 UFO \u2022 SONIC Cosmic",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_nyx_ghost_phantom",
+    "file": "e2e_nyx_ghost_phantom.png",
+    "name": "NYX \u2022 Ghost Brakeman \u2022 GHOST",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.18
+  },
+  {
+    "id": "e2e_diesel_bot_iron",
+    "file": "e2e_diesel_bot_iron.png",
+    "name": "DIESEL \u2022 Tin Robot \u2022 IRON Gold",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.623
+  },
+  {
+    "id": "e2e_rebel_coyote_rust",
+    "file": "e2e_rebel_coyote_rust.png",
+    "name": "REBEL \u2022 Coyote \u2022 RUST Desert",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.088
+  },
+  {
+    "id": "e2e_roller_steel_heavy",
+    "file": "e2e_roller_steel_heavy.png",
+    "name": "STEEL \u2022 HEAVY Giant Roller E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_roller_nomad_yards",
+    "file": "e2e_roller_nomad_yards.png",
+    "name": "NOMAD \u2022 YARDS Blockbuster E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_roller_tracks_cargo",
+    "file": "e2e_roller_tracks_cargo.png",
+    "name": "TRACKS \u2022 CARGO Roller E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_roller_west_boxcar",
+    "file": "e2e_roller_west_boxcar.png",
+    "name": "WESTBOUND \u2022 BOXCAR \u2022 Kilroy E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.063
+  },
+  {
+    "id": "e2e_hollow_yard_run",
+    "file": "e2e_hollow_yard_run.png",
+    "name": "DUSK \u2022 RAIL Hollow Outlines E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 3.868
+  },
+  {
+    "id": "e2e_moniker_wall_50s",
+    "file": "e2e_moniker_wall_50s.png",
+    "name": "1950s Hobo Moniker Wall (Full)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 5.5
+  },
+  {
+    "id": "e2e_moniker_wall_60s",
+    "file": "e2e_moniker_wall_60s.png",
+    "name": "1960s Hobo Chalk Lineup (Full)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 6.315
+  },
+  {
+    "id": "e2e_yard_tags_full",
+    "file": "e2e_yard_tags_full.png",
+    "name": "Bombed Yard Tag Wall (Full)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 16,
+    "aspect": 4.959
+  },
+  {
+    "id": "e2e_buffed_yard_car",
+    "file": "e2e_buffed_yard_car.png",
+    "name": "Buffed & Re-Tagged Boxcar (Full)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 18,
+    "aspect": 5.032
+  },
+  {
+    "id": "e2e_hazard_chrome_loco",
+    "file": "e2e_hazard_chrome_loco.png",
+    "name": "Biohazard \u2022 GRIT \u2022 Loco Stencil",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.276
+  },
+  {
+    "id": "ws_apex",
+    "file": "ws_apex.png",
+    "name": "APEX (Orange/Lime Burner)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.231
+  },
+  {
+    "id": "ws_blaze",
+    "file": "ws_blaze.png",
+    "name": "BLAZE (Flame Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.086
+  },
+  {
+    "id": "ws_drifter",
+    "file": "ws_drifter.png",
+    "name": "DRIFTER (Sunset Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.986
+  },
+  {
+    "id": "ws_freight",
+    "file": "ws_freight.png",
+    "name": "FREIGHT (Crown Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.752
+  },
+  {
+    "id": "ws_ghost",
+    "file": "ws_ghost.png",
+    "name": "GHOST (Spectral Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.044
+  },
+  {
+    "id": "ws_haze",
+    "file": "ws_haze.png",
+    "name": "HAZE (Icy Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.869
+  },
+  {
+    "id": "ws_iron",
+    "file": "ws_iron.png",
+    "name": "IRON (Riveted Chrome)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.016
+  },
+  {
+    "id": "ws_kilo",
+    "file": "ws_kilo.png",
+    "name": "KILO (Indigo/Pink Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.226
+  },
+  {
+    "id": "ws_rust",
+    "file": "ws_rust.png",
+    "name": "RUST (Copper/Teal Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.024
+  },
+  {
+    "id": "ws_vortex",
+    "file": "ws_vortex.png",
+    "name": "VORTEX (Acid Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 2.129
+  },
+  {
+    "id": "ws_nyx",
+    "file": "ws_nyx.png",
+    "name": "NYX (Cosmic Violet)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 1.391
+  },
+  {
+    "id": "ws_kobra",
+    "file": "ws_kobra.png",
+    "name": "KOBRA (Venom Green)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 2.052
+  },
+  {
+    "id": "ws_diesel",
+    "file": "ws_diesel.png",
+    "name": "DIESEL (Hazard Yellow)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 2.251
+  },
+  {
+    "id": "ws_sonic",
+    "file": "ws_sonic.png",
+    "name": "SONIC (Electric Blue)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 1.865
+  },
+  {
+    "id": "ws_rebel",
+    "file": "ws_rebel.png",
+    "name": "REBEL (Crimson/Gold)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 1.896
+  },
+  {
+    "id": "th_chrome_skid",
+    "file": "th_chrome_skid.png",
+    "name": "SKID (Chrome/Red Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.508
+  },
+  {
+    "id": "th_chrome_bunk",
+    "file": "th_chrome_bunk.png",
+    "name": "BUNK (Chrome/Blue Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.488
+  },
+  {
+    "id": "th_chrome_vamp",
+    "file": "th_chrome_vamp.png",
+    "name": "VAMP (Chrome/Crimson)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.498
+  },
+  {
+    "id": "th_chrome_grit",
+    "file": "th_chrome_grit.png",
+    "name": "GRIT (Chrome/Orange)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.494
+  },
+  {
+    "id": "th_chrome_flux",
+    "file": "th_chrome_flux.png",
+    "name": "FLUX (Chrome/Purple)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.471
+  },
+  {
+    "id": "th_bubble_moth",
+    "file": "th_bubble_moth.png",
+    "name": "MOTH (White/Pink Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.518
+  },
+  {
+    "id": "th_bubble_jinx",
+    "file": "th_bubble_jinx.png",
+    "name": "JINX (Yellow/Red Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.514
+  },
+  {
+    "id": "th_bubble_faze",
+    "file": "th_bubble_faze.png",
+    "name": "FAZE (Sky Blue Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.451
+  },
+  {
+    "id": "th_bubble_zest",
+    "file": "th_bubble_zest.png",
+    "name": "ZEST (Lime Green Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.422
+  },
+  {
+    "id": "th_bubble_roam",
+    "file": "th_bubble_roam.png",
+    "name": "ROAM (Coral/Cream Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.512
+  },
+  {
+    "id": "th_bubble_slap",
+    "file": "th_bubble_slap.png",
+    "name": "SLAP (Purple/Yellow Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.502
+  },
+  {
+    "id": "th_bubble_cork",
+    "file": "th_bubble_cork.png",
+    "name": "CORK (Sunset Striped Bubble)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.473
+  },
+  {
+    "id": "th_hollow_dusk",
+    "file": "th_hollow_dusk.png",
+    "name": "DUSK (White Hollow Outline)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.488
+  },
+  {
+    "id": "th_hollow_rail",
+    "file": "th_hollow_rail.png",
+    "name": "RAIL (Red Hollow Outline)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.439
+  },
+  {
+    "id": "wc_rage_dragon",
+    "file": "wc_rage_dragon.png",
+    "name": "RAGE & Roaring Dragon (Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 22,
+    "aspect": 3.055
+  },
+  {
+    "id": "wc_ich_phantom",
+    "file": "wc_ich_phantom.png",
+    "name": "PHANTOM Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 22,
+    "aspect": 2.982
+  },
+  {
+    "id": "wc_ich_colossus",
+    "file": "wc_ich_colossus.png",
+    "name": "COLOSSUS Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 20,
+    "aspect": 2.972
+  },
+  {
+    "id": "wc_ich_specter",
+    "file": "wc_ich_specter.png",
+    "name": "SPECTER Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 20,
+    "aspect": 2.975
+  },
+  {
+    "id": "wc_ich_goliath",
+    "file": "wc_ich_goliath.png",
+    "name": "GOLIATH Gold Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 20,
+    "aspect": 2.962
+  },
+  {
+    "id": "wc_inferno_wholecar",
+    "file": "wc_inferno_wholecar.png",
+    "name": "BLAZE \u2022 Skull \u2022 IRON (Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 14,
+    "aspect": 2.997
+  },
+  {
+    "id": "wc_arctic_wholecar",
+    "file": "wc_arctic_wholecar.png",
+    "name": "HAZE \u2022 Shark \u2022 KILO (Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 14,
+    "aspect": 2.997
+  },
+  {
+    "id": "wc_phantom_wholecar",
+    "file": "wc_phantom_wholecar.png",
+    "name": "GHOST \u2022 Brakeman \u2022 DRIFTER",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 14,
+    "aspect": 2.997
+  },
+  {
+    "id": "wc_freight_kings_ai",
+    "file": "wc_freight_kings_ai.png",
+    "name": "FREIGHT \u2022 Rat \u2022 APEX (Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 14,
+    "aspect": 2.997
+  },
+  {
+    "id": "wc_midnight",
+    "file": "wc_midnight.png",
+    "name": "MIDNIGHT (Skyline Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_desert_outlaw",
+    "file": "wc_desert_outlaw.png",
+    "name": "OUTLAW (Desert Sunset)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_toxic_hazard",
+    "file": "wc_toxic_hazard.png",
+    "name": "HAZARD (Biohazard Ooze)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_boneyard",
+    "file": "wc_boneyard.png",
+    "name": "BONEYARD (Graveyard Fog)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_thunder",
+    "file": "wc_thunder.png",
+    "name": "THUNDER (Lightning Storm)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_kings",
+    "file": "wc_kings.png",
+    "name": "KINGS (Royal Red/Gold)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_coastal_drift",
+    "file": "wc_coastal_drift.png",
+    "name": "DRIFT (Ocean Wave)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_neon_savage",
+    "file": "wc_neon_savage.png",
+    "name": "SAVAGE (Tiger Jungle)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_iron_horse",
+    "file": "wc_iron_horse.png",
+    "name": "IRON HORSE (Brass & Gears)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "wc_cosmos",
+    "file": "wc_cosmos.png",
+    "name": "COSMOS (Space & Planets)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.857
+  },
+  {
+    "id": "rl_steel",
+    "file": "rl_steel.png",
+    "name": "STEEL (White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 1.671
+  },
+  {
+    "id": "rl_heavy",
+    "file": "rl_heavy.png",
+    "name": "HEAVY (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.725
+  },
+  {
+    "id": "rl_nomad",
+    "file": "rl_nomad.png",
+    "name": "NOMAD (Hazard Yellow Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.679
+  },
+  {
+    "id": "rl_yards",
+    "file": "rl_yards.png",
+    "name": "YARDS (Brick Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.742
+  },
+  {
+    "id": "rl_tracks",
+    "file": "rl_tracks.png",
+    "name": "TRACKS (Sky Blue Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.992
+  },
+  {
+    "id": "rl_cargo",
+    "file": "rl_cargo.png",
+    "name": "CARGO (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.71
+  },
+  {
+    "id": "rl_bound",
+    "file": "rl_bound.png",
+    "name": "BOUND (Cream/Orange Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.721
+  },
+  {
+    "id": "rl_smoke",
+    "file": "rl_smoke.png",
+    "name": "SMOKE (Grey/Orange Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.7
+  },
+  {
+    "id": "rl_loco",
+    "file": "rl_loco.png",
+    "name": "LOCO (Acid Lime Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.383
+  },
+  {
+    "id": "rl_westbound",
+    "file": "rl_westbound.png",
+    "name": "WESTBOUND (Long White Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 8,
+    "aspect": 3.17
+  },
+  {
+    "id": "rl_ironworks",
+    "file": "rl_ironworks.png",
+    "name": "IRONWORKS (Long Cream Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 8,
+    "aspect": 3.18
+  },
+  {
+    "id": "rl_boxcar",
+    "file": "rl_boxcar.png",
+    "name": "BOXCAR (Coral/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.01
+  },
+  {
+    "id": "ch_skull_bandana",
+    "file": "ch_skull_bandana.png",
+    "name": "Outlaw Bandana Skull",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.958
+  },
+  {
+    "id": "ch_watchful_eyes",
+    "file": "ch_watchful_eyes.png",
+    "name": "Watchful Bloodshot Eyes",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.735
+  },
+  {
+    "id": "ch_slime_monster",
+    "file": "ch_slime_monster.png",
+    "name": "Three-Eyed Slime Monster",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.864
+  },
+  {
+    "id": "ch_alien_ufo",
+    "file": "ch_alien_ufo.png",
+    "name": "Alien & Flying Saucer",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.064
+  },
+  {
+    "id": "ch_shark_jaw",
+    "file": "ch_shark_jaw.png",
+    "name": "Shark Jaw Nose Art",
+    "category": "Characters",
+    "role": "primary",
+    "weight": 8,
+    "aspect": 1.98
+  },
+  {
+    "id": "ch_ghost_conductor",
+    "file": "ch_ghost_conductor.png",
+    "name": "Ghost Lantern Brakeman",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.875
+  },
+  {
+    "id": "ch_yard_crow",
+    "file": "ch_yard_crow.png",
+    "name": "Freight Yard Raven",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.041
+  },
+  {
+    "id": "ch_spray_rat",
+    "file": "ch_spray_rat.png",
+    "name": "Crowned Spray Rat",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.034
+  },
+  {
+    "id": "ch_gas_mask",
+    "file": "ch_gas_mask.png",
+    "name": "Gas Mask Writer",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.777
+  },
+  {
+    "id": "ch_cyber_skull",
+    "file": "ch_cyber_skull.png",
+    "name": "Neon Cyber Skull",
+    "category": "Characters",
+    "role": "both",
+    "weight": 7,
+    "aspect": 0.834
+  },
+  {
+    "id": "ch_alley_cat",
+    "file": "ch_alley_cat.png",
+    "name": "Wild Alley Cat",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.103
+  },
+  {
+    "id": "ch_coyote_sun",
+    "file": "ch_coyote_sun.png",
+    "name": "Howling Coyote Sunburst",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.92
+  },
+  {
+    "id": "ch_tin_robot",
+    "file": "ch_tin_robot.png",
+    "name": "Retro Tin Robot",
+    "category": "Characters",
+    "role": "both",
+    "weight": 7,
+    "aspect": 0.575
+  },
+  {
+    "id": "ch_kilroy",
+    "file": "ch_kilroy.png",
+    "name": "Kilroy Was Here (Chalk)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 10,
+    "aspect": 1.924
+  },
+  {
+    "id": "mk_coal_dust",
+    "file": "mk_coal_dust.png",
+    "name": "Coal Dust Kid '54 (Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 12,
+    "aspect": 1.604
+  },
+  {
+    "id": "mk_tex_rambler",
+    "file": "mk_tex_rambler.png",
+    "name": "Tex Rambler '49 (Cowboy)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 1.834
+  },
+  {
+    "id": "mk_palm_pete",
+    "file": "mk_palm_pete.png",
+    "name": "Palm Tree Pete '58",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 1.624
+  },
+  {
+    "id": "mk_iron_king",
+    "file": "mk_iron_king.png",
+    "name": "King of Iron Road '71",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 1.823
+  },
+  {
+    "id": "mk_boxcar_mutt",
+    "file": "mk_boxcar_mutt.png",
+    "name": "Boxcar Mutt '62",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.963
+  },
+  {
+    "id": "mk_highball_hank",
+    "file": "mk_highball_hank.png",
+    "name": "Highball Hank '51 (Lantern)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 1.442
+  },
+  {
+    "id": "mk_iron_mule",
+    "file": "mk_iron_mule.png",
+    "name": "Iron Mule '56 (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.734
+  },
+  {
+    "id": "mk_night_owl",
+    "file": "mk_night_owl.png",
+    "name": "Night Owl '64",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.566
+  },
+  {
+    "id": "mk_hobo_code",
+    "file": "mk_hobo_code.png",
+    "name": "Hobo Chalk Code Symbols",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 1.789
+  },
+  {
+    "id": "mk_moonshine_joe",
+    "file": "mk_moonshine_joe.png",
+    "name": "Moonshine Joe '47 (Moon)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.73
+  },
+  {
+    "id": "mk_stray_cat",
+    "file": "mk_stray_cat.png",
+    "name": "Stray Cat '68 (Blue Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.342
+  },
+  {
+    "id": "mk_ramblin_solo",
+    "file": "mk_ramblin_solo.png",
+    "name": "Ramblin' Solo '59 (Tracks)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.818
+  },
+  {
+    "id": "mk_yard_phantom",
+    "file": "mk_yard_phantom.png",
+    "name": "Yard Phantom '53 (Ghost)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.576
+  },
+  {
+    "id": "tg_stay_free",
+    "file": "tg_stay_free.png",
+    "name": "STAY FREE (White Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.826
+  },
+  {
+    "id": "tg_rust_sleeps",
+    "file": "tg_rust_sleeps.png",
+    "name": "RUST NEVER SLEEPS (Red Mop)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.46
+  },
+  {
+    "id": "tg_bound_glory",
+    "file": "tg_bound_glory.png",
+    "name": "BOUND FOR GLORY (Cream Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.257
+  },
+  {
+    "id": "tg_ghost_train",
+    "file": "tg_ghost_train.png",
+    "name": "GHOST TRAIN (Neon Scrawl)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 2.404
+  },
+  {
+    "id": "tg_no_yardmasters",
+    "file": "tg_no_yardmasters.png",
+    "name": "NO GODS NO YARDMASTERS",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.948
+  },
+  {
+    "id": "tg_rolling_thunder",
+    "file": "tg_rolling_thunder.png",
+    "name": "ROLLING THUNDER (Yellow Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.448
+  },
+  {
+    "id": "tg_born_ramble",
+    "file": "tg_born_ramble.png",
+    "name": "BORN TO RAMBLE (Chalk)",
+    "category": "Tags & Slogans",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.922
+  },
+  {
+    "id": "tg_highball",
+    "file": "tg_highball.png",
+    "name": "HIGHBALL!! (Mop Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.955
+  },
+  {
+    "id": "tg_milepost_zero",
+    "file": "tg_milepost_zero.png",
+    "name": "MILEPOST ZERO (Gold Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.617
+  },
+  {
+    "id": "tg_ride_rails",
+    "file": "tg_ride_rails.png",
+    "name": "RIDE THE RAILS (Cyan Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.479
+  },
+  {
+    "id": "tg_end_of_line",
+    "file": "tg_end_of_line.png",
+    "name": "END OF THE LINE (Orange Mop)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.386
+  },
+  {
+    "id": "tg_nowhere_express",
+    "file": "tg_nowhere_express.png",
+    "name": "NOWHERE EXPRESS (Violet Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.379
+  },
+  {
+    "id": "tg_yard_collage_1",
+    "file": "tg_yard_collage_1.png",
+    "name": "Yard Tag Collage #1 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.37
+  },
+  {
+    "id": "tg_yard_collage_2",
+    "file": "tg_yard_collage_2.png",
+    "name": "Yard Tag Collage #2 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.646
+  },
+  {
+    "id": "st_buff_primer_grey",
+    "file": "st_buff_primer_grey.png",
+    "name": "Grey Buff Patch + Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 10,
+    "aspect": 2.188
+  },
+  {
+    "id": "st_buff_oxide_red",
+    "file": "st_buff_oxide_red.png",
+    "name": "Oxide Red Buff + Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.179
+  },
+  {
+    "id": "st_buff_stamp_out",
+    "file": "st_buff_stamp_out.png",
+    "name": "Black Stamp-Out + Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.05
+  },
+  {
+    "id": "st_biohazard",
+    "file": "st_biohazard.png",
+    "name": "Biohazard Spray Stencil",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.112
+  },
+  {
+    "id": "st_steam_loco",
+    "file": "st_steam_loco.png",
+    "name": "Steam Loco Spray Stencil",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 1.184
+  },
+  {
+    "id": "st_peace_sign",
+    "file": "st_peace_sign.png",
+    "name": "Peace Sign Spray Stencil",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.055
+  },
+  {
+    "id": "st_skull_stencil",
+    "file": "st_skull_stencil.png",
+    "name": "Skull Spray Stencil",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 9,
+    "aspect": 0.76
+  },
+  {
+    "id": "st_handprint",
+    "file": "st_handprint.png",
+    "name": "Red Handprint Stencil",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 0.736
+  }
+]
