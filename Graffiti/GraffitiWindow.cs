@@ -402,7 +402,7 @@ namespace Graffiti
 
             scroll.AddSection("Allowed Styles (Auto & Randomize)", sec =>
             {
-                sec.AddLabel("<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full 100-piece mix.</size>");
+                sec.AddLabel($"<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full {GraffitiCatalog.All.Count}-piece mix.</size>");
                 foreach (string cat in GraffitiCatalog.CategoryOrder)
                 {
                     string c = cat;
@@ -416,15 +416,44 @@ namespace Graffiti
 
             scroll.AddSection("Railroad Tools", sec =>
             {
+                sec.AddLabel("<size=85%><b>Re-Roll Auto Graffiti</b> unlocks any clean-locked cars and rolls fresh auto graffiti (keeping manually painted cars). <b>Clean All Cars</b> wipes every car and switches to Manual Only so Auto-Tag can be turned back on anytime.</size>");
                 sec.ButtonStrip(strip =>
                 {
                     strip.AddButtonCompact("Re-Roll Auto Graffiti", () =>
                     {
                         if (!canWrite) return;
+                        TrainController tc = TrainController.Shared;
+                        if (tc != null)
+                        {
+                            foreach (Car c in tc.Cars)
+                            {
+                                if (c == null) continue;
+                                var st = new CarGraffitiState(c);
+                                if (st.ModeOverride == "clean")
+                                    st.ModeOverride = "";
+                            }
+                        }
+                        if (!GraffitiSettings.AutoEnabled)
+                            GraffitiSettings.AutoEnabled = true;
                         GraffitiSettings.WorldSeed = GraffitiSettings.WorldSeed + 1;
                         root.Rebuild();
                     });
                     strip.AddButtonCompact("Clean All Cars", () =>
+                    {
+                        if (!canWrite) return;
+                        GraffitiSettings.AutoEnabled = false;
+                        TrainController tc = TrainController.Shared;
+                        if (tc != null)
+                        {
+                            foreach (Car c in tc.Cars)
+                            {
+                                if (c != null)
+                                    new CarGraffitiState(c).ResetToAuto();
+                            }
+                        }
+                        root.Rebuild();
+                    });
+                    strip.AddButtonCompact("Reset All to Auto", () =>
                     {
                         if (!canWrite) return;
                         TrainController tc = TrainController.Shared;
@@ -433,9 +462,11 @@ namespace Graffiti
                             foreach (Car c in tc.Cars)
                             {
                                 if (c != null)
-                                    new CarGraffitiState(c).SetClean();
+                                    new CarGraffitiState(c).ResetToAuto();
                             }
                         }
+                        GraffitiSettings.AutoEnabled = true;
+                        GraffitiSettings.WorldSeed = GraffitiSettings.WorldSeed + 1;
                         root.Rebuild();
                     });
                 });
