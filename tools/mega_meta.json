@@ -1,0 +1,4730 @@
+[
+  {
+    "id": "ws_m001",
+    "name": "KAZE (Inferno Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.648
+  },
+  {
+    "id": "ws_m002",
+    "name": "VEX (Arctic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.463
+  },
+  {
+    "id": "ws_m003",
+    "name": "ROOK (Venom Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.628
+  },
+  {
+    "id": "ws_m004",
+    "name": "JOLT (Neon Pink Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.735
+  },
+  {
+    "id": "ws_m005",
+    "name": "SNAG (Sunset Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m006",
+    "name": "CRUX (Electric Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.763
+  },
+  {
+    "id": "ws_m007",
+    "name": "RIFT (Crimson Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.741
+  },
+  {
+    "id": "ws_m008",
+    "name": "KILO (Cosmic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.754
+  },
+  {
+    "id": "ws_m009",
+    "name": "ZION (Copper Teal Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.643
+  },
+  {
+    "id": "ws_m010",
+    "name": "MACE (Hazard Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.722
+  },
+  {
+    "id": "ws_m011",
+    "name": "BYTE (Mint Violet Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.641
+  },
+  {
+    "id": "ws_m012",
+    "name": "CROW (Steel Red Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.741
+  },
+  {
+    "id": "ws_m013",
+    "name": "DUKE (Cyber Lime Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.607
+  },
+  {
+    "id": "ws_m014",
+    "name": "ECHO (Coral Wave Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.733
+  },
+  {
+    "id": "ws_m015",
+    "name": "FANG (Royal Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.598
+  },
+  {
+    "id": "ws_m016",
+    "name": "GLOW (Cobalt Ice Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.746
+  },
+  {
+    "id": "ws_m017",
+    "name": "HEX (Lava Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.391
+  },
+  {
+    "id": "ws_m018",
+    "name": "ICON (Orchid Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.661
+  },
+  {
+    "id": "ws_m019",
+    "name": "JADE (Emerald Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.628
+  },
+  {
+    "id": "ws_m020",
+    "name": "KNOT (Desert Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.737
+  },
+  {
+    "id": "ws_m021",
+    "name": "LYNX (Bone Blood Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.604
+  },
+  {
+    "id": "ws_m022",
+    "name": "MARS (Neon Cyan Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.698
+  },
+  {
+    "id": "ws_m023",
+    "name": "NOVA (Tangerine Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.578
+  },
+  {
+    "id": "ws_m024",
+    "name": "ONYX (Graphite Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.778
+  },
+  {
+    "id": "ws_m025",
+    "name": "PYRO (Inferno Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.72
+  },
+  {
+    "id": "ws_m026",
+    "name": "QUAD (Arctic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.691
+  },
+  {
+    "id": "ws_m027",
+    "name": "RAZE (Venom Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.637
+  },
+  {
+    "id": "ws_m028",
+    "name": "SHIV (Neon Pink Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.778
+  },
+  {
+    "id": "ws_m029",
+    "name": "TUSK (Sunset Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.722
+  },
+  {
+    "id": "ws_m030",
+    "name": "URGE (Electric Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.737
+  },
+  {
+    "id": "ws_m031",
+    "name": "VOLT (Crimson Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.663
+  },
+  {
+    "id": "ws_m032",
+    "name": "WARP (Cosmic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.733
+  },
+  {
+    "id": "ws_m033",
+    "name": "XENO (Copper Teal Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.65
+  },
+  {
+    "id": "ws_m034",
+    "name": "YETI (Hazard Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.722
+  },
+  {
+    "id": "ws_m035",
+    "name": "ZERO (Mint Violet Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.648
+  },
+  {
+    "id": "ws_m036",
+    "name": "ACID (Steel Red Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.824
+  },
+  {
+    "id": "ws_m037",
+    "name": "BOLT (Cyber Lime Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.607
+  },
+  {
+    "id": "ws_m038",
+    "name": "CLAW (Coral Wave Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.767
+  },
+  {
+    "id": "ws_m039",
+    "name": "DART (Royal Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.67
+  },
+  {
+    "id": "ws_m040",
+    "name": "EDGE (Cobalt Ice Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.7
+  },
+  {
+    "id": "ws_m041",
+    "name": "FURY (Lava Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.683
+  },
+  {
+    "id": "ws_m042",
+    "name": "GRIM (Orchid Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.754
+  },
+  {
+    "id": "ws_m043",
+    "name": "HALO (Emerald Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.628
+  },
+  {
+    "id": "ws_m044",
+    "name": "JAZZ (Desert Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.691
+  },
+  {
+    "id": "ws_m045",
+    "name": "KING (Bone Blood Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m046",
+    "name": "LAVA (Neon Cyan Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.709
+  },
+  {
+    "id": "ws_m047",
+    "name": "MIST (Tangerine Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.696
+  },
+  {
+    "id": "ws_m048",
+    "name": "NEON (Graphite Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.691
+  },
+  {
+    "id": "ws_m049",
+    "name": "OMEN (Inferno Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.624
+  },
+  {
+    "id": "ws_m050",
+    "name": "PIKE (Arctic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.746
+  },
+  {
+    "id": "ws_m051",
+    "name": "RAGE (Venom Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m052",
+    "name": "SCAR (Neon Pink Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.7
+  },
+  {
+    "id": "ws_m053",
+    "name": "TIDE (Sunset Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.559
+  },
+  {
+    "id": "ws_m054",
+    "name": "VICE (Electric Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.791
+  },
+  {
+    "id": "ws_m055",
+    "name": "WOLF (Crimson Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.613
+  },
+  {
+    "id": "ws_m056",
+    "name": "ZEAL (Cosmic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.691
+  },
+  {
+    "id": "ws_m057",
+    "name": "AXEL (Copper Teal Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.65
+  },
+  {
+    "id": "ws_m058",
+    "name": "BANE (Hazard Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.778
+  },
+  {
+    "id": "ws_m059",
+    "name": "COIL (Mint Violet Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m060",
+    "name": "DRAG (Steel Red Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.711
+  },
+  {
+    "id": "ws_m061",
+    "name": "FLUX (Cyber Lime Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.607
+  },
+  {
+    "id": "ws_m062",
+    "name": "GALE (Coral Wave Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.767
+  },
+  {
+    "id": "ws_m063",
+    "name": "HYPE (Royal Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.657
+  },
+  {
+    "id": "ws_m064",
+    "name": "JINX (Cobalt Ice Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.824
+  },
+  {
+    "id": "ws_m065",
+    "name": "KINK (Lava Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.613
+  },
+  {
+    "id": "ws_m066",
+    "name": "LURK (Orchid Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.743
+  },
+  {
+    "id": "ws_m067",
+    "name": "MOJO (Emerald Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.643
+  },
+  {
+    "id": "ws_m068",
+    "name": "NERO (Desert Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.837
+  },
+  {
+    "id": "ws_m069",
+    "name": "OPUS (Bone Blood Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.587
+  },
+  {
+    "id": "ws_m070",
+    "name": "PUNK (Neon Cyan Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.7
+  },
+  {
+    "id": "ws_m071",
+    "name": "RECK (Tangerine Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m072",
+    "name": "SLAG (Graphite Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.728
+  },
+  {
+    "id": "ws_m073",
+    "name": "TORQ (Inferno Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.648
+  },
+  {
+    "id": "ws_m074",
+    "name": "VAMP (Arctic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.691
+  },
+  {
+    "id": "ws_m075",
+    "name": "WASP (Venom Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.576
+  },
+  {
+    "id": "ws_m076",
+    "name": "YANK (Neon Pink Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.707
+  },
+  {
+    "id": "ws_m077",
+    "name": "ZING (Sunset Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.602
+  },
+  {
+    "id": "ws_m078",
+    "name": "BLITZ (Electric Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.972
+  },
+  {
+    "id": "ws_m079",
+    "name": "CRASH (Crimson Gold Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.878
+  },
+  {
+    "id": "ws_m080",
+    "name": "DRIFT (Cosmic Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.972
+  },
+  {
+    "id": "ws_m081",
+    "name": "EMBER (Copper Teal Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.92
+  },
+  {
+    "id": "ws_m082",
+    "name": "FROST (Hazard Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.026
+  },
+  {
+    "id": "ws_m083",
+    "name": "GRIND (Mint Violet Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.926
+  },
+  {
+    "id": "ws_m084",
+    "name": "HAVOC (Steel Red Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.115
+  },
+  {
+    "id": "ws_m085",
+    "name": "JETTY (Cyber Lime Wildstyle)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.067
+  },
+  {
+    "id": "th_m001",
+    "name": "QUAD (Chrome/Inferno Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.465
+  },
+  {
+    "id": "th_m002",
+    "name": "RAZE (Chrome/Neon Pink Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.509
+  },
+  {
+    "id": "th_m003",
+    "name": "SHIV (Chrome/Crimson Gold Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.543
+  },
+  {
+    "id": "th_m004",
+    "name": "TUSK (Chrome/Hazard Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.522
+  },
+  {
+    "id": "th_m005",
+    "name": "URGE (Chrome/Cyber Lime Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.511
+  },
+  {
+    "id": "th_m006",
+    "name": "VOLT (Chrome/Cobalt Ice Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.515
+  },
+  {
+    "id": "th_m007",
+    "name": "WARP (Chrome/Emerald Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.485
+  },
+  {
+    "id": "th_m008",
+    "name": "XENO (Chrome/Neon Cyan Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.526
+  },
+  {
+    "id": "th_m009",
+    "name": "YETI (Chrome/Inferno Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.372
+  },
+  {
+    "id": "th_m010",
+    "name": "ZERO (Chrome/Neon Pink Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.454
+  },
+  {
+    "id": "th_m011",
+    "name": "ACID (Chrome/Crimson Gold Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.474
+  },
+  {
+    "id": "th_m012",
+    "name": "BOLT (Chrome/Hazard Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.493
+  },
+  {
+    "id": "th_m013",
+    "name": "CLAW (Chrome/Cyber Lime Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.48
+  },
+  {
+    "id": "th_m014",
+    "name": "DART (Chrome/Cobalt Ice Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.48
+  },
+  {
+    "id": "th_m015",
+    "name": "EDGE (Chrome/Emerald Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.493
+  },
+  {
+    "id": "th_m016",
+    "name": "FURY (Chrome/Neon Cyan Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.457
+  },
+  {
+    "id": "th_m017",
+    "name": "GRIM (Chrome/Inferno Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.493
+  },
+  {
+    "id": "th_m018",
+    "name": "HALO (Chrome/Neon Pink Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.483
+  },
+  {
+    "id": "th_m019",
+    "name": "JAZZ (Chrome/Crimson Gold Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.567
+  },
+  {
+    "id": "th_m020",
+    "name": "KING (Chrome/Hazard Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.485
+  },
+  {
+    "id": "th_m021",
+    "name": "LAVA (Chrome/Cyber Lime Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.467
+  },
+  {
+    "id": "th_m022",
+    "name": "MIST (Chrome/Cobalt Ice Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.543
+  },
+  {
+    "id": "th_m023",
+    "name": "NEON (Chrome/Emerald Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.467
+  },
+  {
+    "id": "th_m024",
+    "name": "OMEN (Chrome/Neon Cyan Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.441
+  },
+  {
+    "id": "th_m025",
+    "name": "PIKE (Chrome/Inferno Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.441
+  },
+  {
+    "id": "th_m026",
+    "name": "RAGE (Chrome/Neon Pink Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.404
+  },
+  {
+    "id": "th_m027",
+    "name": "SCAR (Chrome/Crimson Gold Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.509
+  },
+  {
+    "id": "th_m028",
+    "name": "TIDE (Chrome/Hazard Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.467
+  },
+  {
+    "id": "th_m029",
+    "name": "VICE (Chrome/Cyber Lime Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.498
+  },
+  {
+    "id": "th_m030",
+    "name": "WOLF (Chrome/Cobalt Ice Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.543
+  },
+  {
+    "id": "th_m031",
+    "name": "ZEAL (Chrome/Emerald Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.426
+  },
+  {
+    "id": "th_m032",
+    "name": "AXEL (Chrome/Neon Cyan Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.493
+  },
+  {
+    "id": "th_m033",
+    "name": "BANE (Chrome/Inferno Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.459
+  },
+  {
+    "id": "th_m034",
+    "name": "COIL (Chrome/Neon Pink Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.443
+  },
+  {
+    "id": "th_m035",
+    "name": "DRAG (Chrome/Crimson Gold Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.535
+  },
+  {
+    "id": "th_m036",
+    "name": "FLUX (Chrome/Hazard Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.426
+  },
+  {
+    "id": "th_m037",
+    "name": "GALE (Cyber Lime Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.498
+  },
+  {
+    "id": "th_m038",
+    "name": "HYPE (Cobalt Ice Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.5
+  },
+  {
+    "id": "th_m039",
+    "name": "JINX (Emerald Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.57
+  },
+  {
+    "id": "th_m040",
+    "name": "KINK (Neon Cyan Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.515
+  },
+  {
+    "id": "th_m041",
+    "name": "LURK (Inferno Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.4
+  },
+  {
+    "id": "th_m042",
+    "name": "MOJO (Neon Pink Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.552
+  },
+  {
+    "id": "th_m043",
+    "name": "NERO (Crimson Gold Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.489
+  },
+  {
+    "id": "th_m044",
+    "name": "OPUS (Hazard Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.5
+  },
+  {
+    "id": "th_m045",
+    "name": "PUNK (Cyber Lime Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.459
+  },
+  {
+    "id": "th_m046",
+    "name": "RECK (Cobalt Ice Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.45
+  },
+  {
+    "id": "th_m047",
+    "name": "SLAG (Emerald Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.467
+  },
+  {
+    "id": "th_m048",
+    "name": "TORQ (Neon Cyan Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.487
+  },
+  {
+    "id": "th_m049",
+    "name": "VAMP (Inferno Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.454
+  },
+  {
+    "id": "th_m050",
+    "name": "WASP (Neon Pink Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.474
+  },
+  {
+    "id": "th_m051",
+    "name": "YANK (Crimson Gold Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.42
+  },
+  {
+    "id": "th_m052",
+    "name": "ZING (Hazard Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.511
+  },
+  {
+    "id": "th_m053",
+    "name": "BLITZ (Cyber Lime Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.796
+  },
+  {
+    "id": "th_m054",
+    "name": "CRASH (Cobalt Ice Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.774
+  },
+  {
+    "id": "th_m055",
+    "name": "DRIFT (Emerald Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.728
+  },
+  {
+    "id": "th_m056",
+    "name": "EMBER (Neon Cyan Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.793
+  },
+  {
+    "id": "th_m057",
+    "name": "FROST (Inferno Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.72
+  },
+  {
+    "id": "th_m058",
+    "name": "GRIND (Neon Pink Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.761
+  },
+  {
+    "id": "th_m059",
+    "name": "HAVOC (Crimson Gold Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.785
+  },
+  {
+    "id": "th_m060",
+    "name": "JETTY (Hazard Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.7
+  },
+  {
+    "id": "th_m061",
+    "name": "KNIFE (Cyber Lime Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.839
+  },
+  {
+    "id": "th_m062",
+    "name": "LUNAR (Cobalt Ice Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.767
+  },
+  {
+    "id": "th_m063",
+    "name": "METRO (Emerald Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.707
+  },
+  {
+    "id": "th_m064",
+    "name": "NITRO (Neon Cyan Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.776
+  },
+  {
+    "id": "th_m065",
+    "name": "ORBIT (Inferno Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.75
+  },
+  {
+    "id": "th_m066",
+    "name": "PRISM (Neon Pink Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.765
+  },
+  {
+    "id": "th_m067",
+    "name": "QUAKE (Crimson Gold Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.776
+  },
+  {
+    "id": "th_m068",
+    "name": "ROGUE (Hazard Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.787
+  },
+  {
+    "id": "th_m069",
+    "name": "SPARK (Cyber Lime Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.735
+  },
+  {
+    "id": "th_m070",
+    "name": "TOXIC (Cobalt Ice Bubble Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.798
+  },
+  {
+    "id": "th_m071",
+    "name": "ULTRA (Emerald Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.707
+  },
+  {
+    "id": "th_m072",
+    "name": "VIPER (Neon Cyan Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.85
+  },
+  {
+    "id": "th_m073",
+    "name": "WRECK (Inferno Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.793
+  },
+  {
+    "id": "th_m074",
+    "name": "YIELD (Neon Pink Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.796
+  },
+  {
+    "id": "th_m075",
+    "name": "ZEBRA (Crimson Gold Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.813
+  },
+  {
+    "id": "th_m076",
+    "name": "BARON (Hazard Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.9
+  },
+  {
+    "id": "th_m077",
+    "name": "COBRA (Cyber Lime Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.907
+  },
+  {
+    "id": "th_m078",
+    "name": "DEMON (Cobalt Ice Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.728
+  },
+  {
+    "id": "th_m079",
+    "name": "FLARE (Emerald Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.787
+  },
+  {
+    "id": "th_m080",
+    "name": "GHOST (Neon Cyan Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.822
+  },
+  {
+    "id": "th_m081",
+    "name": "HYDRA (Inferno Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.902
+  },
+  {
+    "id": "th_m082",
+    "name": "IRONX (Neon Pink Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.874
+  },
+  {
+    "id": "th_m083",
+    "name": "JOKER (Crimson Gold Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.854
+  },
+  {
+    "id": "th_m084",
+    "name": "KARMA (Hazard Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.704
+  },
+  {
+    "id": "th_m085",
+    "name": "LASER (Cyber Lime Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.922
+  },
+  {
+    "id": "th_m086",
+    "name": "MAGMA (Cobalt Ice Hollow Dusty)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 9,
+    "aspect": 1.846
+  },
+  {
+    "id": "rl_m001",
+    "name": "FREIGHT (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.355
+  },
+  {
+    "id": "rl_m002",
+    "name": "HOPPER (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.032
+  },
+  {
+    "id": "rl_m003",
+    "name": "GONDOLA (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.35
+  },
+  {
+    "id": "rl_m004",
+    "name": "TANKER (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.045
+  },
+  {
+    "id": "rl_m005",
+    "name": "SWITCH (Red/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.025
+  },
+  {
+    "id": "rl_m006",
+    "name": "SIDING (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.027
+  },
+  {
+    "id": "rl_m007",
+    "name": "MAINLINE (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.873
+  },
+  {
+    "id": "rl_m008",
+    "name": "BALLAST (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.286
+  },
+  {
+    "id": "rl_m009",
+    "name": "IRON (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.345
+  },
+  {
+    "id": "rl_m010",
+    "name": "COAL (Pink/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.368
+  },
+  {
+    "id": "rl_m011",
+    "name": "TIMBER (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.039
+  },
+  {
+    "id": "rl_m012",
+    "name": "GRAIN (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.682
+  },
+  {
+    "id": "rl_m013",
+    "name": "SLAG (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.368
+  },
+  {
+    "id": "rl_m014",
+    "name": "COKE (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.402
+  },
+  {
+    "id": "rl_m015",
+    "name": "DIESEL (Red/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.034
+  },
+  {
+    "id": "rl_m016",
+    "name": "STEAM (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.702
+  },
+  {
+    "id": "rl_m017",
+    "name": "CABOOSE (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.339
+  },
+  {
+    "id": "rl_m018",
+    "name": "EXPRESS (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.339
+  },
+  {
+    "id": "rl_m019",
+    "name": "LOCAL (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.684
+  },
+  {
+    "id": "rl_m020",
+    "name": "YARD (Pink/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.375
+  },
+  {
+    "id": "rl_m021",
+    "name": "DEPOT (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.732
+  },
+  {
+    "id": "rl_m022",
+    "name": "BRIDGE (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.043
+  },
+  {
+    "id": "rl_m023",
+    "name": "TUNNEL (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.043
+  },
+  {
+    "id": "rl_m024",
+    "name": "SUMMIT (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.041
+  },
+  {
+    "id": "rl_m025",
+    "name": "CANYON (Red/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.032
+  },
+  {
+    "id": "rl_m026",
+    "name": "RIVER (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.723
+  },
+  {
+    "id": "rl_m027",
+    "name": "VALLEY (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.084
+  },
+  {
+    "id": "rl_m028",
+    "name": "DESERT (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.052
+  },
+  {
+    "id": "rl_m029",
+    "name": "PRAIRIE (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.336
+  },
+  {
+    "id": "rl_m030",
+    "name": "MOUNTAIN (Pink/Navy Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.866
+  },
+  {
+    "id": "rl_m031",
+    "name": "COAST (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.709
+  },
+  {
+    "id": "rl_m032",
+    "name": "HARBOR (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.0
+  },
+  {
+    "id": "rl_m033",
+    "name": "UNION (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.714
+  },
+  {
+    "id": "rl_m034",
+    "name": "PACIFIC (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.327
+  },
+  {
+    "id": "rl_m035",
+    "name": "CENTRAL (Red/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.343
+  },
+  {
+    "id": "rl_m036",
+    "name": "NORTHERN (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.882
+  },
+  {
+    "id": "rl_m037",
+    "name": "SOUTHERN (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.873
+  },
+  {
+    "id": "rl_m038",
+    "name": "WESTERN (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.398
+  },
+  {
+    "id": "rl_m039",
+    "name": "EASTERN (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.286
+  },
+  {
+    "id": "rl_m040",
+    "name": "FRONTIER (Pink/Navy Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.88
+  },
+  {
+    "id": "rl_m041",
+    "name": "OUTLAW (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.032
+  },
+  {
+    "id": "rl_m042",
+    "name": "DRIFTER (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.357
+  },
+  {
+    "id": "rl_m043",
+    "name": "RAMBLER (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.318
+  },
+  {
+    "id": "rl_m044",
+    "name": "BANDIT (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.048
+  },
+  {
+    "id": "rl_m045",
+    "name": "PHANTOM (Red/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.291
+  },
+  {
+    "id": "rl_m046",
+    "name": "REAPER (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.002
+  },
+  {
+    "id": "rl_m047",
+    "name": "VANDAL (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.023
+  },
+  {
+    "id": "rl_m048",
+    "name": "BRUTAL (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.007
+  },
+  {
+    "id": "rl_m049",
+    "name": "SAVAGE (Black/White Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.02
+  },
+  {
+    "id": "rl_m050",
+    "name": "ROGUE (Pink/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.695
+  },
+  {
+    "id": "rl_m051",
+    "name": "REBEL (White/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.684
+  },
+  {
+    "id": "rl_m052",
+    "name": "CHAOS (Silver/Red Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.682
+  },
+  {
+    "id": "rl_m053",
+    "name": "THUNDER (Yellow/Black Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.375
+  },
+  {
+    "id": "rl_m054",
+    "name": "SHADOW (Sky/Navy Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.023
+  },
+  {
+    "id": "rl_m055",
+    "name": "MIDNIGHT (Red/White Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.886
+  },
+  {
+    "id": "rl_m056",
+    "name": "HIGHBALL (Lime/Black Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.852
+  },
+  {
+    "id": "rl_m057",
+    "name": "RAILROAD (Orange/Black Roller)",
+    "category": "Rollers",
+    "role": "wholecar",
+    "weight": 9,
+    "aspect": 2.825
+  },
+  {
+    "id": "rl_m058",
+    "name": "BOXCAR (Cream/Rust Roller)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.998
+  },
+  {
+    "id": "ch_m001",
+    "name": "Outlaw Anatomical Skull (Venom)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.757
+  },
+  {
+    "id": "ch_m002",
+    "name": "Crowned King Skull (Cosmic)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.859
+  },
+  {
+    "id": "ch_m003",
+    "name": "Sugar Skull Catrina (Cyber Lime)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.809
+  },
+  {
+    "id": "ch_m004",
+    "name": "Crowned Sugar Skull (Orchid)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.859
+  },
+  {
+    "id": "ch_m005",
+    "name": "Jolly Roger Skull & Bones (Tangerine)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.128
+  },
+  {
+    "id": "ch_m006",
+    "name": "Flaming 8-Ball Mascot (Neon Pink)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.926
+  },
+  {
+    "id": "ch_m007",
+    "name": "Grinning Yard Devil (Copper Teal)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.859
+  },
+  {
+    "id": "ch_m008",
+    "name": "All-Seeing Eye Pyramid (Coral Wave)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.923
+  },
+  {
+    "id": "ch_m009",
+    "name": "Winged Railroad Wheel (Emerald)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.537
+  },
+  {
+    "id": "ch_m010",
+    "name": "Spraying Aerosol Mascot (Graphite)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.576
+  },
+  {
+    "id": "ch_m011",
+    "name": "Midnight Freight Bat (Sunset)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.658
+  },
+  {
+    "id": "ch_m012",
+    "name": "Rail Yard Phantom (Hazard)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.713
+  },
+  {
+    "id": "ch_m013",
+    "name": "Cosmic Yard Alien (Royal Gold)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.748
+  },
+  {
+    "id": "ch_m014",
+    "name": "Lit Cartoon Bomb (Desert)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.646
+  },
+  {
+    "id": "ch_m015",
+    "name": "Ace of Spades Emblem (Inferno)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.829
+  },
+  {
+    "id": "ch_m016",
+    "name": "Dripping Broken Heart (Electric)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.04
+  },
+  {
+    "id": "ch_m017",
+    "name": "Five-Point Freight Crown (Mint Violet)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.255
+  },
+  {
+    "id": "ch_m018",
+    "name": "Lucky Seven Yard Dice (Cobalt Ice)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.266
+  },
+  {
+    "id": "ch_m019",
+    "name": "Railroad Compass Star (Bone Blood)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.965
+  },
+  {
+    "id": "ch_m020",
+    "name": "Yard Trident Crest (Arctic)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.729
+  },
+  {
+    "id": "ch_m021",
+    "name": "Iron Harbor Anchor (Crimson Gold)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.888
+  },
+  {
+    "id": "ch_m022",
+    "name": "Lucky Iron Horseshoe (Steel Red)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.092
+  },
+  {
+    "id": "ch_m023",
+    "name": "Midnight Crescent Moon (Lava)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.949
+  },
+  {
+    "id": "ch_m024",
+    "name": "Outlaw Anatomical Skull (Neon Cyan)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.757
+  },
+  {
+    "id": "ch_m025",
+    "name": "Crowned King Skull (Venom)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.859
+  },
+  {
+    "id": "ch_m026",
+    "name": "Sugar Skull Catrina (Cosmic)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.809
+  },
+  {
+    "id": "ch_m027",
+    "name": "Crowned Sugar Skull (Cyber Lime)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.859
+  },
+  {
+    "id": "ch_m028",
+    "name": "Jolly Roger Skull & Bones (Orchid)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.142
+  },
+  {
+    "id": "ch_m029",
+    "name": "Flaming 8-Ball Mascot (Tangerine)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.925
+  },
+  {
+    "id": "ch_m030",
+    "name": "Grinning Yard Devil (Neon Pink)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.857
+  },
+  {
+    "id": "ch_m031",
+    "name": "All-Seeing Eye Pyramid (Copper Teal)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.934
+  },
+  {
+    "id": "ch_m032",
+    "name": "Winged Railroad Wheel (Coral Wave)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.532
+  },
+  {
+    "id": "ch_m033",
+    "name": "Spraying Aerosol Mascot (Emerald)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.641
+  },
+  {
+    "id": "ch_m034",
+    "name": "Midnight Freight Bat (Graphite)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.613
+  },
+  {
+    "id": "ch_m035",
+    "name": "Rail Yard Phantom (Sunset)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.737
+  },
+  {
+    "id": "ch_m036",
+    "name": "Cosmic Yard Alien (Hazard)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.781
+  },
+  {
+    "id": "ch_m037",
+    "name": "Lit Cartoon Bomb (Royal Gold)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.713
+  },
+  {
+    "id": "ch_m038",
+    "name": "Ace of Spades Emblem (Desert)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.794
+  },
+  {
+    "id": "ch_m039",
+    "name": "Dripping Broken Heart (Inferno)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.048
+  },
+  {
+    "id": "ch_m040",
+    "name": "Five-Point Freight Crown (Electric)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.259
+  },
+  {
+    "id": "ch_m041",
+    "name": "Lucky Seven Yard Dice (Mint Violet)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.164
+  },
+  {
+    "id": "ch_m042",
+    "name": "Railroad Compass Star (Cobalt Ice)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.054
+  },
+  {
+    "id": "ch_m043",
+    "name": "Yard Trident Crest (Bone Blood)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.816
+  },
+  {
+    "id": "ch_m044",
+    "name": "Iron Harbor Anchor (Arctic)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.921
+  },
+  {
+    "id": "ch_m045",
+    "name": "Lucky Iron Horseshoe (Crimson Gold)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.065
+  },
+  {
+    "id": "ch_m046",
+    "name": "Midnight Crescent Moon (Steel Red)",
+    "category": "Characters",
+    "role": "both",
+    "weight": 8,
+    "aspect": 0.886
+  },
+  {
+    "id": "mk_m001",
+    "name": "BOZO TEXINO '48 \u2022 WESTBOUND (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.282
+  },
+  {
+    "id": "mk_m002",
+    "name": "COLOSSUS OF ROADS '72 \u2022 CHICAGO (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.233
+  },
+  {
+    "id": "mk_m003",
+    "name": "HERBY '55 \u2022 KC YARDS (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.837
+  },
+  {
+    "id": "mk_m004",
+    "name": "SMOKY JOE '49 \u2022 DENVER (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.111
+  },
+  {
+    "id": "mk_m005",
+    "name": "FREIGHT TRAIN FRED '61 \u2022 OMAHA (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.755
+  },
+  {
+    "id": "mk_m006",
+    "name": "COAL CAR CHARLIE '53 \u2022 PITTSBURGH (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.015
+  },
+  {
+    "id": "mk_m007",
+    "name": "STEAMBOAT BILL '50 \u2022 MEMPHIS (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.899
+  },
+  {
+    "id": "mk_m008",
+    "name": "IRON HORSE IKE '64 \u2022 ST LOUIS (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.873
+  },
+  {
+    "id": "mk_m009",
+    "name": "HIGHBALL HARRY '58 \u2022 CHEYENNE (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.159
+  },
+  {
+    "id": "mk_m010",
+    "name": "RED LANTERN LOU '52 \u2022 BUFFALO (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.491
+  },
+  {
+    "id": "mk_m011",
+    "name": "MIDNIGHT MIKE '67 \u2022 DETROIT (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.628
+  },
+  {
+    "id": "mk_m012",
+    "name": "SWITCHMAN SAM '47 \u2022 EL PASO (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.421
+  },
+  {
+    "id": "mk_m013",
+    "name": "ALLEY CAT AL '69 \u2022 OAKLAND (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.816
+  },
+  {
+    "id": "mk_m014",
+    "name": "BOXCAR BENNY '56 \u2022 PORTLAND (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.748
+  },
+  {
+    "id": "mk_m015",
+    "name": "TOMCAT TONY '74 \u2022 SEATTLE (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.882
+  },
+  {
+    "id": "mk_m016",
+    "name": "STRAY DOG DAN '63 \u2022 TUCSON (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.782
+  },
+  {
+    "id": "mk_m017",
+    "name": "NIGHT OWL NED '60 \u2022 DULUTH (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.73
+  },
+  {
+    "id": "mk_m018",
+    "name": "BARN OWL BOB '66 \u2022 SPOKANE (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.949
+  },
+  {
+    "id": "mk_m019",
+    "name": "HOOT OWL HANK '59 \u2022 BILLINGS (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.88
+  },
+  {
+    "id": "mk_m020",
+    "name": "WISEGUY WALT '71 \u2022 MINNEAPOLIS (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.042
+  },
+  {
+    "id": "mk_m021",
+    "name": "JAVA JACK '51 \u2022 NEW ORLEANS (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.569
+  },
+  {
+    "id": "mk_m022",
+    "name": "TIN CUP TED '57 \u2022 ATLANTA (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.674
+  },
+  {
+    "id": "mk_m023",
+    "name": "CAMPFIRE CARL '65 \u2022 FLAGSTAFF (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.474
+  },
+  {
+    "id": "mk_m024",
+    "name": "HOT COFFEE PETE '54 \u2022 KNOXVILLE (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.372
+  },
+  {
+    "id": "mk_m025",
+    "name": "BINDLE BOB '46 \u2022 SACRAMENTO (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.005
+  },
+  {
+    "id": "mk_m026",
+    "name": "RAMBLIN RICK '62 \u2022 ALBUQUERQUE (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.123
+  },
+  {
+    "id": "mk_m027",
+    "name": "DRIFTING DAVE '70 \u2022 SALT LAKE (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.792
+  },
+  {
+    "id": "mk_m028",
+    "name": "LONESOME LOU '58 \u2022 RENO (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.161
+  },
+  {
+    "id": "mk_m029",
+    "name": "HOBO KING HAL '68 \u2022 LOS ANGELES (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.573
+  },
+  {
+    "id": "mk_m030",
+    "name": "SAFE YARD SID '55 \u2022 FRESNO (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.897
+  },
+  {
+    "id": "mk_m031",
+    "name": "OPEN DOOR OTIS '61 \u2022 DALLAS (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.97
+  },
+  {
+    "id": "mk_m032",
+    "name": "KIND TOWN KEN '53 \u2022 HOUSTON (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.941
+  },
+  {
+    "id": "mk_m033",
+    "name": "RIVER RAT RAY '64 \u2022 CINCINNATI (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.832
+  },
+  {
+    "id": "mk_m034",
+    "name": "CREEK SIDE CAL '59 \u2022 LOUISVILLE (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.308
+  },
+  {
+    "id": "mk_m035",
+    "name": "MISSISSIPPI MAC '52 \u2022 VICKSBURG (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.918
+  },
+  {
+    "id": "mk_m036",
+    "name": "RIO GRANDE ROY '73 \u2022 PUEBLO (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.087
+  },
+  {
+    "id": "mk_m037",
+    "name": "DUSTY DAN '50 \u2022 AMARILLO (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.834
+  },
+  {
+    "id": "mk_m038",
+    "name": "RUSTY RAY '75 \u2022 CLEVELAND (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.139
+  },
+  {
+    "id": "mk_m039",
+    "name": "COPPERHEAD KID '77 \u2022 BUTTE (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.933
+  },
+  {
+    "id": "mk_m040",
+    "name": "GRAVEYARD GUS '79 \u2022 SCRANTON (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.674
+  },
+  {
+    "id": "mk_m041",
+    "name": "BLACKTOP BILL '76 \u2022 BALTIMORE (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.651
+  },
+  {
+    "id": "mk_m042",
+    "name": "SUNDOWN SLIM '66 \u2022 PHOENIX (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.938
+  },
+  {
+    "id": "mk_m043",
+    "name": "BOXCAR BETTY '78 \u2022 SAN ANTONIO (Blue Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.769
+  },
+  {
+    "id": "mk_m044",
+    "name": "SILVER DOLLAR '81 \u2022 LAS VEGAS (Orange Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.476
+  },
+  {
+    "id": "mk_m045",
+    "name": "RAILROAD RON '80 \u2022 TOPEKA (Pink Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 3.102
+  },
+  {
+    "id": "mk_m046",
+    "name": "FLATCAR FRANK '82 \u2022 WICHITA (White Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.59
+  },
+  {
+    "id": "mk_m047",
+    "name": "WHISTLE STOP '84 \u2022 ASHEVILLE (Yellow Chalk)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 10,
+    "aspect": 2.96
+  },
+  {
+    "id": "tg_m001",
+    "name": "ALL CITY FREIGHTS (White Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.627
+  },
+  {
+    "id": "tg_m002",
+    "name": "STAY UP OR SHUT UP (Crimson Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.298
+  },
+  {
+    "id": "tg_m003",
+    "name": "STEEL NEVER RUSTS (Cyan Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.63
+  },
+  {
+    "id": "tg_m004",
+    "name": "NO BRAKES NO MERCY (Orange Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.302
+  },
+  {
+    "id": "tg_m005",
+    "name": "KINGS OF THE YARD (Gold Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.252
+  },
+  {
+    "id": "tg_m006",
+    "name": "NIGHT SHIFT CREW (Lime Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.433
+  },
+  {
+    "id": "tg_m007",
+    "name": "ROLLING THROUGH (Yellow Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 2.805
+  },
+  {
+    "id": "tg_m008",
+    "name": "IRON ROAD FOREVER (White Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.542
+  },
+  {
+    "id": "tg_m009",
+    "name": "FROM COAST TO COAST (Sky Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.488
+  },
+  {
+    "id": "tg_m010",
+    "name": "PAINT THE WORLD (Pink Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.265
+  },
+  {
+    "id": "tg_m011",
+    "name": "GRAVEYARD SHIFT (Silver Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 2.667
+  },
+  {
+    "id": "tg_m012",
+    "name": "CATCHING OUT WEST (Coral Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.397
+  },
+  {
+    "id": "tg_m013",
+    "name": "FREIGHT YARD PHANTOMS (Cyan Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.653
+  },
+  {
+    "id": "tg_m014",
+    "name": "BOXCAR SYMPHONY (Yellow Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 2.514
+  },
+  {
+    "id": "tg_m015",
+    "name": "TRACKSIDE LEGENDS (Gold Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 3.498
+  },
+  {
+    "id": "tg_m016",
+    "name": "MIDNIGHT EXPRESS (White Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 2.857
+  },
+  {
+    "id": "tg_m017",
+    "name": "NO YARD TOO FAR (Orange Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.252
+  },
+  {
+    "id": "tg_m018",
+    "name": "CHROME AND RUST (Silver Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.387
+  },
+  {
+    "id": "tg_m019",
+    "name": "BORN ON THE RAILS (Crimson Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.232
+  },
+  {
+    "id": "tg_m020",
+    "name": "OUTLAWS OF STEEL (Lime Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 1.288
+  },
+  {
+    "id": "tg_m021",
+    "name": "FOREVER ROLLING (Pink Tag)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 8,
+    "aspect": 3.228
+  },
+  {
+    "id": "tg_m022",
+    "name": "Yard Tag Collage #3 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.667
+  },
+  {
+    "id": "tg_m023",
+    "name": "Yard Tag Collage #4 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.03
+  },
+  {
+    "id": "tg_m024",
+    "name": "Yard Tag Collage #5 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.574
+  },
+  {
+    "id": "tg_m025",
+    "name": "Yard Tag Collage #6 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.508
+  },
+  {
+    "id": "tg_m026",
+    "name": "Yard Tag Collage #7 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 3.507
+  },
+  {
+    "id": "tg_m027",
+    "name": "Yard Tag Collage #8 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.638
+  },
+  {
+    "id": "tg_m028",
+    "name": "Yard Tag Collage #9 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 3.363
+  },
+  {
+    "id": "tg_m029",
+    "name": "Yard Tag Collage #10 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.407
+  },
+  {
+    "id": "tg_m030",
+    "name": "Yard Tag Collage #11 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.235
+  },
+  {
+    "id": "tg_m031",
+    "name": "Yard Tag Collage #12 (Multi)",
+    "category": "Tags & Slogans",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.943
+  },
+  {
+    "id": "st_m001",
+    "name": "Primer Grey Buff + KNOT Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.106
+  },
+  {
+    "id": "st_m002",
+    "name": "Oxide Red Buff + VOLT Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.065
+  },
+  {
+    "id": "st_m003",
+    "name": "Charcoal Black Buff + GRIM Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.01
+  },
+  {
+    "id": "st_m004",
+    "name": "Boxcar Rust Buff + TIDE Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.16
+  },
+  {
+    "id": "st_m005",
+    "name": "Rail Blue Buff + JINX Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.133
+  },
+  {
+    "id": "st_m006",
+    "name": "Mustard Primer Buff + WASP Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.992
+  },
+  {
+    "id": "st_m007",
+    "name": "Shop Green Buff + KNIFE Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.065
+  },
+  {
+    "id": "st_m008",
+    "name": "Cream Patch Buff + VIPER Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 2.069
+  },
+  {
+    "id": "st_m009",
+    "name": "Slate Grey Buff + JOKER Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.963
+  },
+  {
+    "id": "st_m010",
+    "name": "Weathered Tan Buff + VENOM Re-Tag",
+    "category": "Stencils & Buffs",
+    "role": "primary",
+    "weight": 9,
+    "aspect": 1.953
+  },
+  {
+    "id": "st_m011",
+    "name": "Skull & Bones Stencil (White)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.31
+  },
+  {
+    "id": "st_m012",
+    "name": "Winged Wheel Stencil (Orange)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.592
+  },
+  {
+    "id": "st_m013",
+    "name": "Biohazard Trefoil Stencil (Cyan)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.015
+  },
+  {
+    "id": "st_m014",
+    "name": "Circled Star Stencil (Pink)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.041
+  },
+  {
+    "id": "st_m015",
+    "name": "Royal Crown Stencil (Black)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.451
+  },
+  {
+    "id": "st_m016",
+    "name": "High Voltage Stencil (Sky)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 0.671
+  },
+  {
+    "id": "st_m017",
+    "name": "Freight Compass Stencil (White)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.027
+  },
+  {
+    "id": "st_m018",
+    "name": "Night Bat Stencil (Orange)",
+    "category": "Stencils & Buffs",
+    "role": "accent",
+    "weight": 8,
+    "aspect": 1.761
+  },
+  {
+    "id": "wc_m001",
+    "name": "TITAN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.859
+  },
+  {
+    "id": "wc_m002",
+    "name": "KRAKEN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.948
+  },
+  {
+    "id": "wc_m003",
+    "name": "BEHEMOTH Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.052
+  },
+  {
+    "id": "wc_m004",
+    "name": "LEVIATHAN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.053
+  },
+  {
+    "id": "wc_m005",
+    "name": "VIKING Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.0
+  },
+  {
+    "id": "wc_m006",
+    "name": "SPARTAN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.038
+  },
+  {
+    "id": "wc_m007",
+    "name": "RONIN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.855
+  },
+  {
+    "id": "wc_m008",
+    "name": "SHOGUN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.938
+  },
+  {
+    "id": "wc_m009",
+    "name": "MONOLITH Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.046
+  },
+  {
+    "id": "wc_m010",
+    "name": "OBELISK Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.962
+  },
+  {
+    "id": "wc_m011",
+    "name": "FORTRESS Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.059
+  },
+  {
+    "id": "wc_m012",
+    "name": "CITADEL Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.934
+  },
+  {
+    "id": "wc_m013",
+    "name": "BASTION Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.002
+  },
+  {
+    "id": "wc_m014",
+    "name": "VANGUARD Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.952
+  },
+  {
+    "id": "wc_m015",
+    "name": "SENTINEL Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.032
+  },
+  {
+    "id": "wc_m016",
+    "name": "WARDEN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.022
+  },
+  {
+    "id": "wc_m017",
+    "name": "OVERLORD Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.064
+  },
+  {
+    "id": "wc_m018",
+    "name": "WARLORD Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.986
+  },
+  {
+    "id": "wc_m019",
+    "name": "TYRANT Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.004
+  },
+  {
+    "id": "wc_m020",
+    "name": "EMPEROR Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.972
+  },
+  {
+    "id": "wc_m021",
+    "name": "MONARCH Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.042
+  },
+  {
+    "id": "wc_m022",
+    "name": "SOVEREIGN Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.055
+  },
+  {
+    "id": "wc_m023",
+    "name": "REVENANT Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.058
+  },
+  {
+    "id": "wc_m024",
+    "name": "WRAITH Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 2.92
+  },
+  {
+    "id": "wc_m025",
+    "name": "DRIFTER Towering Skull Wholecar",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 12,
+    "aspect": 3.05
+  },
+  {
+    "id": "wc_m026",
+    "name": "CRUX (Skyline Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m027",
+    "name": "ZION (Lightning Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m028",
+    "name": "CROW (Cosmos Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m029",
+    "name": "FANG (Tiger Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m030",
+    "name": "ICON (Checker Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m031",
+    "name": "LYNX (Inferno Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m032",
+    "name": "ONYX (Synthwave Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m033",
+    "name": "RAZE (Iron Gears Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m034",
+    "name": "URGE (Toxic Ooze Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m035",
+    "name": "XENO (Mountain Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m036",
+    "name": "ACID (Skyline Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m037",
+    "name": "DART (Lightning Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m038",
+    "name": "GRIM (Cosmos Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m039",
+    "name": "KING (Tiger Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m040",
+    "name": "NEON (Checker Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m041",
+    "name": "RAGE (Inferno Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m042",
+    "name": "VICE (Synthwave Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m043",
+    "name": "AXEL (Iron Gears Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m044",
+    "name": "DRAG (Toxic Ooze Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m045",
+    "name": "HYPE (Mountain Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m046",
+    "name": "LURK (Skyline Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m047",
+    "name": "OPUS (Lightning Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m048",
+    "name": "SLAG (Cosmos Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m049",
+    "name": "WASP (Tiger Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m050",
+    "name": "BLITZ (Checker Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m051",
+    "name": "EMBER (Inferno Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m052",
+    "name": "HAVOC (Synthwave Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m053",
+    "name": "LUNAR (Iron Gears Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m054",
+    "name": "ORBIT (Toxic Ooze Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m055",
+    "name": "ROGUE (Mountain Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m056",
+    "name": "ULTRA (Skyline Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m057",
+    "name": "YIELD (Lightning Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m058",
+    "name": "COBRA (Cosmos Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m059",
+    "name": "GHOST (Tiger Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "wc_m060",
+    "name": "JOKER (Checker Wholecar)",
+    "category": "Wholecars",
+    "role": "wholecar",
+    "weight": 11,
+    "aspect": 3.044
+  },
+  {
+    "id": "e2e_m001",
+    "name": "KAZE \u2022 CLAW Brick E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m002",
+    "name": "ROOK \u2022 EDGE Clouds E2E (Arctic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.774
+  },
+  {
+    "id": "e2e_m003",
+    "name": "SNAG \u2022 GRIM Splash E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m004",
+    "name": "RIFT \u2022 JAZZ Flames E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.837
+  },
+  {
+    "id": "e2e_m005",
+    "name": "ZION \u2022 LAVA Brick E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.762
+  },
+  {
+    "id": "e2e_m006",
+    "name": "BYTE \u2022 NEON Clouds E2E (Electric)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.765
+  },
+  {
+    "id": "e2e_m007",
+    "name": "DUKE \u2022 PIKE Splash E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m008",
+    "name": "FANG \u2022 SCAR Flames E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.951
+  },
+  {
+    "id": "e2e_m009",
+    "name": "HEX \u2022 VICE Brick E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m010",
+    "name": "JADE \u2022 ZEAL Clouds E2E (Hazard)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m011",
+    "name": "LYNX \u2022 BANE Splash E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m012",
+    "name": "NOVA \u2022 DRAG Flames E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.765
+  },
+  {
+    "id": "e2e_m013",
+    "name": "PYRO \u2022 GALE Brick E2E (Cyber Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m014",
+    "name": "RAZE \u2022 JINX Clouds E2E (Coral Wave)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.774
+  },
+  {
+    "id": "e2e_m015",
+    "name": "TUSK \u2022 LURK Splash E2E (Royal Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m016",
+    "name": "VOLT \u2022 NERO Flames E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.828
+  },
+  {
+    "id": "e2e_m017",
+    "name": "XENO \u2022 PUNK Brick E2E (Lava)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.908
+  },
+  {
+    "id": "e2e_m018",
+    "name": "ZERO \u2022 SLAG Clouds E2E (Orchid)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m019",
+    "name": "BOLT \u2022 VAMP Splash E2E (Emerald)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m020",
+    "name": "DART \u2022 YANK Flames E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.8
+  },
+  {
+    "id": "e2e_m021",
+    "name": "FURY \u2022 BLITZ Brick E2E (Bone Blood)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m022",
+    "name": "HALO \u2022 DRIFT Clouds E2E (Neon Cyan)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m023",
+    "name": "KING \u2022 FROST Splash E2E (Tangerine)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m024",
+    "name": "MIST \u2022 HAVOC Flames E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.96
+  },
+  {
+    "id": "e2e_m025",
+    "name": "OMEN \u2022 KNIFE Brick E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m026",
+    "name": "RAGE \u2022 METRO Clouds E2E (Arctic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.828
+  },
+  {
+    "id": "e2e_m027",
+    "name": "TIDE \u2022 ORBIT Splash E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m028",
+    "name": "WOLF \u2022 QUAKE Flames E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m029",
+    "name": "AXEL \u2022 SPARK Brick E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m030",
+    "name": "COIL \u2022 ULTRA Clouds E2E (Electric)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m031",
+    "name": "FLUX \u2022 WRECK Splash E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m032",
+    "name": "HYPE \u2022 ZEBRA Flames E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m033",
+    "name": "KINK \u2022 COBRA Brick E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.748
+  },
+  {
+    "id": "e2e_m034",
+    "name": "MOJO \u2022 FLARE Clouds E2E (Hazard)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.8
+  },
+  {
+    "id": "e2e_m035",
+    "name": "OPUS \u2022 HYDRA Splash E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m036",
+    "name": "RECK \u2022 JOKER Flames E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.931
+  },
+  {
+    "id": "e2e_m037",
+    "name": "TORQ \u2022 LASER Brick E2E (Cyber Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m038",
+    "name": "WASP \u2022 NOMAD Clouds E2E (Coral Wave)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m039",
+    "name": "ZING \u2022 PULSE Splash E2E (Royal Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m040",
+    "name": "CRASH \u2022 SHARK Flames E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.893
+  },
+  {
+    "id": "e2e_m041",
+    "name": "EMBER \u2022 URBAN Brick E2E (Lava)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m042",
+    "name": "GRIND \u2022 WATCH Clouds E2E (Orchid)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m043",
+    "name": "JETTY \u2022 VEX Splash E2E (Emerald)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m044",
+    "name": "LUNAR \u2022 JOLT Flames E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m045",
+    "name": "NITRO \u2022 CRUX Brick E2E (Bone Blood)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m046",
+    "name": "PRISM \u2022 KILO Clouds E2E (Neon Cyan)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m047",
+    "name": "ROGUE \u2022 MACE Splash E2E (Tangerine)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m048",
+    "name": "TOXIC \u2022 CROW Flames E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.883
+  },
+  {
+    "id": "e2e_m049",
+    "name": "VIPER \u2022 ECHO Brick E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m050",
+    "name": "YIELD \u2022 GLOW Clouds E2E (Arctic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m051",
+    "name": "BARON \u2022 ICON Splash E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m052",
+    "name": "DEMON \u2022 KNOT Flames E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.951
+  },
+  {
+    "id": "e2e_m053",
+    "name": "GHOST \u2022 MARS Brick E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.834
+  },
+  {
+    "id": "e2e_m054",
+    "name": "IRONX \u2022 ONYX Clouds E2E (Electric)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.855
+  },
+  {
+    "id": "e2e_m055",
+    "name": "KARMA \u2022 QUAD Splash E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m056",
+    "name": "MAGMA \u2022 SHIV Flames E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.96
+  },
+  {
+    "id": "e2e_m057",
+    "name": "OUTLAW \u2022 URGE Brick E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.908
+  },
+  {
+    "id": "e2e_m058",
+    "name": "REBEL \u2022 WARP Clouds E2E (Hazard)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m059",
+    "name": "TIGER \u2022 YETI Splash E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m060",
+    "name": "VENOM \u2022 ACID Flames E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m061",
+    "name": "KAZE \u2022 CLAW Brick E2E (Cyber Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.444
+  },
+  {
+    "id": "e2e_m062",
+    "name": "ROOK \u2022 EDGE Clouds E2E (Coral Wave)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m063",
+    "name": "SNAG \u2022 GRIM Splash E2E (Royal Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.756
+  },
+  {
+    "id": "e2e_m064",
+    "name": "RIFT \u2022 JAZZ Flames E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m065",
+    "name": "ZION \u2022 LAVA Brick E2E (Lava)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.651
+  },
+  {
+    "id": "e2e_m066",
+    "name": "SLASHER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.819
+  },
+  {
+    "id": "e2e_m067",
+    "name": "BRAWLER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.299
+  },
+  {
+    "id": "e2e_m068",
+    "name": "SHREDDER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.428
+  },
+  {
+    "id": "e2e_m069",
+    "name": "RIPPER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.152
+  },
+  {
+    "id": "e2e_m070",
+    "name": "CRUSHER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.384
+  },
+  {
+    "id": "e2e_m071",
+    "name": "SCARRED Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.11
+  },
+  {
+    "id": "e2e_m072",
+    "name": "WICKED Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.994
+  },
+  {
+    "id": "e2e_m073",
+    "name": "SAVAGE Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.751
+  },
+  {
+    "id": "e2e_m074",
+    "name": "HAVOC Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.489
+  },
+  {
+    "id": "e2e_m075",
+    "name": "MAYHEM Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.02
+  },
+  {
+    "id": "e2e_m076",
+    "name": "ANARCHY Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.088
+  },
+  {
+    "id": "e2e_m077",
+    "name": "RECKLESS Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.362
+  },
+  {
+    "id": "e2e_m078",
+    "name": "ROTTEN Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.343
+  },
+  {
+    "id": "e2e_m079",
+    "name": "BRUTAL Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.798
+  },
+  {
+    "id": "e2e_m080",
+    "name": "DREAD Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.444
+  },
+  {
+    "id": "e2e_m081",
+    "name": "FURY Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.54
+  },
+  {
+    "id": "e2e_m082",
+    "name": "WRATH Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.681
+  },
+  {
+    "id": "e2e_m083",
+    "name": "TORCH Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.438
+  },
+  {
+    "id": "e2e_m084",
+    "name": "BLIGHT Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.083
+  },
+  {
+    "id": "e2e_m085",
+    "name": "CURSED Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.603
+  },
+  {
+    "id": "e2e_m086",
+    "name": "HEXED Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.176
+  },
+  {
+    "id": "e2e_m087",
+    "name": "SPECTER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.124
+  },
+  {
+    "id": "e2e_m088",
+    "name": "PHANTOM Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.396
+  },
+  {
+    "id": "e2e_m089",
+    "name": "VENOM Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.245
+  },
+  {
+    "id": "e2e_m090",
+    "name": "WARLOCK Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.863
+  },
+  {
+    "id": "e2e_m091",
+    "name": "BANSHEE Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.301
+  },
+  {
+    "id": "e2e_m092",
+    "name": "VULTURE Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.958
+  },
+  {
+    "id": "e2e_m093",
+    "name": "JACKAL Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.605
+  },
+  {
+    "id": "e2e_m094",
+    "name": "PANTHER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.408
+  },
+  {
+    "id": "e2e_m095",
+    "name": "VIPER Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.018
+  },
+  {
+    "id": "e2e_m096",
+    "name": "SCORPION Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.244
+  },
+  {
+    "id": "e2e_m097",
+    "name": "DRAGON Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.263
+  },
+  {
+    "id": "e2e_m098",
+    "name": "INFERNO Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 2.929
+  },
+  {
+    "id": "e2e_m099",
+    "name": "TEMPEST Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 4.316
+  },
+  {
+    "id": "e2e_m100",
+    "name": "ECLIPSE Razor Metal E2E",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.981
+  },
+  {
+    "id": "e2e_m101",
+    "name": "BYTE & GALE Skull Flame E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m102",
+    "name": "ECHO & KINK Skull Flame E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m103",
+    "name": "HEX & NERO Skull Flame E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m104",
+    "name": "KNOT & RECK Skull Flame E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m105",
+    "name": "NOVA & VAMP Skull Flame E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.52
+  },
+  {
+    "id": "e2e_m106",
+    "name": "QUAD & ZING Skull Flame E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.575
+  },
+  {
+    "id": "e2e_m107",
+    "name": "TUSK & DRIFT Skull Flame E2E (Cyber Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.527
+  },
+  {
+    "id": "e2e_m108",
+    "name": "WARP & GRIND Skull Flame E2E (Royal Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.514
+  },
+  {
+    "id": "e2e_m109",
+    "name": "ZERO & KNIFE Skull Flame E2E (Lava)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m110",
+    "name": "CLAW & NITRO Skull Flame E2E (Emerald)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m111",
+    "name": "FURY & QUAKE Skull Flame E2E (Bone Blood)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m112",
+    "name": "JAZZ & TOXIC Skull Flame E2E (Tangerine)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m113",
+    "name": "MIST & WRECK Skull Flame E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.514
+  },
+  {
+    "id": "e2e_m114",
+    "name": "PIKE & BARON Skull Flame E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m115",
+    "name": "TIDE & FLARE Skull Flame E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.439
+  },
+  {
+    "id": "e2e_m116",
+    "name": "ZEAL & IRONX Skull Flame E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.475
+  },
+  {
+    "id": "e2e_m117",
+    "name": "COIL & LASER Skull Flame E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.575
+  },
+  {
+    "id": "e2e_m118",
+    "name": "GALE & OUTLAW Skull Flame E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.439
+  },
+  {
+    "id": "e2e_m119",
+    "name": "KINK & SHARK Skull Flame E2E (Cyber Lime)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m120",
+    "name": "NERO & VENOM Skull Flame E2E (Royal Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.536
+  },
+  {
+    "id": "e2e_m121",
+    "name": "RECK & VEX Skull Flame E2E (Lava)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.439
+  },
+  {
+    "id": "e2e_m122",
+    "name": "VAMP & SNAG Skull Flame E2E (Emerald)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m123",
+    "name": "ZING & KILO Skull Flame E2E (Bone Blood)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m124",
+    "name": "DRIFT & BYTE Skull Flame E2E (Tangerine)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.6
+  },
+  {
+    "id": "e2e_m125",
+    "name": "GRIND & ECHO Skull Flame E2E (Inferno)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m126",
+    "name": "KNIFE & HEX Skull Flame E2E (Venom)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m127",
+    "name": "NITRO & KNOT Skull Flame E2E (Sunset)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.623
+  },
+  {
+    "id": "e2e_m128",
+    "name": "QUAKE & NOVA Skull Flame E2E (Crimson Gold)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m129",
+    "name": "TOXIC & QUAD Skull Flame E2E (Copper Teal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.568
+  },
+  {
+    "id": "e2e_m130",
+    "name": "WRECK & TUSK Skull Flame E2E (Mint Violet)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 15,
+    "aspect": 3.607
+  },
+  {
+    "id": "e2e_m131",
+    "name": "IRON HORSES Slab Banner E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m132",
+    "name": "YARD KINGS Slab Banner E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m133",
+    "name": "RUST BELT Slab Banner E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m134",
+    "name": "BOXCAR BANDITS Slab Banner E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m135",
+    "name": "STEEL DRIFTERS Slab Banner E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m136",
+    "name": "COAL TRAIN Slab Banner E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m137",
+    "name": "FREIGHT GHOSTS Slab Banner E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m138",
+    "name": "NIGHT OWLS Slab Banner E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m139",
+    "name": "HIGHBALL CREW Slab Banner E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m140",
+    "name": "WESTBOUND Slab Banner E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.954
+  },
+  {
+    "id": "e2e_m141",
+    "name": "RAIL RUNNERS Slab Banner E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m142",
+    "name": "BLACK DIAMOND Slab Banner E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m143",
+    "name": "SMOKESTACK Slab Banner E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.954
+  },
+  {
+    "id": "e2e_m144",
+    "name": "IRON OUTLAWS Slab Banner E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.954
+  },
+  {
+    "id": "e2e_m145",
+    "name": "TRACKSIDE Slab Banner E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 5.128
+  },
+  {
+    "id": "e2e_m146",
+    "name": "DEADHEADS Slab Banner E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m147",
+    "name": "SWITCHYARD Slab Banner E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m148",
+    "name": "MAINLINE Slab Banner E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m149",
+    "name": "MIDNIGHT RUN Slab Banner E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 5.442
+  },
+  {
+    "id": "e2e_m150",
+    "name": "DARK HORSE Slab Banner E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m151",
+    "name": "CHROME CREW Slab Banner E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m152",
+    "name": "LONE WOLVES Slab Banner E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m153",
+    "name": "GHOST LINE Slab Banner E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m154",
+    "name": "ROLLING STEEL Slab Banner E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m155",
+    "name": "HEAVY METAL Slab Banner E2E (Neon Pink)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m156",
+    "name": "REDLINE CREW Slab Banner E2E (Cosmic)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m157",
+    "name": "LAST FREIGHT Slab Banner E2E (Steel Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 4.372
+  },
+  {
+    "id": "e2e_m158",
+    "name": "YARD DOGS Slab Banner E2E (Cobalt Ice)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 5.128
+  },
+  {
+    "id": "e2e_m159",
+    "name": "OLD IRON Slab Banner E2E (Desert)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  },
+  {
+    "id": "e2e_m160",
+    "name": "FREIGHT KINGS Slab Banner E2E (Graphite)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 14,
+    "aspect": 3.902
+  }
+]

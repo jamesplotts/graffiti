@@ -3,7 +3,7 @@
   "version": "__VERSION__",
   "name": "Graffiti",
   "author": "jamesplotts",
-  "description": "155 railcar graffiti overlays (46 full-car-length ground-reach end-to-ends, 19 full-height wholecar murals, wildstyle burners, chrome throw-ups, house-paint rollers, characters, hobo chalk monikers, tags, slogans, stencils, and buffed patches) projected over any livery on every car in the game — with both manual and automatic modes.",
+  "description": "1,000 railcar graffiti overlays (209 full-car-length ground-reach end-to-ends, 80 full-height wholecar murals including the OZZY rock-legend gondola tribute, 100 wildstyle burners, 100 chrome & bubble throw-ups, 70 house-paint rollers, 60 characters, 60 hobo chalk monikers, 45 tags & slogans, 26 stencils & buffs, plus 250 small scattered yard scribbles, crew tags & street emblems) projected over any livery on every car in the game — with independent Main & Scribble percentage sliders and both manual & automatic modes.",
   "assemblies": [
     "Graffiti.dll"
   ],

@@ -14,7 +14,7 @@ namespace Graffiti
         [JsonProperty("file")] public string File { get; set; }
         [JsonProperty("name")] public string Name { get; set; }
         [JsonProperty("category")] public string Category { get; set; }
-        [JsonProperty("role")] public string Role { get; set; }       // "primary", "wholecar", "accent", "both"
+        [JsonProperty("role")] public string Role { get; set; }       // "primary", "wholecar", "end2end", "accent", "both", "scribble"
         [JsonProperty("weight")] public int Weight { get; set; } = 10;
         [JsonProperty("aspect")] public float Aspect { get; set; } = 2.0f;
     }
@@ -40,6 +40,7 @@ namespace Graffiti
 
     internal static class GraffitiCatalog
     {
+        // Main artwork categories (toggled under Allowed Styles in Settings)
         public static readonly string[] CategoryOrder =
         {
             "End-to-Ends",
@@ -53,15 +54,35 @@ namespace Graffiti
             "Stencils & Buffs",
         };
 
+        // All browsable categories including Yard Scribbles
+        public static readonly string[] PickerCategoryOrder =
+        {
+            "End-to-Ends",
+            "Wholecars",
+            "Wildstyle",
+            "Throw-Ups",
+            "Rollers",
+            "Characters",
+            "Monikers",
+            "Tags & Slogans",
+            "Stencils & Buffs",
+            "Scribbles",
+        };
+
         private static readonly List<GraffitiEntry> AllEntries = new List<GraffitiEntry>();
+        private static readonly List<GraffitiEntry> ScribbleEntries = new List<GraffitiEntry>();
+        private static readonly List<GraffitiEntry> MainEntries = new List<GraffitiEntry>();
         private static readonly Dictionary<string, GraffitiEntry> ById = new Dictionary<string, GraffitiEntry>(StringComparer.OrdinalIgnoreCase);
         private static readonly Dictionary<string, CarPanelDef> Panels = new Dictionary<string, CarPanelDef>(StringComparer.OrdinalIgnoreCase);
 
         public static IReadOnlyList<GraffitiEntry> All => AllEntries;
+        public static IReadOnlyList<GraffitiEntry> Scribbles => ScribbleEntries;
 
         public static void Load(string modDirectory)
         {
             AllEntries.Clear();
+            ScribbleEntries.Clear();
+            MainEntries.Clear();
             ById.Clear();
             Panels.Clear();
 
@@ -79,6 +100,10 @@ namespace Graffiti
                                 continue;
                             AllEntries.Add(e);
                             ById[e.Id] = e;
+                            if (string.Equals(e.Role, "scribble", StringComparison.OrdinalIgnoreCase))
+                                ScribbleEntries.Add(e);
+                            else
+                                MainEntries.Add(e);
                         }
                     }
                 }
@@ -106,12 +131,14 @@ namespace Graffiti
                 }
             }
 
-            ModEntry.Log?.Info($"Graffiti: loaded {AllEntries.Count} graffiti overlays and {Panels.Count} car panel layouts.");
+            ModEntry.Log?.Info($"Graffiti: loaded {AllEntries.Count} graffiti overlays ({MainEntries.Count} main + {ScribbleEntries.Count} scribbles) and {Panels.Count} car panel layouts.");
         }
 
         public static void Unload()
         {
             AllEntries.Clear();
+            ScribbleEntries.Clear();
+            MainEntries.Clear();
             ById.Clear();
             Panels.Clear();
         }
@@ -123,11 +150,25 @@ namespace Graffiti
             return ById.TryGetValue(id, out GraffitiEntry e) ? e : null;
         }
 
-        public static List<GraffitiEntry> ForCategory(string category)
+        public static List<GraffitiEntry> ForCategory(string category, string searchQuery = null)
         {
-            if (string.IsNullOrEmpty(category) || category == "All")
-                return new List<GraffitiEntry>(AllEntries);
-            return AllEntries.Where(e => string.Equals(e.Category, category, StringComparison.OrdinalIgnoreCase)).ToList();
+            IEnumerable<GraffitiEntry> src = AllEntries;
+            bool hasSearch = !string.IsNullOrWhiteSpace(searchQuery);
+            string q = hasSearch ? searchQuery.Trim() : null;
+
+            // When searching across "All", search all 1,000 entries; otherwise respect category filter.
+            if (!string.IsNullOrEmpty(category) && !string.Equals(category, "All", StringComparison.OrdinalIgnoreCase))
+                src = src.Where(e => string.Equals(e.Category, category, StringComparison.OrdinalIgnoreCase));
+
+            if (hasSearch)
+            {
+                src = src.Where(e =>
+                    (e.Name != null && e.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0) ||
+                    (e.Id != null && e.Id.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0) ||
+                    (e.Category != null && e.Category.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0));
+            }
+
+            return src.ToList();
         }
 
         public static CarPanelDef PanelFor(Car car)
@@ -168,7 +209,6 @@ namespace Graffiti
                         continue;
                     Vector3 c = inv.MultiplyPoint3x4(b.center);
                     Vector3 ext = b.extents;
-                    // Conservative local-space bounds
                     var lb = new Bounds(c, ext * 2f);
                     if (!found)
                     {
@@ -215,19 +255,36 @@ namespace Graffiti
             };
         }
 
-        // Picks a weighted random overlay appropriate for the slot & car shape.
+        // Picks a random small yard scribble / crew tag / street symbol.
+        public static GraffitiEntry PickRandomScribble(System.Random rng, HashSet<string> usedIds = null)
+        {
+            if (ScribbleEntries.Count == 0)
+                return null;
+
+            for (int attempt = 0; attempt < 12; attempt++)
+            {
+                GraffitiEntry cand = ScribbleEntries[rng.Next(ScribbleEntries.Count)];
+                if (usedIds == null || !usedIds.Contains(cand.Id))
+                    return cand;
+            }
+            return ScribbleEntries[rng.Next(ScribbleEntries.Count)];
+        }
+
+        // Picks a weighted random main/accent overlay appropriate for the slot & car shape.
         public static GraffitiEntry PickRandom(System.Random rng, CarPanelDef panel, bool accentSlot, HashSet<string> allowedCategories, string excludeId = null)
         {
-            if (AllEntries.Count == 0)
+            List<GraffitiEntry> source = MainEntries.Count > 0 ? MainEntries : AllEntries;
+            if (source.Count == 0)
                 return null;
 
             bool skinny = panel != null && panel.Height < 0.65f; // flatcar side sills
             bool narrow = panel != null && panel.Length < 3.0f;  // steam loco cabs
 
             var pool = new List<GraffitiEntry>();
+            var weights = new List<int>();
             int totalWeight = 0;
 
-            foreach (GraffitiEntry e in AllEntries)
+            foreach (GraffitiEntry e in source)
             {
                 if (e.Id == excludeId)
                     continue;
@@ -249,50 +306,43 @@ namespace Graffiti
                 else
                 {
                     if (skinny && e.Aspect < 1.5f)
-                        w = Math.Max(1, w / 5); // flatcar sills strongly prefer wide strips/tags/rollers
+                        w = Math.Max(1, w / 5);
                     if (narrow && (e.Role == "wholecar" || e.Role == "end2end"))
-                        continue; // steam loco cabs are short panels
+                        continue;
                     if (!narrow && e.Role == "end2end")
-                        w *= 2; // full-car-length ground-reach pieces are the classic freight look
+                        w *= 2;
                     if (e.Role == "accent" && !skinny && !narrow)
                         w = Math.Max(1, w / 3);
                 }
 
                 pool.Add(e);
+                weights.Add(w);
                 totalWeight += w;
             }
 
             if (pool.Count == 0)
             {
-                // Fallback ignoring role/category constraints if user unchecked all matching categories
-                foreach (GraffitiEntry e in AllEntries)
+                foreach (GraffitiEntry e in source)
                 {
                     if (e.Id != excludeId && (allowedCategories == null || allowedCategories.Count == 0 || allowedCategories.Contains(e.Category)))
                     {
+                        int w = Math.Max(1, e.Weight);
                         pool.Add(e);
-                        totalWeight += Math.Max(1, e.Weight);
+                        weights.Add(w);
+                        totalWeight += w;
                     }
                 }
             }
             if (pool.Count == 0)
-                return AllEntries[rng.Next(AllEntries.Count)];
+                return source[rng.Next(source.Count)];
 
             int roll = rng.Next(totalWeight);
             int acc = 0;
-            foreach (GraffitiEntry e in pool)
+            for (int i = 0; i < pool.Count; i++)
             {
-                int w = Math.Max(1, e.Weight);
-                if (accentSlot)
-                    w = e.Role == "accent" ? w * 3 : e.Role == "both" ? w * 2 : Math.Max(1, w / 4);
-                else if (skinny && e.Aspect < 1.5f)
-                    w = Math.Max(1, w / 5);
-                else if (!narrow && e.Role == "end2end")
-                    w *= 2;
-                else if (e.Role == "accent" && !skinny && !narrow)
-                    w = Math.Max(1, w / 3);
-                acc += w;
+                acc += weights[i];
                 if (roll < acc)
-                    return e;
+                    return pool[i];
             }
             return pool[pool.Count - 1];
         }

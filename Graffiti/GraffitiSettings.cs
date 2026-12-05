@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using Game.State;
 using Helpers;
 using KeyValue.Runtime;
@@ -9,8 +8,8 @@ using Model;
 namespace Graffiti
 {
     // World-level Graffiti settings stored in the save's GameKeyValueObject so Auto/Manual
-    // preference, coverage density, allowed car types, and allowed styles persist with the
-    // save and stay in sync in multiplayer.
+    // preference, main graffiti percentage, small scribble percentage, max scribbles per side,
+    // allowed car types, and allowed styles persist with the save and stay in sync in multiplayer.
     internal static class GraffitiSettings
     {
         private const string SaveKey = "graffiti.settings";
@@ -18,7 +17,9 @@ namespace Graffiti
         // Fallback values when no save is open yet.
         private static bool _fallbackAuto;
         private static float _fallbackCoverage = 0.45f;
-        private static float _fallbackAccentChance = 0.55f;
+        private static float _fallbackScribbleCoverage = 0.65f;
+        private static int _fallbackMaxScribbles = 3;
+        private static float _fallbackAccentChance = 0.50f;
         private static int _fallbackWeathering = 1; // 0 = Fresh, 1 = Realistic Mix, 2 = Weathered
         private static int _fallbackWorldSeed = 1;
         private static bool _fallbackFreight = true;
@@ -63,6 +64,7 @@ namespace Graffiti
             }
         }
 
+        // Percentage (0.0 .. 1.0) of eligible cars that receive main graffiti pieces.
         public static float AutoCoverage
         {
             get => TryProps(out var p) ? Clamp01(p["coverage"].FloatValueOrDefault(0.45f)) : _fallbackCoverage;
@@ -76,9 +78,37 @@ namespace Graffiti
             }
         }
 
+        // Percentage (0.0 .. 1.0) of eligible cars that receive random small yard scribbles / crew tags / symbols.
+        public static float ScribbleCoverage
+        {
+            get => TryProps(out var p) ? Clamp01(p["scCov"].FloatValueOrDefault(0.65f)) : _fallbackScribbleCoverage;
+            set
+            {
+                float v = Clamp01(value);
+                _fallbackScribbleCoverage = v;
+                if (TryProps(out var p) && p.AuthorizedToWrite)
+                    p["scCov"] = Value.Float(v);
+                GraffitiManager.RefreshAllCars();
+            }
+        }
+
+        // Maximum random small scribbles scattered on each side of a car (0 .. 5).
+        public static int MaxScribblesPerSide
+        {
+            get => TryProps(out var p) ? ClampInt(p["scMax"].IntValueOrDefault(3), 0, GraffitiOverlayBehaviour.MaxScribbles) : _fallbackMaxScribbles;
+            set
+            {
+                int v = ClampInt(value, 0, GraffitiOverlayBehaviour.MaxScribbles);
+                _fallbackMaxScribbles = v;
+                if (TryProps(out var p) && p.AuthorizedToWrite)
+                    p["scMax"] = Value.Int(v);
+                GraffitiManager.RefreshAllCars();
+            }
+        }
+
         public static float AccentChance
         {
-            get => TryProps(out var p) ? Clamp01(p["accent"].FloatValueOrDefault(0.55f)) : _fallbackAccentChance;
+            get => TryProps(out var p) ? Clamp01(p["accent"].FloatValueOrDefault(0.50f)) : _fallbackAccentChance;
             set
             {
                 float v = Clamp01(value);
@@ -89,7 +119,7 @@ namespace Graffiti
             }
         }
 
-        // 0 = Fresh (0.88..1.0), 1 = Realistic Mix (0.62..0.98), 2 = Weathered (0.42..0.75)
+        // 0 = Fresh (0.90..1.0), 1 = Realistic Mix (0.72..0.98), 2 = Weathered (0.50..0.80)
         public static int WeatheringPreset
         {
             get => TryProps(out var p) ? p["weather"].IntValueOrDefault(1) : _fallbackWeathering;
@@ -209,5 +239,6 @@ namespace Graffiti
         }
 
         private static float Clamp01(float v) => v < 0f ? 0f : v > 1f ? 1f : v;
+        private static int ClampInt(int v, int min, int max) => v < min ? min : v > max ? max : v;
     }
 }

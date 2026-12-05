@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using Effects.Decals;
 using HarmonyLib;
 using KeyValue.Runtime;
@@ -81,15 +80,17 @@ namespace Graffiti
         }
     }
 
-    // Lives on each Car and manages up to 4 URP DecalProjectors (Right Primary, Right Accent,
-    // Left Primary, Left Accent) projected cleanly over the car's existing livery.
+    // Lives on each Car and manages lazy-created URP DecalProjectors (Right/Left Main, Accent,
+    // and up to 5 scattered small yard scribbles per side) projected cleanly over existing liveries.
     internal sealed class GraffitiOverlayBehaviour : MonoBehaviour
     {
+        public const int MaxScribbles = 5;
+
         private static readonly int TextureProp = Shader.PropertyToID("_Texture");
         private static readonly int DestRectProp = Shader.PropertyToID("_UVDestRect");
         private static readonly int DrawOrderProp = Shader.PropertyToID("_DrawOrder");
 
-        // Exact reflection accessors matching RioGrande/Patcher.cs
+        // Exact reflection accessors matching Railroader's ImageDecalProjectorHelper
         private static readonly AccessTools.FieldRef<ImageDecalProjectorHelper, Material> HelperMaterial =
             AccessTools.FieldRefAccess<ImageDecalProjectorHelper, Material>("_material");
         private static readonly AccessTools.FieldRef<ImageDecalProjectorHelper, IDisposable> ImageHandle =
@@ -116,6 +117,8 @@ namespace Graffiti
         private Slot _rightAccent;
         private Slot _leftPrimary;
         private Slot _leftAccent;
+        private readonly Slot[] _rightScribbles = new Slot[MaxScribbles];
+        private readonly Slot[] _leftScribbles = new Slot[MaxScribbles];
 
         public void Setup(Car car)
         {
@@ -143,6 +146,11 @@ namespace Graffiti
             DestroySlot(ref _rightAccent);
             DestroySlot(ref _leftPrimary);
             DestroySlot(ref _leftAccent);
+            for (int i = 0; i < MaxScribbles; i++)
+            {
+                DestroySlot(ref _rightScribbles[i]);
+                DestroySlot(ref _leftScribbles[i]);
+            }
         }
 
         private static void DestroySlot(ref Slot slot)
@@ -167,11 +175,11 @@ namespace Graffiti
             var state = new CarGraffitiState(_car);
             state.Resolve(out SideSpec right, out SideSpec left);
 
-            ApplySide(right, isRight: true, ref _rightPrimary, ref _rightAccent);
-            ApplySide(left, isRight: false, ref _leftPrimary, ref _leftAccent);
+            ApplySide(right, isRight: true, ref _rightPrimary, ref _rightAccent, _rightScribbles);
+            ApplySide(left, isRight: false, ref _leftPrimary, ref _leftAccent, _leftScribbles);
         }
 
-        private void ApplySide(SideSpec side, bool isRight, ref Slot primarySlot, ref Slot accentSlot)
+        private void ApplySide(SideSpec side, bool isRight, ref Slot primarySlot, ref Slot accentSlot, Slot[] scribbleSlots)
         {
             if (string.IsNullOrEmpty(side.PrimaryId))
             {
@@ -185,7 +193,7 @@ namespace Graffiti
                 {
                     ComputePrimaryRect(_panel, entry, side.Zone, side.Reach, isRight, out Vector3 pos, out Vector3 size, out float maxStretchX);
                     ApplyTextureToSlot(ref primarySlot, isRight ? "Graffiti_R_Main" : "Graffiti_L_Main",
-                        isRight, pos, size, tex, side.Opacity, drawOrder: 8f, maxStretchX: maxStretchX);
+                        isRight, pos, size, tex, side.Opacity, drawOrder: 8f, maxStretchX: maxStretchX, tiltDeg: 0f);
                 }
                 else
                 {
@@ -206,11 +214,37 @@ namespace Graffiti
                     ComputeAccentRect(_panel, entry, side.Zone, side.PrimaryId, side.VariantSeed, isRight, out Vector3 pos, out Vector3 size);
                     float accentOpacity = Mathf.Clamp(side.Opacity * 0.96f, 0.30f, 1.0f);
                     ApplyTextureToSlot(ref accentSlot, isRight ? "Graffiti_R_Accent" : "Graffiti_L_Accent",
-                        isRight, pos, size, tex, accentOpacity, drawOrder: 14f, maxStretchX: 1.15f);
+                        isRight, pos, size, tex, accentOpacity, drawOrder: 14f, maxStretchX: 1.15f, tiltDeg: 0f);
                 }
                 else
                 {
                     HideSlot(accentSlot);
+                }
+            }
+
+            // Scattered small yard scribbles (lazy-created ONLY when non-empty!)
+            ScribbleSpec[] scribbles = side.Scribbles;
+            int scCount = scribbles != null ? Math.Min(scribbles.Length, MaxScribbles) : 0;
+            for (int i = 0; i < MaxScribbles; i++)
+            {
+                if (i >= scCount || string.IsNullOrEmpty(scribbles[i].Id))
+                {
+                    HideSlot(scribbleSlots[i]);
+                    continue;
+                }
+                ScribbleSpec sc = scribbles[i];
+                Texture2D tex = GraffitiImages.Get(sc.Id);
+                GraffitiEntry entry = GraffitiCatalog.Find(sc.Id);
+                if (tex != null)
+                {
+                    ComputeScribbleRect(_panel, entry, sc, isRight, out Vector3 pos, out Vector3 size);
+                    ApplyTextureToSlot(ref scribbleSlots[i],
+                        isRight ? $"Graffiti_R_Sc{i}" : $"Graffiti_L_Sc{i}",
+                        isRight, pos, size, tex, sc.Opacity, drawOrder: 16f + i, maxStretchX: 1.08f, tiltDeg: sc.RotDeg);
+                }
+                else
+                {
+                    HideSlot(scribbleSlots[i]);
                 }
             }
         }
@@ -230,15 +264,19 @@ namespace Graffiti
             Texture2D texture,
             float opacity,
             float drawOrder,
-            float maxStretchX)
+            float maxStretchX,
+            float tiltDeg)
         {
             if (slot == null || slot.Go == null)
                 slot = CreateSlot(name, isRight, localPos, size, drawOrder);
             if (slot == null)
                 return;
 
+            Quaternion baseRot = isRight ? RotRight : RotLeft;
             slot.Go.transform.localPosition = localPos;
-            slot.Go.transform.localRotation = isRight ? RotRight : RotLeft;
+            slot.Go.transform.localRotation = Math.Abs(tiltDeg) > 0.1f
+                ? baseRot * Quaternion.Euler(0f, 0f, tiltDeg)
+                : baseRot;
             slot.Go.transform.localScale = Vector3.one;
 
             slot.Projector.size = size;
@@ -255,10 +293,6 @@ namespace Graffiti
                 if (mat.HasProperty(DrawOrderProp))
                     mat.SetFloat(DrawOrderProp, drawOrder);
 
-                // The projector's Y position & height are ALREADY sized flush to the car bottom sill
-                // up to standing ground-reach (or full roofline for wholecars), so fill 100% vertically
-                // (v0 = 0, h = 1) and allow graceful horizontal stretch up to maxStretchX so wide
-                // freight pieces span boldly across 40ft/50ft/67ft cars instead of shrinking tiny!
                 float picAspect = (float)texture.width / Mathf.Max(1, texture.height);
                 float boxAspect = size.x / Mathf.Max(0.01f, size.y);
                 float w;
@@ -274,10 +308,9 @@ namespace Graffiti
                     h = 1f;
                 }
                 float u0 = (1f - w) * 0.5f;
-                float v0 = 0f; // flush to bottom sill!
+                float v0 = 0f;
                 mat.SetVector(DestRectProp, new Vector4(u0, v0, w, h));
 
-                // Matte aerosol paint finish with player-chosen freshness/opacity
                 Vector4 paintParams = DecalProjectorHelper.DefaultDecalFinish;
                 slot.Helper.SetPaint(new Color(1f, 1f, 1f, opacity), paintParams);
             }
@@ -324,6 +357,35 @@ namespace Graffiti
             };
         }
 
+        private static void ComputeScribbleRect(CarPanelDef p, GraffitiEntry entry, ScribbleSpec sc, bool isRight, out Vector3 pos, out Vector3 size)
+        {
+            float len = p.Length;
+            float h = p.Height;
+            float aspect = entry != null ? Mathf.Clamp(entry.Aspect, 0.7f, 2.8f) : 1.4f;
+
+            // Compact authentic hand-scrawled size (~0.24m..0.78m tall, clamped cleanly to fit flatcars too!)
+            float maxH = Mathf.Min(0.78f, h * 0.84f);
+            float scH = Mathf.Clamp(h * sc.Scale, Mathf.Min(0.24f, maxH), maxH);
+            float scW = Mathf.Clamp(scH * aspect, 0.28f, Mathf.Min(1.55f, len * 0.22f));
+
+            float rawZ = p.CenterZ + sc.NormZ * len;
+            float rawY = p.YMin + sc.NormY * h;
+
+            float minZ = p.ZMin + scW * 0.54f;
+            float maxZ = p.ZMax - scW * 0.54f;
+            float z = minZ < maxZ ? Mathf.Clamp(rawZ, minZ, maxZ) : p.CenterZ;
+
+            float minY = p.YMin + scH * 0.54f;
+            float maxY = p.YMax - scH * 0.54f;
+            float y = minY < maxY ? Mathf.Clamp(rawY, minY, maxY) : p.CenterY;
+
+            float finalZ = (isRight || !p.Symmetric) ? z : -z;
+            float sideX = isRight ? p.X : -p.X;
+
+            pos = new Vector3(sideX, y, finalZ);
+            size = new Vector3(Mathf.Max(0.26f, scW), Mathf.Max(0.20f, scH), Mathf.Max(0.32f, p.Depth));
+        }
+
         private static void ComputePrimaryRect(
             CarPanelDef p,
             GraffitiEntry entry,
@@ -341,9 +403,8 @@ namespace Graffiti
 
             bool isWholecar = entry != null && entry.Role == "wholecar";
             bool isEnd2End = entry != null && entry.Role == "end2end";
-            bool isAccentStyle = entry != null && entry.Role == "accent";
+            bool isAccentStyle = entry != null && (entry.Role == "accent" || entry.Role == "scribble");
 
-            // Resolve Auto zone: End-to-Ends, Wholecars, and Burners fill boldly across the car!
             PlacementZone resolved = zone;
             if (resolved == PlacementZone.Auto)
             {
@@ -355,39 +416,21 @@ namespace Graffiti
                     resolved = PlacementZone.Full;
             }
 
-            // Realistic vertical reach from ground/ballast:
-            //   - Wholecars climb all the way from bottom sill to eave (~96% of wall height)
-            //   - Ground-reach End-to-Ends & Burners on tall boxcars/hoppers (h > 2.2m) climb ~58%-66%
-            //     of the wall (human standing arm reach from the ballast, leaving upper car paint &
-            //     reporting marks exposed above!), while on lower walls (gondolas, coaches, cabooses,
-            //     tanks, flatcars) they fill ~90%-95% of the available side height!
             float autoReach;
             if (isWholecar)
-            {
                 autoReach = 0.96f;
-            }
             else if (h > 2.25f)
-            {
-                // Tall boxcar / covered hopper / baggage car: standing arm reach (~1.75m - 2.05m above sill)
-                autoReach = isEnd2End ? 0.62f : isAccentStyle ? 0.50f : 0.66f;
-            }
+                autoReach = isEnd2End ? 0.62f : isAccentStyle ? 0.45f : 0.66f;
             else if (h > 1.45f)
-            {
-                // Open hoppers / high-side gondolas / diesel hoods / tenders
-                autoReach = isAccentStyle ? 0.68f : 0.86f;
-            }
+                autoReach = isAccentStyle ? 0.65f : 0.86f;
             else
-            {
-                // Low gondolas / coach window-down skirts / cabooses / tanks / flatcar sills
                 autoReach = 0.94f;
-            }
 
             float reach = reachOverride > 0.1f ? Mathf.Clamp(reachOverride, 0.35f, 1.0f) : autoReach;
             float targetH = Mathf.Max(0.24f, h * reach);
 
             float targetZ;
             float targetW;
-            // Always sit DEAD FLUSH on the car's bottom sill (p.YMin), just like real ground-painted freight art!
             float targetY = p.YMin + targetH * 0.5f;
 
             if (resolved == PlacementZone.Full)
@@ -423,11 +466,9 @@ namespace Graffiti
                 maxStretchX = 1.28f;
             }
 
-            // Raise small chalk monikers slightly off the bottom edge to natural chest/eye writing height
             if (isAccentStyle && h > 1.8f && reachOverride <= 0.1f)
                 targetY = p.YMin + targetH * 0.5f + Mathf.Min(0.35f, h * 0.12f);
 
-            // On symmetric cars, mirror Z on the -X side; on asymmetric locos (F7A, GP9, steam cabs), keep exact Z.
             float finalZ = (isRight || !p.Symmetric) ? targetZ : -targetZ;
             float sideX = isRight ? p.X : -p.X;
 
@@ -440,7 +481,6 @@ namespace Graffiti
             float len = p.Length;
             float h = p.Height;
 
-            // Secondary moniker / yard tag: nicely readable, standing shoulder/eye level near a car end!
             float accentH = Mathf.Clamp(h * 0.44f, 0.26f, 1.25f);
             float accentW = Mathf.Clamp(accentH * (entry != null ? entry.Aspect : 1.6f), 0.9f, Mathf.Min(4.2f, len * 0.38f));
 
@@ -458,8 +498,6 @@ namespace Graffiti
             }
             z = Mathf.Clamp(z, p.ZMin + accentW * 0.5f, p.ZMax - accentW * 0.5f);
 
-            // If a full-length ground-reach end-to-end is underneath on a tall boxcar, tuck the moniker
-            // right above the top reach line (where hobos & yard writers chalk near the ends/ladders)!
             GraffitiEntry primary = GraffitiCatalog.Find(primaryId);
             float y;
             if (primary != null && primary.Role == "end2end" && h > 2.2f)

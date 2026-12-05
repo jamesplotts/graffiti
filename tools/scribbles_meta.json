@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "sc_001",
+    "name": "BAMC DB (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.375
+  },
+  {
+    "id": "sc_002",
+    "name": "CYFI (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.792
+  },
+  {
+    "id": "sc_003",
+    "name": "KTS CRW (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.125
+  },
+  {
+    "id": "sc_004",
+    "name": "FR8 KNG (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.092
+  },
+  {
+    "id": "sc_005",
+    "name": "YRD DOG (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.896
+  },
+  {
+    "id": "sc_006",
+    "name": "RKC (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.217
+  },
+  {
+    "id": "sc_007",
+    "name": "VEX 94 (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.054
+  },
+  {
+    "id": "sc_008",
+    "name": "DRK SD (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.129
+  },
+  {
+    "id": "sc_009",
+    "name": "SKR (Pink Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.483
+  },
+  {
+    "id": "sc_010",
+    "name": "JNX XL (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.779
+  },
+  {
+    "id": "sc_011",
+    "name": "LCO (Silver Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.225
+  },
+  {
+    "id": "sc_012",
+    "name": "MOW 78 (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.104
+  },
+  {
+    "id": "sc_013",
+    "name": "XTR (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.496
+  },
+  {
+    "id": "sc_014",
+    "name": "BTL CR (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.042
+  },
+  {
+    "id": "sc_015",
+    "name": "RAW (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.533
+  },
+  {
+    "id": "sc_016",
+    "name": "ZED 04 (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.85
+  },
+  {
+    "id": "sc_017",
+    "name": "F8L (Coral Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.704
+  },
+  {
+    "id": "sc_018",
+    "name": "KRS NY (Sky Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.146
+  },
+  {
+    "id": "sc_019",
+    "name": "TMX (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.696
+  },
+  {
+    "id": "sc_020",
+    "name": "AOK LA (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.908
+  },
+  {
+    "id": "sc_021",
+    "name": "RNR 82 (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.879
+  },
+  {
+    "id": "sc_022",
+    "name": "BKR (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.446
+  },
+  {
+    "id": "sc_023",
+    "name": "DTR MI (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.1
+  },
+  {
+    "id": "sc_024",
+    "name": "VLT (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.519
+  },
+  {
+    "id": "sc_025",
+    "name": "WST BD (Silver Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.971
+  },
+  {
+    "id": "sc_026",
+    "name": "EST SD (Pink Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.779
+  },
+  {
+    "id": "sc_027",
+    "name": "NTH LN (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.979
+  },
+  {
+    "id": "sc_028",
+    "name": "STH MN (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.146
+  },
+  {
+    "id": "sc_029",
+    "name": "CRW 07 (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.212
+  },
+  {
+    "id": "sc_030",
+    "name": "BLK DM (Black Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.758
+  },
+  {
+    "id": "sc_031",
+    "name": "SLK (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.208
+  },
+  {
+    "id": "sc_032",
+    "name": "HVK 99 (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.083
+  },
+  {
+    "id": "sc_033",
+    "name": "MTH (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.562
+  },
+  {
+    "id": "sc_034",
+    "name": "RTR 68 (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.267
+  },
+  {
+    "id": "sc_035",
+    "name": "VND (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.426
+  },
+  {
+    "id": "sc_036",
+    "name": "GRT 86 (Silver Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.863
+  },
+  {
+    "id": "sc_037",
+    "name": "SWT (Pink Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.425
+  },
+  {
+    "id": "sc_038",
+    "name": "KNG 77 (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.129
+  },
+  {
+    "id": "sc_039",
+    "name": "BNK (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.801
+  },
+  {
+    "id": "sc_040",
+    "name": "FLX 02 (Sky Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.675
+  },
+  {
+    "id": "sc_041",
+    "name": "ZST (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.096
+  },
+  {
+    "id": "sc_042",
+    "name": "CRK 91 (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.075
+  },
+  {
+    "id": "sc_043",
+    "name": "DSK (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.438
+  },
+  {
+    "id": "sc_044",
+    "name": "RLR 54 (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.938
+  },
+  {
+    "id": "sc_045",
+    "name": "SHK (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.547
+  },
+  {
+    "id": "sc_046",
+    "name": "PHN 89 (Coral Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.892
+  },
+  {
+    "id": "sc_047",
+    "name": "GHO (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.446
+  },
+  {
+    "id": "sc_048",
+    "name": "HZR 13 (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.15
+  },
+  {
+    "id": "sc_049",
+    "name": "KBR (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.778
+  },
+  {
+    "id": "sc_050",
+    "name": "DZN 97 (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.9
+  },
+  {
+    "id": "sc_051",
+    "name": "VTX (Sky Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.346
+  },
+  {
+    "id": "sc_052",
+    "name": "SNK 44 (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.113
+  },
+  {
+    "id": "sc_053",
+    "name": "RBL (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.454
+  },
+  {
+    "id": "sc_054",
+    "name": "CHM 76 (Silver Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.204
+  },
+  {
+    "id": "sc_055",
+    "name": "KRZ (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.335
+  },
+  {
+    "id": "sc_056",
+    "name": "OZK 84 (Pink Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.833
+  },
+  {
+    "id": "sc_057",
+    "name": "BRK (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.467
+  },
+  {
+    "id": "sc_058",
+    "name": "TRK 09 (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.129
+  },
+  {
+    "id": "sc_059",
+    "name": "SPK (Coral Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.329
+  },
+  {
+    "id": "sc_060",
+    "name": "MXR 33 (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.929
+  },
+  {
+    "id": "sc_061",
+    "name": "PRX (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.358
+  },
+  {
+    "id": "sc_062",
+    "name": "QWK 21 (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.05
+  },
+  {
+    "id": "sc_063",
+    "name": "JGR (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.624
+  },
+  {
+    "id": "sc_064",
+    "name": "WLF 95 (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.221
+  },
+  {
+    "id": "sc_065",
+    "name": "HND (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.583
+  },
+  {
+    "id": "sc_066",
+    "name": "BMB 05 (Pink Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.858
+  },
+  {
+    "id": "sc_067",
+    "name": "STN (Silver Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.429
+  },
+  {
+    "id": "sc_068",
+    "name": "LNR 79 (Sky Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.087
+  },
+  {
+    "id": "sc_069",
+    "name": "MTR (Orange Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.792
+  },
+  {
+    "id": "sc_070",
+    "name": "CYN 66 (Cyan Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.912
+  },
+  {
+    "id": "sc_071",
+    "name": "VPR (Lime Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.175
+  },
+  {
+    "id": "sc_072",
+    "name": "DRG 81 (Crimson Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.104
+  },
+  {
+    "id": "sc_073",
+    "name": "TGR (Gold Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.512
+  },
+  {
+    "id": "sc_074",
+    "name": "RVR 92 (White Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.2
+  },
+  {
+    "id": "sc_075",
+    "name": "NRX FR8 (Yellow Crew Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.804
+  },
+  {
+    "id": "sc_076",
+    "name": "3-Point Street Crown (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.321
+  },
+  {
+    "id": "sc_077",
+    "name": "5-Point King Crown (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.533
+  },
+  {
+    "id": "sc_078",
+    "name": "5-Point Street Star (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.017
+  },
+  {
+    "id": "sc_079",
+    "name": "Circled Crew Star (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.0
+  },
+  {
+    "id": "sc_080",
+    "name": "Yard Trident Emblem (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.796
+  },
+  {
+    "id": "sc_081",
+    "name": "Skull & Crossbones (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.158
+  },
+  {
+    "id": "sc_082",
+    "name": "Flaming 8-Ball (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.058
+  },
+  {
+    "id": "sc_083",
+    "name": "Rolling Yard Dice (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.542
+  },
+  {
+    "id": "sc_084",
+    "name": "Corner Spiderweb (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.033
+  },
+  {
+    "id": "sc_085",
+    "name": "All-Seeing Pyramid (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.996
+  },
+  {
+    "id": "sc_086",
+    "name": "High-Voltage Bolt (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.625
+  },
+  {
+    "id": "sc_087",
+    "name": "Outlaw Circle-A (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.887
+  },
+  {
+    "id": "sc_088",
+    "name": "Dripping Broken Heart (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.196
+  },
+  {
+    "id": "sc_089",
+    "name": "Ace of Spades (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.908
+  },
+  {
+    "id": "sc_090",
+    "name": "Spraying Aerosol Can (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.775
+  },
+  {
+    "id": "sc_091",
+    "name": "Winged Rail Wheel (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.099
+  },
+  {
+    "id": "sc_092",
+    "name": "Street Diamond (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.346
+  },
+  {
+    "id": "sc_093",
+    "name": "Dripping Peace Sign (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.938
+  },
+  {
+    "id": "sc_094",
+    "name": "Yard Devil Grin (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.025
+  },
+  {
+    "id": "sc_095",
+    "name": "Crescent Moon & Stars (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.083
+  },
+  {
+    "id": "sc_096",
+    "name": "Crossed Crew Arrows (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.204
+  },
+  {
+    "id": "sc_097",
+    "name": "Freight Compass Star (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.996
+  },
+  {
+    "id": "sc_098",
+    "name": "Night Bat Silhouette (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.088
+  },
+  {
+    "id": "sc_099",
+    "name": "Railroad Ghost (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.838
+  },
+  {
+    "id": "sc_100",
+    "name": "Yard Alien Head (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.808
+  },
+  {
+    "id": "sc_101",
+    "name": "Harbor Freight Anchor (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.842
+  },
+  {
+    "id": "sc_102",
+    "name": "Lucky Iron Horseshoe (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.247
+  },
+  {
+    "id": "sc_103",
+    "name": "Hazard Trefoil (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.983
+  },
+  {
+    "id": "sc_104",
+    "name": "Lit Cartoon Bomb (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.617
+  },
+  {
+    "id": "sc_105",
+    "name": "Barbed Wire Cut (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 3.276
+  },
+  {
+    "id": "sc_106",
+    "name": "3-Point Street Crown (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.279
+  },
+  {
+    "id": "sc_107",
+    "name": "5-Point King Crown (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.652
+  },
+  {
+    "id": "sc_108",
+    "name": "5-Point Street Star (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.038
+  },
+  {
+    "id": "sc_109",
+    "name": "Circled Crew Star (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.083
+  },
+  {
+    "id": "sc_110",
+    "name": "Yard Trident Emblem (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.858
+  },
+  {
+    "id": "sc_111",
+    "name": "Skull & Crossbones (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.258
+  },
+  {
+    "id": "sc_112",
+    "name": "Flaming 8-Ball (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.075
+  },
+  {
+    "id": "sc_113",
+    "name": "Rolling Yard Dice (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.743
+  },
+  {
+    "id": "sc_114",
+    "name": "Corner Spiderweb (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.137
+  },
+  {
+    "id": "sc_115",
+    "name": "All-Seeing Pyramid (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.025
+  },
+  {
+    "id": "sc_116",
+    "name": "High-Voltage Bolt (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.575
+  },
+  {
+    "id": "sc_117",
+    "name": "Outlaw Circle-A (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.012
+  },
+  {
+    "id": "sc_118",
+    "name": "Dripping Broken Heart (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.054
+  },
+  {
+    "id": "sc_119",
+    "name": "Ace of Spades (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.892
+  },
+  {
+    "id": "sc_120",
+    "name": "Spraying Aerosol Can (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.554
+  },
+  {
+    "id": "sc_121",
+    "name": "Winged Rail Wheel (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.065
+  },
+  {
+    "id": "sc_122",
+    "name": "Street Diamond (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.279
+  },
+  {
+    "id": "sc_123",
+    "name": "Dripping Peace Sign (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.912
+  },
+  {
+    "id": "sc_124",
+    "name": "Yard Devil Grin (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.942
+  },
+  {
+    "id": "sc_125",
+    "name": "Crescent Moon & Stars (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.121
+  },
+  {
+    "id": "sc_126",
+    "name": "Crossed Crew Arrows (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.246
+  },
+  {
+    "id": "sc_127",
+    "name": "Freight Compass Star (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.996
+  },
+  {
+    "id": "sc_128",
+    "name": "Night Bat Silhouette (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.099
+  },
+  {
+    "id": "sc_129",
+    "name": "Railroad Ghost (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.846
+  },
+  {
+    "id": "sc_130",
+    "name": "Yard Alien Head (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.858
+  },
+  {
+    "id": "sc_131",
+    "name": "Harbor Freight Anchor (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.954
+  },
+  {
+    "id": "sc_132",
+    "name": "Lucky Iron Horseshoe (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.432
+  },
+  {
+    "id": "sc_133",
+    "name": "Hazard Trefoil (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.033
+  },
+  {
+    "id": "sc_134",
+    "name": "Lit Cartoon Bomb (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.812
+  },
+  {
+    "id": "sc_135",
+    "name": "Barbed Wire Cut (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.901
+  },
+  {
+    "id": "sc_136",
+    "name": "3-Point Street Crown (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.404
+  },
+  {
+    "id": "sc_137",
+    "name": "5-Point King Crown (Cyan)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.562
+  },
+  {
+    "id": "sc_138",
+    "name": "5-Point Street Star (Silver)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.087
+  },
+  {
+    "id": "sc_139",
+    "name": "Circled Crew Star (Sky)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.95
+  },
+  {
+    "id": "sc_140",
+    "name": "Yard Trident Emblem (Crimson)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.842
+  },
+  {
+    "id": "sc_141",
+    "name": "'54 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.081
+  },
+  {
+    "id": "sc_142",
+    "name": "'68 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.171
+  },
+  {
+    "id": "sc_143",
+    "name": "'76 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.842
+  },
+  {
+    "id": "sc_144",
+    "name": "'79 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.308
+  },
+  {
+    "id": "sc_145",
+    "name": "'82 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.5
+  },
+  {
+    "id": "sc_146",
+    "name": "'84 (Sky Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.075
+  },
+  {
+    "id": "sc_147",
+    "name": "'89 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.326
+  },
+  {
+    "id": "sc_148",
+    "name": "'91 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.725
+  },
+  {
+    "id": "sc_149",
+    "name": "'94 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.104
+  },
+  {
+    "id": "sc_150",
+    "name": "'97 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.471
+  },
+  {
+    "id": "sc_151",
+    "name": "'99 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.95
+  },
+  {
+    "id": "sc_152",
+    "name": "02 (Sky Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.429
+  },
+  {
+    "id": "sc_153",
+    "name": "04 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.973
+  },
+  {
+    "id": "sc_154",
+    "name": "07 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.863
+  },
+  {
+    "id": "sc_155",
+    "name": "13 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.514
+  },
+  {
+    "id": "sc_156",
+    "name": "23 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.14
+  },
+  {
+    "id": "sc_157",
+    "name": "42 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.05
+  },
+  {
+    "id": "sc_158",
+    "name": "77 (Sky Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.804
+  },
+  {
+    "id": "sc_159",
+    "name": "95 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.291
+  },
+  {
+    "id": "sc_160",
+    "name": "212 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.335
+  },
+  {
+    "id": "sc_161",
+    "name": "213 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.308
+  },
+  {
+    "id": "sc_162",
+    "name": "312 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.986
+  },
+  {
+    "id": "sc_163",
+    "name": "313 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.954
+  },
+  {
+    "id": "sc_164",
+    "name": "404 (Sky Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.267
+  },
+  {
+    "id": "sc_165",
+    "name": "415 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.47
+  },
+  {
+    "id": "sc_166",
+    "name": "504 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.154
+  },
+  {
+    "id": "sc_167",
+    "name": "505 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.661
+  },
+  {
+    "id": "sc_168",
+    "name": "617 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.061
+  },
+  {
+    "id": "sc_169",
+    "name": "702 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.177
+  },
+  {
+    "id": "sc_170",
+    "name": "713 (Sky Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.648
+  },
+  {
+    "id": "sc_171",
+    "name": "718 (White Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.307
+  },
+  {
+    "id": "sc_172",
+    "name": "720 (Orange Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.654
+  },
+  {
+    "id": "sc_173",
+    "name": "MP 42 (Cyan Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.571
+  },
+  {
+    "id": "sc_174",
+    "name": "YRD 4 (Pink Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.112
+  },
+  {
+    "id": "sc_175",
+    "name": "TRK 9 (Black Stamp)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.736
+  },
+  {
+    "id": "sc_176",
+    "name": "KILROY WAS HERE (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.969
+  },
+  {
+    "id": "sc_177",
+    "name": "TEX '58 (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 3.089
+  },
+  {
+    "id": "sc_178",
+    "name": "DUSTY '62 (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 3.065
+  },
+  {
+    "id": "sc_179",
+    "name": "RED '51 (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.695
+  },
+  {
+    "id": "sc_180",
+    "name": "HANK '54 (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.39
+  },
+  {
+    "id": "sc_181",
+    "name": "NIGHT SHIFT (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.39
+  },
+  {
+    "id": "sc_182",
+    "name": "YARD LIGHT (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.405
+  },
+  {
+    "id": "sc_183",
+    "name": "SOLO '66 (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.331
+  },
+  {
+    "id": "sc_184",
+    "name": "STEAM KING (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.289
+  },
+  {
+    "id": "sc_185",
+    "name": "IRON ROAD (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.901
+  },
+  {
+    "id": "sc_186",
+    "name": "4-8-4 BOUND (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.657
+  },
+  {
+    "id": "sc_187",
+    "name": "FAST FR8 (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.901
+  },
+  {
+    "id": "sc_188",
+    "name": "STRAY CAT '68 (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.289
+  },
+  {
+    "id": "sc_189",
+    "name": "ALLEY TOM (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.331
+  },
+  {
+    "id": "sc_190",
+    "name": "BLACK CAT '73 (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.695
+  },
+  {
+    "id": "sc_191",
+    "name": "LUCKY PAW (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.754
+  },
+  {
+    "id": "sc_192",
+    "name": "SAFE CAMP (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.621
+  },
+  {
+    "id": "sc_193",
+    "name": "KIND TOWN (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.774
+  },
+  {
+    "id": "sc_194",
+    "name": "GOOD YARD (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.815
+  },
+  {
+    "id": "sc_195",
+    "name": "OPEN DOOR (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.346
+  },
+  {
+    "id": "sc_196",
+    "name": "GOOD WATER (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.815
+  },
+  {
+    "id": "sc_197",
+    "name": "RIVER BEND (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.774
+  },
+  {
+    "id": "sc_198",
+    "name": "CREEK SIDE (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.774
+  },
+  {
+    "id": "sc_199",
+    "name": "RAIN LINE (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.923
+  },
+  {
+    "id": "sc_200",
+    "name": "HOT JAVA (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.36
+  },
+  {
+    "id": "sc_201",
+    "name": "BLACK COFFEE (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.346
+  },
+  {
+    "id": "sc_202",
+    "name": "MORNING RUN (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.249
+  },
+  {
+    "id": "sc_203",
+    "name": "TIN CUP '59 (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.275
+  },
+  {
+    "id": "sc_204",
+    "name": "NIGHT OWL '64 (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.857
+  },
+  {
+    "id": "sc_205",
+    "name": "HOOT '71 (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.774
+  },
+  {
+    "id": "sc_206",
+    "name": "DARK WOODS (White Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.734
+  },
+  {
+    "id": "sc_207",
+    "name": "WISE EYES (Yellow Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.42
+  },
+  {
+    "id": "sc_208",
+    "name": "RAMBLIN' JOE (Blue Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.836
+  },
+  {
+    "id": "sc_209",
+    "name": "WEST BOUND (Orange Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.946
+  },
+  {
+    "id": "sc_210",
+    "name": "DRIFTER '57 (Pink Chalk)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.969
+  },
+  {
+    "id": "sc_211",
+    "name": "STAY UP (Orange Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.5
+  },
+  {
+    "id": "sc_212",
+    "name": "ALL CITY (Silver Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.033
+  },
+  {
+    "id": "sc_213",
+    "name": "YARD KINGS (White Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.071
+  },
+  {
+    "id": "sc_214",
+    "name": "NO RULES (Lime Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.087
+  },
+  {
+    "id": "sc_215",
+    "name": "LONE WOLF (Sky Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.442
+  },
+  {
+    "id": "sc_216",
+    "name": "EAST SIDE (Yellow Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.528
+  },
+  {
+    "id": "sc_217",
+    "name": "WEST BOUND (Black Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.121
+  },
+  {
+    "id": "sc_218",
+    "name": "ROLL DEEP (Crimson Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.387
+  },
+  {
+    "id": "sc_219",
+    "name": "DEAD END (Pink Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.067
+  },
+  {
+    "id": "sc_220",
+    "name": "IRON CREW (Coral Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.396
+  },
+  {
+    "id": "sc_221",
+    "name": "FR8 LIFE (Cyan Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.921
+  },
+  {
+    "id": "sc_222",
+    "name": "NIGHT RUN (Gold Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.375
+  },
+  {
+    "id": "sc_223",
+    "name": "NO FEAR (Orange Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.331
+  },
+  {
+    "id": "sc_224",
+    "name": "BORN FREE (Silver Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.075
+  },
+  {
+    "id": "sc_225",
+    "name": "RUST BELT (White Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.908
+  },
+  {
+    "id": "sc_226",
+    "name": "STEEL CITY (Lime Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.674
+  },
+  {
+    "id": "sc_227",
+    "name": "BOXCAR KID (Sky Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.617
+  },
+  {
+    "id": "sc_228",
+    "name": "HIGHBALL (Yellow Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.923
+  },
+  {
+    "id": "sc_229",
+    "name": "RUN WILD (Black Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.667
+  },
+  {
+    "id": "sc_230",
+    "name": "LAST TRAIN (Crimson Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.645
+  },
+  {
+    "id": "sc_231",
+    "name": "STEEL HORSE (Pink Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.55
+  },
+  {
+    "id": "sc_232",
+    "name": "COAL DUST (Coral Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.392
+  },
+  {
+    "id": "sc_233",
+    "name": "YARD DOG (Cyan Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.975
+  },
+  {
+    "id": "sc_234",
+    "name": "GHOST LINE (Gold Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.229
+  },
+  {
+    "id": "sc_235",
+    "name": "DARK HORSE (Orange Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.652
+  },
+  {
+    "id": "sc_236",
+    "name": "RED LINE (Silver Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.296
+  },
+  {
+    "id": "sc_237",
+    "name": "BLUE LINE (White Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 0.858
+  },
+  {
+    "id": "sc_238",
+    "name": "OUTLAW (Lime Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.969
+  },
+  {
+    "id": "sc_239",
+    "name": "BANDIT (Sky Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.872
+  },
+  {
+    "id": "sc_240",
+    "name": "NOMAD (Yellow Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.184
+  },
+  {
+    "id": "sc_241",
+    "name": "DRIFTER (Black Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.184
+  },
+  {
+    "id": "sc_242",
+    "name": "RAMBLER (Crimson Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.714
+  },
+  {
+    "id": "sc_243",
+    "name": "PHANTOM (Pink Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.5
+  },
+  {
+    "id": "sc_244",
+    "name": "REAPER (Coral Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.959
+  },
+  {
+    "id": "sc_245",
+    "name": "VANDAL (Cyan Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.854
+  },
+  {
+    "id": "sc_246",
+    "name": "ROGUE (Gold Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.331
+  },
+  {
+    "id": "sc_247",
+    "name": "REBEL (Orange Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.235
+  },
+  {
+    "id": "sc_248",
+    "name": "CHAOS (Silver Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.9
+  },
+  {
+    "id": "sc_249",
+    "name": "FURY (White Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 1.075
+  },
+  {
+    "id": "sc_250",
+    "name": "BLITZ (Lime Scribble)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 10,
+    "aspect": 2.043
+  }
+]

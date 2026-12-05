@@ -15,18 +15,22 @@ namespace Graffiti
         private static GraffitiWindow _shared;
         private static Car _car;
         private static int _activeTab; // 0 = This Car, 1 = Auto & World Settings
-        private static string _rightCat = "All";
-        private static string _leftCat = "All";
+        private static string _rightCat = "End-to-Ends";
+        private static string _leftCat = "End-to-Ends";
+        private static string _rightSearch = "";
+        private static string _leftSearch = "";
 
         private static readonly string[] ZoneLabels = { "Auto", "Full Side", "Center", "Left Panel", "Right Panel" };
         private static readonly string[] WeatherLabels = { "Fresh Paint", "Realistic Mix", "Weathered / Faded" };
+
+        private const int MaxDropdownRows = 255;
 
         public override string Identifier => "jamesplotts.graffiti";
 
         protected override string Title => _car != null ? "Graffiti: " + _car.DisplayName : "Graffiti";
 
         public override WindowConfig Config =>
-            WindowConfig.Resizable(new Vector2Int(500, 680), new Vector2Int(380, 420), Window.Position.UpperRight);
+            WindowConfig.Resizable(new Vector2Int(510, 700), new Vector2Int(390, 440), Window.Position.UpperRight);
 
         public static void Show(Car car, int tab = 0)
         {
@@ -57,7 +61,6 @@ namespace Graffiti
 
         protected override void BuildContent(UIPanelBuilder builder)
         {
-            // Top tab strip: This Car vs Auto & World Settings
             builder.HStack(tabs =>
             {
                 tabs.AddButtonSelectable("This Car", _activeTab == 0, () => { _activeTab = 0; builder.Rebuild(); });
@@ -87,8 +90,11 @@ namespace Graffiti
             bool canWrite = state.AuthorizedToWrite;
 
             scroll.AddField("Status", state.Summary());
-            scroll.AddLabel("<size=85%>Overlays sit on top of the car's existing livery without changing its paint scheme or colors.</size>");
+            scroll.AddLabel($"<size=85%>Overlays sit on top of the car's existing livery without changing its paint scheme or colors. Library: <b>{GraffitiCatalog.All.Count:N0}</b> overlays.</size>");
             scroll.Spacer(4f);
+
+            // Resolve what's currently displayed on each side so editing from Auto starts with what you see!
+            state.Resolve(out SideSpec rightSpec, out SideSpec leftSpec);
 
             // Quick car actions
             scroll.ButtonStrip(strip =>
@@ -111,6 +117,23 @@ namespace Graffiti
                         root.Rebuild();
                     });
                 }
+            });
+
+            // Yard Scribbles quick controls (for scattered corner tags & street symbols!)
+            scroll.ButtonStrip(strip =>
+            {
+                strip.AddButtonCompact($"Re-Roll Scribbles (R:{rightSpec.ScribbleCount} / L:{leftSpec.ScribbleCount})", () =>
+                {
+                    if (!canWrite) return;
+                    new CarGraffitiState(car).RerollScribbles();
+                    root.Rebuild();
+                });
+                strip.AddButtonCompact("Clear Scribbles", () =>
+                {
+                    if (!canWrite) return;
+                    new CarGraffitiState(car).ClearScribbles();
+                    root.Rebuild();
+                });
             });
 
             // Coupled consist actions
@@ -138,14 +161,11 @@ namespace Graffiti
 
             scroll.Spacer(4f);
 
-            // Resolve what's currently displayed on each side so editing from Auto starts with what you see!
-            state.Resolve(out SideSpec rightSpec, out SideSpec leftSpec);
-
             scroll.AddSection("Right Side (+X)", sec =>
-                BuildSideSection(sec, root, car, isRight: true, rightSpec, leftSpec, ref _rightCat, canWrite));
+                BuildSideSection(sec, root, car, isRight: true, rightSpec, leftSpec, ref _rightCat, ref _rightSearch, canWrite));
 
             scroll.AddSection("Left Side (-X)", sec =>
-                BuildSideSection(sec, root, car, isRight: false, leftSpec, rightSpec, ref _leftCat, canWrite));
+                BuildSideSection(sec, root, car, isRight: false, leftSpec, rightSpec, ref _leftCat, ref _leftSearch, canWrite));
         }
 
         private static void BuildSideSection(
@@ -156,11 +176,15 @@ namespace Graffiti
             SideSpec current,
             SideSpec other,
             ref string categoryFilter,
+            ref string searchQuery,
             bool canWrite)
         {
             string localCat = categoryFilter;
-            var catOptions = new List<string> { "All" };
-            catOptions.AddRange(GraffitiCatalog.CategoryOrder);
+            string localSearch = searchQuery ?? "";
+
+            var catOptions = new List<string>();
+            catOptions.AddRange(GraffitiCatalog.PickerCategoryOrder);
+            catOptions.Add("All");
             int catIdx = Math.Max(0, catOptions.FindIndex(c => string.Equals(c, localCat, StringComparison.OrdinalIgnoreCase)));
 
             sec.AddField("Filter Style", sec.AddDropdown(catOptions, catIdx, idx =>
@@ -171,15 +195,32 @@ namespace Graffiti
                 root.Rebuild();
             }));
 
-            List<GraffitiEntry> filtered = GraffitiCatalog.ForCategory(localCat);
+            // Fast text search across all 1,000 overlays (e.g. "Ozzy", "Chimp", "Catrina", "Skull", "BAMC")
+            sec.AddField("Search Name", sec.AddInputField(localSearch, q =>
+            {
+                string clean = q ?? "";
+                if (isRight) _rightSearch = clean;
+                else _leftSearch = clean;
+                root.Rebuild();
+            }, "Search e.g. Ozzy, Chimp, Skull...", 32));
+
+            // When user types a search query, search across ALL 1,000 overlays unless they explicitly want narrow results;
+            // if category has matches show those, else fallback to global search!
+            List<GraffitiEntry> filtered = GraffitiCatalog.ForCategory(localCat, localSearch);
+            if (!string.IsNullOrWhiteSpace(localSearch) && filtered.Count == 0 && localCat != "All")
+                filtered = GraffitiCatalog.ForCategory("All", localSearch);
+
             var primaryIds = new List<string> { "" };
             var primaryLabels = new List<string> { "(None)" };
-            foreach (GraffitiEntry e in filtered)
+            int limit = Math.Min(filtered.Count, MaxDropdownRows);
+            for (int i = 0; i < limit; i++)
             {
+                GraffitiEntry e = filtered[i];
                 primaryIds.Add(e.Id);
-                primaryLabels.Add(localCat == "All" ? $"[{e.Category}] {e.Name}" : e.Name);
+                primaryLabels.Add(localCat == "All" || !string.IsNullOrWhiteSpace(localSearch)
+                    ? $"[{e.Category}] {e.Name}"
+                    : e.Name);
             }
-            // Keep currently selected piece visible in the dropdown even if another category filter is active
             if (!string.IsNullOrEmpty(current.PrimaryId) && !primaryIds.Contains(current.PrimaryId))
             {
                 GraffitiEntry curEntry = GraffitiCatalog.Find(current.PrimaryId);
@@ -188,7 +229,11 @@ namespace Graffiti
             }
             int pIdx = Math.Max(0, primaryIds.IndexOf(current.PrimaryId ?? ""));
 
-            sec.AddField("Main Piece", sec.AddDropdown(primaryLabels, pIdx, idx =>
+            string pieceLabel = filtered.Count > limit
+                ? $"Main Piece ({limit}/{filtered.Count})"
+                : $"Main Piece ({filtered.Count})";
+
+            sec.AddField(pieceLabel, sec.AddDropdown(primaryLabels, pIdx, idx =>
             {
                 if (!canWrite) return;
                 string id = primaryIds[Mathf.Clamp(idx, 0, primaryIds.Count - 1)];
@@ -196,7 +241,7 @@ namespace Graffiti
                 root.Rebuild();
             }));
 
-            // Fast < / > cycling & single-side randomizer so players can browse all 100 overlays live!
+            // Fast < / > cycling & single-side randomizer
             sec.ButtonStrip(strip =>
             {
                 strip.AddButtonCompact("< Prev", () =>
@@ -217,7 +262,6 @@ namespace Graffiti
                 {
                     if (!canWrite) return;
                     var st = new CarGraffitiState(car);
-                    // Preserve the other side before randomizing this side
                     EnsureManualPreserving(st, isRight ? current : other, isRight ? other : current);
                     st.Randomize(rightSide: isRight, leftSide: !isRight);
                     root.Rebuild();
@@ -233,20 +277,25 @@ namespace Graffiti
                 }
             });
 
-            // Secondary Accent / Hobo Moniker / Tag slot
+            // Secondary Accent / Hobo Moniker / Tag / Stencil slot (kept snappy <= 200 items)
             var accentIds = new List<string> { "" };
             var accentLabels = new List<string> { "(None)" };
-            // Put Monikers, Tags & Slogans, Characters, and Stencils first for quick access!
             var accentOrdered = GraffitiCatalog.All
-                .OrderBy(e => e.Role == "accent" ? 0 : e.Role == "both" ? 1 : 2)
+                .Where(e => e.Role == "accent" || e.Role == "both")
+                .OrderBy(e => e.Role == "accent" ? 0 : 1)
                 .ThenBy(e => e.Category)
-                .ThenBy(e => e.Name);
+                .ThenBy(e => e.Name)
+                .Take(200);
             foreach (GraffitiEntry e in accentOrdered)
             {
-                if (e.Role == "wholecar" || e.Role == "end2end")
-                    continue;
                 accentIds.Add(e.Id);
                 accentLabels.Add($"[{e.Category}] {e.Name}");
+            }
+            if (!string.IsNullOrEmpty(current.AccentId) && !accentIds.Contains(current.AccentId))
+            {
+                GraffitiEntry curAcc = GraffitiCatalog.Find(current.AccentId);
+                accentIds.Insert(1, current.AccentId);
+                accentLabels.Insert(1, curAcc != null ? $"[{curAcc.Category}] {curAcc.Name}" : current.AccentId);
             }
             int aIdx = Math.Max(0, accentIds.IndexOf(current.AccentId ?? ""));
 
@@ -266,7 +315,7 @@ namespace Graffiti
                 root.Rebuild();
             }));
 
-            // Vertical Reach / Height slider (0 = Auto Ground-Reach, or 40%..100% of car side height)
+            // Vertical Reach / Height slider
             float curReach = current.Reach;
             sec.AddField("Reach / Height", sec.AddSlider(
                 () => curReach <= 0.1f ? 0.62f : curReach,
@@ -303,11 +352,13 @@ namespace Graffiti
                 st.RightZone = right.Zone;
                 st.RightOpacity = right.Opacity > 0.05f ? right.Opacity : 0.94f;
                 st.RightReach = right.Reach;
+                st.RightScribblesRaw = CarGraffitiState.SerializeScribbles(right.Scribbles);
                 st.LeftPrimary = left.PrimaryId ?? "";
                 st.LeftAccent = left.AccentId ?? "";
                 st.LeftZone = left.Zone;
                 st.LeftOpacity = left.Opacity > 0.05f ? left.Opacity : 0.94f;
                 st.LeftReach = left.Reach;
+                st.LeftScribblesRaw = CarGraffitiState.SerializeScribbles(left.Scribbles);
             }
         }
 
@@ -348,9 +399,9 @@ namespace Graffiti
         {
             bool canWrite = GraffitiSettings.CanWrite;
 
-            scroll.AddSection("Application Mode", sec =>
+            scroll.AddSection("Application Mode & Coverage %", sec =>
             {
-                sec.AddLabel("<size=85%>Choose whether cars stay clean until you paint them manually, or automatically spawn with varied railcar graffiti. Manual edits and cleaned cars are always respected.</size>");
+                sec.AddLabel("<size=85%>Choose whether cars stay clean until painted manually, or automatically receive railcar graffiti and scattered small yard scribbles. Dial the percentage sliders below to control how heavily marked your railroad is.</size>");
                 sec.HStack(row =>
                 {
                     row.AddButtonSelectable("Manual Only", !GraffitiSettings.AutoEnabled, () =>
@@ -370,11 +421,23 @@ namespace Graffiti
                 if (GraffitiSettings.AutoEnabled)
                 {
                     sec.Spacer(4f);
-                    sec.AddField("Tagged Car Coverage", sec.AddSlider(
+                    sec.AddField("Cars With Main Graffiti", sec.AddSlider(
                         () => GraffitiSettings.AutoCoverage,
                         () => $"{Mathf.RoundToInt(GraffitiSettings.AutoCoverage * 100f)}%",
                         v => { if (canWrite) GraffitiSettings.AutoCoverage = v; },
-                        0.05f, 1.0f, wholeNumbers: false));
+                        0.0f, 1.0f, wholeNumbers: false));
+
+                    sec.AddField("Cars With Yard Scribbles", sec.AddSlider(
+                        () => GraffitiSettings.ScribbleCoverage,
+                        () => $"{Mathf.RoundToInt(GraffitiSettings.ScribbleCoverage * 100f)}%",
+                        v => { if (canWrite) GraffitiSettings.ScribbleCoverage = v; },
+                        0.0f, 1.0f, wholeNumbers: false));
+
+                    sec.AddField("Max Scribbles Per Side", sec.AddSlider(
+                        () => GraffitiSettings.MaxScribblesPerSide,
+                        () => GraffitiSettings.MaxScribblesPerSide == 0 ? "Off (0)" : $"{GraffitiSettings.MaxScribblesPerSide}",
+                        v => { if (canWrite) GraffitiSettings.MaxScribblesPerSide = Mathf.RoundToInt(v); },
+                        0f, GraffitiOverlayBehaviour.MaxScribbles, wholeNumbers: true));
 
                     sec.AddField("Secondary Moniker / Tag", sec.AddSlider(
                         () => GraffitiSettings.AccentChance,
@@ -400,9 +463,9 @@ namespace Graffiti
                 sec.AddFieldToggle("Locomotives & Tenders", () => GraffitiSettings.TagLocomotives, v => { GraffitiSettings.TagLocomotives = v; }, canWrite);
             });
 
-            scroll.AddSection("Allowed Styles (Auto & Randomize)", sec =>
+            scroll.AddSection("Allowed Main Styles (Auto & Randomize)", sec =>
             {
-                sec.AddLabel($"<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full {GraffitiCatalog.All.Count}-piece mix.</size>");
+                sec.AddLabel($"<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full <b>{GraffitiCatalog.All.Count:N0}-overlay</b> library (including <b>{GraffitiCatalog.Scribbles.Count}</b> small yard scribbles controlled by the slider above).</size>");
                 foreach (string cat in GraffitiCatalog.CategoryOrder)
                 {
                     string c = cat;
@@ -416,7 +479,7 @@ namespace Graffiti
 
             scroll.AddSection("Railroad Tools", sec =>
             {
-                sec.AddLabel("<size=85%><b>Re-Roll Auto Graffiti</b> unlocks any clean-locked cars and rolls fresh auto graffiti (keeping manually painted cars). <b>Clean All Cars</b> wipes every car and switches to Manual Only so Auto-Tag can be turned back on anytime.</size>");
+                sec.AddLabel("<size=85%><b>Re-Roll Auto Graffiti</b> unlocks any clean-locked cars and rolls fresh auto graffiti & scribbles (keeping manually painted cars). <b>Clean All Cars</b> wipes every car and switches to Manual Only so Auto-Tag can be turned back on anytime.</size>");
                 sec.ButtonStrip(strip =>
                 {
                     strip.AddButtonCompact("Re-Roll Auto Graffiti", () =>

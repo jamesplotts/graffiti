@@ -179,9 +179,12 @@ def build_panels():
     print(f"Wrote {len(panels)} car panel definitions to {out_path}")
 
 
-# Complete human-readable metadata for all 135 overlays!
+# Complete human-readable metadata for curated & AI-masterpiece overlays (159) + generated Mega Pack (591) + Scribbles (250) = 1,000!
 CATALOG_META = [
-    # Full-Car-Length Ground-Reach End-to-Ends (46) — Flush with bottom sill, spanning entire car length!
+    # Full-Car-Length Ground-Reach End-to-Ends (49 curated + 160 Mega Pack = 209)
+    ("e2e_chimp_mural",        "Wise Chimp & Chrome Tags Mural",   "End-to-Ends", "end2end", 28),
+    ("e2e_catrina_hopper",     "La Catrina Sugar-Skull Hopper",    "End-to-Ends", "end2end", 28),
+    ("e2e_writer_kraz",        "KRAZ & Spray Writer Character",    "End-to-Ends", "end2end", 28),
     ("e2e_reckon_brick",       "RECKON Brick Wall & Bulldog",      "End-to-Ends", "end2end", 24),
     ("e2e_roam_drift",         "ROAM & DRIFT Alley Cats Clouds",   "End-to-Ends", "end2end", 24),
     ("e2e_chop_dek",           "CHOP • DEK Polka Bubble Splash",   "End-to-Ends", "end2end", 24),
@@ -262,7 +265,8 @@ CATALOG_META = [
     ("th_hollow_dusk", "DUSK (White Hollow Outline)",  "Throw-Ups", "both",    9),
     ("th_hollow_rail", "RAIL (Red Hollow Outline)",    "Throw-Ups", "both",    9),
 
-    # Wholecars (19) — Full-Height Sill-to-Eave Murals!
+    # Wholecars (20 curated + 60 Mega Pack = 80) — Full-Height Sill-to-Eave Murals!
+    ("wc_ozzy_tribute",     "OZZY Rock Legend Gondola Tribute", "Wholecars", "wholecar", 32),
     ("wc_rage_dragon",      "RAGE & Roaring Dragon (Wholecar)", "Wholecars", "wholecar", 22),
     ("wc_ich_phantom",      "PHANTOM Towering Skull Wholecar",  "Wholecars", "wholecar", 22),
     ("wc_ich_colossus",     "COLOSSUS Towering Skull Wholecar", "Wholecars", "wholecar", 20),
@@ -359,11 +363,16 @@ CATALOG_META = [
 def build_catalog():
     entries = []
     missing = []
-    for fid, name, cat, role, weight in CATALOG_META:
+    seen = set()
+
+    def add_entry(fid, name, cat, role, weight):
+        if fid in seen:
+            return
         p = os.path.join(IMG_DIR, fid + ".png")
         if not os.path.exists(p):
             missing.append(fid)
-            continue
+            return
+        seen.add(fid)
         with Image.open(p) as im:
             w, h = im.size
         entries.append({
@@ -375,10 +384,26 @@ def build_catalog():
             "weight": weight,
             "aspect": round(w / max(h, 1), 3),
         })
+
+    for fid, name, cat, role, weight in CATALOG_META:
+        add_entry(fid, name, cat, role, weight)
+
+    for extra_file in ("mega_meta.json", "scribbles_meta.json"):
+        ep = os.path.join(HERE, extra_file)
+        if os.path.exists(ep):
+            with open(ep) as f:
+                for m in json.load(f):
+                    add_entry(m["id"], m["name"], m["category"], m["role"], m["weight"])
+
     out_path = os.path.join(MOD, "Catalog.json")
     with open(out_path, "w") as f:
-        json.dump(entries, f, indent=2)
+        json.dump(entries, f, separators=(",", ":"))
+    counts = {}
+    for e in entries:
+        counts[e["category"]] = counts.get(e["category"], 0) + 1
     print(f"Wrote {len(entries)} graffiti entries to {out_path} (missing: {missing})")
+    for k, v in sorted(counts.items()):
+        print(f"  {k}: {v}")
 
 
 if __name__ == "__main__":
