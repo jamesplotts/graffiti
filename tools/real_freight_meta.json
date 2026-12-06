@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "rf_e2e_001",
+    "name": "SNOOK \u2022 CROAK Yard Multi-Layer (Flat Chrome/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.42
+  },
+  {
+    "id": "rf_e2e_002",
+    "name": "GUMBO \u2022 KREBS Yard Multi-Layer (Bone/Oxide)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.121
+  },
+  {
+    "id": "rf_e2e_003",
+    "name": "POSSUM \u2022 CRUMB Yard Multi-Layer (Flat Black/Chrome)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.493
+  },
+  {
+    "id": "rf_e2e_004",
+    "name": "CLANK \u2022 GRUMP Yard Multi-Layer (Faded Yellow/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.092
+  },
+  {
+    "id": "rf_e2e_005",
+    "name": "SARDINE \u2022 BRUNT Yard Multi-Layer (Powder Blue/Rust)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.104
+  },
+  {
+    "id": "rf_e2e_006",
+    "name": "MUDGE \u2022 PUDGE Yard Multi-Layer (Sage/Charcoal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.407
+  },
+  {
+    "id": "rf_e2e_007",
+    "name": "PICKLE \u2022 SHUCK Yard Multi-Layer (Terracotta/Cream)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.222
+  },
+  {
+    "id": "rf_e2e_008",
+    "name": "CATFISH \u2022 SILT Yard Multi-Layer (Weathered Teal/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.972
+  },
+  {
+    "id": "rf_e2e_009",
+    "name": "BOLOGNA \u2022 STUMP Yard Multi-Layer (Sun Coral/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.29
+  },
+  {
+    "id": "rf_e2e_010",
+    "name": "PLANK \u2022 GUNK Yard Multi-Layer (Primer Grey/Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.313
+  },
+  {
+    "id": "rf_e2e_011",
+    "name": "GRAVY \u2022 STOOP Yard Multi-Layer (Mustard/Burgundy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.057
+  },
+  {
+    "id": "rf_e2e_012",
+    "name": "WAFFLE \u2022 PLUNK Yard Multi-Layer (Mint/Plum)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.807
+  },
+  {
+    "id": "rf_e2e_013",
+    "name": "GROUT \u2022 GOOSE Yard Multi-Layer (Chalk White/Blue)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.444
+  },
+  {
+    "id": "rf_e2e_014",
+    "name": "SPORK \u2022 ROOST Yard Multi-Layer (Dusty Peach/Olive)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.503
+  },
+  {
+    "id": "rf_e2e_015",
+    "name": "MARMOT \u2022 SNIPE Yard Multi-Layer (Brick Red/Silver)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.471
+  },
+  {
+    "id": "rf_e2e_016",
+    "name": "MULCH \u2022 SWINE Yard Multi-Layer (Slate/Ochre)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.178
+  },
+  {
+    "id": "rf_e2e_017",
+    "name": "PIGEON \u2022 SCONE Yard Multi-Layer (Flat Chrome/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.154
+  },
+  {
+    "id": "rf_e2e_018",
+    "name": "CROAK \u2022 SPOOL Yard Multi-Layer (Bone/Oxide)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.986
+  },
+  {
+    "id": "rf_e2e_019",
+    "name": "TROUT \u2022 SPUD Yard Multi-Layer (Flat Black/Chrome)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.134
+  },
+  {
+    "id": "rf_e2e_020",
+    "name": "SCRUB \u2022 LUMP Yard Multi-Layer (Faded Yellow/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.937
+  },
+  {
+    "id": "rf_e2e_021",
+    "name": "KREBS \u2022 SLUMP Yard Multi-Layer (Powder Blue/Rust)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.327
+  },
+  {
+    "id": "rf_e2e_022",
+    "name": "DUSTY \u2022 SCAMP Yard Multi-Layer (Sage/Charcoal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.134
+  },
+  {
+    "id": "rf_e2e_023",
+    "name": "BURLY \u2022 STOKE Yard Multi-Layer (Terracotta/Cream)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.144
+  },
+  {
+    "id": "rf_e2e_024",
+    "name": "CRUMB \u2022 CHALK Yard Multi-Layer (Weathered Teal/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.462
+  },
+  {
+    "id": "rf_e2e_025",
+    "name": "SKIMP \u2022 PLOP Yard Multi-Layer (Sun Coral/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.482
+  },
+  {
+    "id": "rf_e2e_026",
+    "name": "DROOP \u2022 FLOP Yard Multi-Layer (Primer Grey/Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.048
+  },
+  {
+    "id": "rf_e2e_027",
+    "name": "GRUMP \u2022 GRUB Yard Multi-Layer (Mustard/Burgundy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.148
+  },
+  {
+    "id": "rf_e2e_028",
+    "name": "SLOSH \u2022 SNUB Yard Multi-Layer (Mint/Plum)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.336
+  },
+  {
+    "id": "rf_e2e_029",
+    "name": "SNORT \u2022 KNOT Yard Multi-Layer (Chalk White/Blue)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.992
+  },
+  {
+    "id": "rf_e2e_030",
+    "name": "BRUNT \u2022 TROT Yard Multi-Layer (Dusty Peach/Olive)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.964
+  },
+  {
+    "id": "rf_e2e_031",
+    "name": "SWAMP \u2022 NOODLE Yard Multi-Layer (Brick Red/Silver)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.0
+  },
+  {
+    "id": "rf_e2e_032",
+    "name": "PERCH \u2022 MUSTARD Yard Multi-Layer (Slate/Ochre)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.146
+  },
+  {
+    "id": "rf_e2e_033",
+    "name": "PUDGE \u2022 CHEESE Yard Multi-Layer (Flat Chrome/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.302
+  },
+  {
+    "id": "rf_e2e_034",
+    "name": "BLIMP \u2022 COFFEE Yard Multi-Layer (Bone/Oxide)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.113
+  },
+  {
+    "id": "rf_e2e_035",
+    "name": "FLINT \u2022 BADGER Yard Multi-Layer (Flat Black/Chrome)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.214
+  },
+  {
+    "id": "rf_e2e_036",
+    "name": "SHUCK \u2022 BEAVER Yard Multi-Layer (Faded Yellow/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.935
+  },
+  {
+    "id": "rf_e2e_037",
+    "name": "DREG \u2022 SEAGULL Yard Multi-Layer (Powder Blue/Rust)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.36
+  },
+  {
+    "id": "rf_e2e_038",
+    "name": "MUCK \u2022 BISON Yard Multi-Layer (Sage/Charcoal)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.074
+  },
+  {
+    "id": "rf_e2e_039",
+    "name": "SILT \u2022 TOAD Yard Multi-Layer (Terracotta/Cream)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.283
+  },
+  {
+    "id": "rf_e2e_040",
+    "name": "SOGGY \u2022 ROACH Yard Multi-Layer (Weathered Teal/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.211
+  },
+  {
+    "id": "rf_e2e_041",
+    "name": "CLUMP \u2022 MANTIS Yard Multi-Layer (Sun Coral/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.316
+  },
+  {
+    "id": "rf_e2e_042",
+    "name": "STUMP \u2022 SPAM Yard Multi-Layer (Primer Grey/Red)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.289
+  },
+  {
+    "id": "rf_e2e_043",
+    "name": "FRUMP \u2022 ONION Yard Multi-Layer (Mustard/Burgundy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.167
+  },
+  {
+    "id": "rf_e2e_044",
+    "name": "CRANK \u2022 MOSS Yard Multi-Layer (Mint/Plum)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.95
+  },
+  {
+    "id": "rf_e2e_045",
+    "name": "GUNK \u2022 SHALE Yard Multi-Layer (Chalk White/Blue)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.42
+  },
+  {
+    "id": "rf_e2e_046",
+    "name": "SPLAT \u2022 SNOOK Yard Multi-Layer (Dusty Peach/Olive)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.082
+  },
+  {
+    "id": "rf_e2e_047",
+    "name": "SNOUT \u2022 CLANK Yard Multi-Layer (Brick Red/Silver)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.18
+  },
+  {
+    "id": "rf_e2e_048",
+    "name": "STOOP \u2022 PICKLE Yard Multi-Layer (Slate/Ochre)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.515
+  },
+  {
+    "id": "rf_e2e_049",
+    "name": "FLUNK \u2022 PLANK Yard Multi-Layer (Flat Chrome/Black)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.98
+  },
+  {
+    "id": "rf_e2e_050",
+    "name": "SKUNK \u2022 GROUT Yard Multi-Layer (Bone/Oxide)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.097
+  },
+  {
+    "id": "rf_e2e_051",
+    "name": "PLUNK \u2022 MULCH Yard Multi-Layer (Flat Black/Chrome)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 4.427
+  },
+  {
+    "id": "rf_e2e_052",
+    "name": "CHUCK \u2022 TROUT Yard Multi-Layer (Faded Yellow/Navy)",
+    "category": "End-to-Ends",
+    "role": "end2end",
+    "weight": 36,
+    "aspect": 3.99
+  },
+  {
+    "id": "rf_str_001",
+    "name": "MOOSE Straight-Letter (Bone/Oxide)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.977
+  },
+  {
+    "id": "rf_str_002",
+    "name": "GOOSE Straight-Letter (Powder Blue/Rust)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 3.01
+  },
+  {
+    "id": "rf_str_003",
+    "name": "TOAST Straight-Letter (Weathered Teal/Black)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 3.222
+  },
+  {
+    "id": "rf_str_004",
+    "name": "PASTE Straight-Letter (Mustard/Burgundy)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.817
+  },
+  {
+    "id": "rf_str_005",
+    "name": "ROOST Straight-Letter (Dusty Peach/Olive)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.783
+  },
+  {
+    "id": "rf_str_006",
+    "name": "SLOPE Straight-Letter (Flat Chrome/Black)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.734
+  },
+  {
+    "id": "rf_str_007",
+    "name": "TRIPE Straight-Letter (Faded Yellow/Navy)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.799
+  },
+  {
+    "id": "rf_str_008",
+    "name": "SNIPE Straight-Letter (Terracotta/Cream)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.685
+  },
+  {
+    "id": "rf_str_009",
+    "name": "BRINE Straight-Letter (Primer Grey/Red)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.364
+  },
+  {
+    "id": "rf_str_010",
+    "name": "GRIME Straight-Letter (Chalk White/Blue)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.876
+  },
+  {
+    "id": "rf_str_011",
+    "name": "SWINE Straight-Letter (Slate/Ochre)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.844
+  },
+  {
+    "id": "rf_str_012",
+    "name": "KLINE Straight-Letter (Flat Black/Chrome)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.697
+  },
+  {
+    "id": "rf_str_013",
+    "name": "PRUNE Straight-Letter (Sage/Charcoal)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.987
+  },
+  {
+    "id": "rf_str_014",
+    "name": "SCONE Straight-Letter (Sun Coral/Navy)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.84
+  },
+  {
+    "id": "rf_str_015",
+    "name": "TROLL Straight-Letter (Mint/Plum)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.72
+  },
+  {
+    "id": "rf_str_016",
+    "name": "KNOLL Straight-Letter (Brick Red/Silver)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.862
+  },
+  {
+    "id": "rf_str_017",
+    "name": "SPOOL Straight-Letter (Bone/Oxide)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.805
+  },
+  {
+    "id": "rf_str_018",
+    "name": "DROOL Straight-Letter (Powder Blue/Rust)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.987
+  },
+  {
+    "id": "rf_str_019",
+    "name": "MULE Straight-Letter (Weathered Teal/Black)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.469
+  },
+  {
+    "id": "rf_str_020",
+    "name": "SPUD Straight-Letter (Mustard/Burgundy)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.43
+  },
+  {
+    "id": "rf_str_021",
+    "name": "THUD Straight-Letter (Dusty Peach/Olive)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.387
+  },
+  {
+    "id": "rf_str_022",
+    "name": "CRUD Straight-Letter (Flat Chrome/Black)",
+    "category": "Rollers",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.696
+  },
+  {
+    "id": "rf_str_023",
+    "name": "LUMP Straight-Letter (Faded Yellow/Navy)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.382
+  },
+  {
+    "id": "rf_str_024",
+    "name": "BUMP Straight-Letter (Terracotta/Cream)",
+    "category": "Wildstyle",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 2.464
+  },
+  {
+    "id": "rf_th_001",
+    "name": "THUMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.768
+  },
+  {
+    "id": "rf_th_002",
+    "name": "SLUMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.755
+  },
+  {
+    "id": "rf_th_003",
+    "name": "CLAMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.784
+  },
+  {
+    "id": "rf_th_004",
+    "name": "CRAMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.805
+  },
+  {
+    "id": "rf_th_005",
+    "name": "SCAMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.752
+  },
+  {
+    "id": "rf_th_006",
+    "name": "STAMP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.777
+  },
+  {
+    "id": "rf_th_007",
+    "name": "BLOAT (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.798
+  },
+  {
+    "id": "rf_th_008",
+    "name": "STOKE (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.786
+  },
+  {
+    "id": "rf_th_009",
+    "name": "BROKE (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.768
+  },
+  {
+    "id": "rf_th_010",
+    "name": "SOAK (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.52
+  },
+  {
+    "id": "rf_th_011",
+    "name": "CHALK (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.718
+  },
+  {
+    "id": "rf_th_012",
+    "name": "CAULK (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.827
+  },
+  {
+    "id": "rf_th_013",
+    "name": "KLUNK (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.768
+  },
+  {
+    "id": "rf_th_014",
+    "name": "PLOP (Raw Chrome Backjump)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.473
+  },
+  {
+    "id": "rf_th_015",
+    "name": "SLOP (Chalk White/Blue Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.47
+  },
+  {
+    "id": "rf_th_016",
+    "name": "CHOP (Brick Red/Silver Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.4
+  },
+  {
+    "id": "rf_th_017",
+    "name": "FLOP (Flat Chrome/Black Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.475
+  },
+  {
+    "id": "rf_th_018",
+    "name": "SNOOP (Flat Black/Chrome Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.748
+  },
+  {
+    "id": "rf_th_019",
+    "name": "SCOOP (Powder Blue/Rust Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.789
+  },
+  {
+    "id": "rf_th_020",
+    "name": "GRUB (Terracotta/Cream Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.475
+  },
+  {
+    "id": "rf_th_021",
+    "name": "STUB (Sun Coral/Navy Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.5
+  },
+  {
+    "id": "rf_th_022",
+    "name": "CHUB (Mustard/Burgundy Matte Throwie)",
+    "category": "Throw-Ups",
+    "role": "primary",
+    "weight": 32,
+    "aspect": 1.498
+  },
+  {
+    "id": "rf_th_023",
+    "name": "SNUB (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.595
+  },
+  {
+    "id": "rf_th_024",
+    "name": "SHRUB (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.705
+  },
+  {
+    "id": "rf_th_025",
+    "name": "CRIB (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.53
+  },
+  {
+    "id": "rf_th_026",
+    "name": "KNOT (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.491
+  },
+  {
+    "id": "rf_th_027",
+    "name": "BLOT (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.591
+  },
+  {
+    "id": "rf_th_028",
+    "name": "PLOT (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.518
+  },
+  {
+    "id": "rf_th_029",
+    "name": "TROT (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.491
+  },
+  {
+    "id": "rf_th_030",
+    "name": "BRAT (Dusty Hollow Backjump)",
+    "category": "Throw-Ups",
+    "role": "both",
+    "weight": 32,
+    "aspect": 1.5
+  },
+  {
+    "id": "rf_sl_001",
+    "name": "SORRY I'M LATE BOSS \u2014 TRAIN WAS STUCK",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.531
+  },
+  {
+    "id": "rf_sl_002",
+    "name": "IF YOU CAN READ THIS \u2014 YOU'RE LATE FOR WORK",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.278
+  },
+  {
+    "id": "rf_sl_003",
+    "name": "STUCK AT THIS CROSSING \u2014 SINCE '98",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.533
+  },
+  {
+    "id": "rf_sl_004",
+    "name": "WISH YOU WERE HERE! \u2014 (GREETINGS FROM SIDING 4)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.948
+  },
+  {
+    "id": "rf_sl_005",
+    "name": "STILL WAITING? \u2014 AT LEAST IT'S MOVING",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.584
+  },
+  {
+    "id": "rf_sl_006",
+    "name": "WE HAVEN'T MOVED \u2014 IN FOUR HOURS",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.311
+  },
+  {
+    "id": "rf_sl_007",
+    "name": "NOWHERE TO BE \u2014 TAKING THE SCENIC ROUTE",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.854
+  },
+  {
+    "id": "rf_sl_008",
+    "name": "HELLO FROM CHICAGO \u2014 (3 WEEKS AGO)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.244
+  },
+  {
+    "id": "rf_sl_009",
+    "name": "HAVING A GREAT TIME \u2014 WEATHER IS LOUD",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.105
+  },
+  {
+    "id": "rf_sl_010",
+    "name": "HONK IF YOU'RE LATE \u2014 I'M NOT STOPPING",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.676
+  },
+  {
+    "id": "rf_sl_011",
+    "name": "LOOK AWAY BEFORE \u2014 IT SPEEDS UP",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.282
+  },
+  {
+    "id": "rf_sl_012",
+    "name": "THIS SIDE UP \u2014 (TOO LATE)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.157
+  },
+  {
+    "id": "rf_sl_013",
+    "name": "DO NOT HUMP \u2014 (TOO LATE)",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.135
+  },
+  {
+    "id": "rf_sl_014",
+    "name": "EMPTY INSIDE \u2014 JUST LIKE ME",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.163
+  },
+  {
+    "id": "rf_sl_015",
+    "name": "FREE RENT \u2022 GREAT VIEW \u2014 NO HEAT \u2022 NO BATHROOM",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.355
+  },
+  {
+    "id": "rf_sl_016",
+    "name": "WILL WORK FOR COFFEE \u2014 STOP AT NEXT YARD",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.036
+  },
+  {
+    "id": "rf_sl_017",
+    "name": "MY OTHER CAR \u2014 IS A BOXCAR",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.221
+  },
+  {
+    "id": "rf_sl_018",
+    "name": "NO SCHEDULE \u2014 NO PROBLEM",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.359
+  },
+  {
+    "id": "rf_sl_019",
+    "name": "PASSING THROUGH \u2014 DON'T BLINK",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.696
+  },
+  {
+    "id": "rf_sl_020",
+    "name": "CARGO: 100% \u2014 PURE MYSTERY",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.243
+  },
+  {
+    "id": "rf_sl_021",
+    "name": "SEND COFFEE \u2014 TO TRACK 9",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.456
+  },
+  {
+    "id": "rf_sl_022",
+    "name": "OUT OF OFFICE \u2014 RIDING WEST",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.196
+  },
+  {
+    "id": "rf_sl_023",
+    "name": "NICE TRAFFIC JAM \u2014 YOU GOT THERE",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 3.439
+  },
+  {
+    "id": "rf_sl_024",
+    "name": "WHO NEEDS A TICKET? \u2014 FREIGHT LIFE",
+    "category": "Tags & Slogans",
+    "role": "both",
+    "weight": 34,
+    "aspect": 2.673
+  },
+  {
+    "id": "rf_mk_001",
+    "name": "WESTBOUND RAIN (KC -> CHI 10/98 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.698
+  },
+  {
+    "id": "rf_mk_002",
+    "name": "STILL ROLLIN' (BOISE '02 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.671
+  },
+  {
+    "id": "rf_mk_003",
+    "name": "NO SLEEP TILL OMAHA (9/04 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.559
+  },
+  {
+    "id": "rf_mk_004",
+    "name": "LONE PINE (PORTLAND -> SLC Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.96
+  },
+  {
+    "id": "rf_mk_005",
+    "name": "BENT NAIL (DETROIT '99 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.477
+  },
+  {
+    "id": "rf_mk_006",
+    "name": "SLEEPY DOG (DENVER '01 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.785
+  },
+  {
+    "id": "rf_mk_007",
+    "name": "SAD CATFISH (MEMPHIS '97 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.503
+  },
+  {
+    "id": "rf_mk_008",
+    "name": "TIRED MOON (RENO '03 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.349
+  },
+  {
+    "id": "rf_mk_009",
+    "name": "OLD COFFEE (DULUTH '96 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.984
+  },
+  {
+    "id": "rf_mk_010",
+    "name": "RUSTY BUCKET (PITTSBURGH '00 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.969
+  },
+  {
+    "id": "rf_mk_011",
+    "name": "MUDDY BOOTS (ST LOUIS '05 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.52
+  },
+  {
+    "id": "rf_mk_012",
+    "name": "EMPTY POCKETS (SPOKANE '98 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.608
+  },
+  {
+    "id": "rf_mk_013",
+    "name": "LONG HAUL (EL PASO '01 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.902
+  },
+  {
+    "id": "rf_mk_014",
+    "name": "COLD HANDS (MINNEAPOLIS '99 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.72
+  },
+  {
+    "id": "rf_mk_015",
+    "name": "HALF ASLEEP (OMAHA -> LA Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.407
+  },
+  {
+    "id": "rf_mk_016",
+    "name": "STRAY HOUND (TUCSON '04 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.63
+  },
+  {
+    "id": "rf_mk_017",
+    "name": "RIVER BEND (CINCY '97 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.89
+  },
+  {
+    "id": "rf_mk_018",
+    "name": "YARD GHOST (BUFFALO '02 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.339
+  },
+  {
+    "id": "rf_mk_019",
+    "name": "GREY SKY (SEATTLE '00 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.29
+  },
+  {
+    "id": "rf_mk_020",
+    "name": "SLOW FREIGHT (TOPEKA '95 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.468
+  },
+  {
+    "id": "rf_mk_021",
+    "name": "LAST CALL (NEW ORLEANS '03 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 3.874
+  },
+  {
+    "id": "rf_mk_022",
+    "name": "MIDWEST DRIFT (DES MOINES '01 Streak)",
+    "category": "Monikers",
+    "role": "accent",
+    "weight": 34,
+    "aspect": 2.98
+  },
+  {
+    "id": "rf_sc_001",
+    "name": "SNOOK (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.262
+  },
+  {
+    "id": "rf_sc_002",
+    "name": "GUMBO (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.712
+  },
+  {
+    "id": "rf_sc_003",
+    "name": "MUDGE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.147
+  },
+  {
+    "id": "rf_sc_004",
+    "name": "PLANK (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.333
+  },
+  {
+    "id": "rf_sc_005",
+    "name": "CLANK (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.099
+  },
+  {
+    "id": "rf_sc_006",
+    "name": "PICKLE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.099
+  },
+  {
+    "id": "rf_sc_007",
+    "name": "SPUD (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.81
+  },
+  {
+    "id": "rf_sc_008",
+    "name": "GRUB (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.874
+  },
+  {
+    "id": "rf_sc_009",
+    "name": "SPLAT (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.571
+  },
+  {
+    "id": "rf_sc_010",
+    "name": "GROUT (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.879
+  },
+  {
+    "id": "rf_sc_011",
+    "name": "CROAK (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.209
+  },
+  {
+    "id": "rf_sc_012",
+    "name": "TROUT (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.583
+  },
+  {
+    "id": "rf_sc_013",
+    "name": "PIGEON (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.235
+  },
+  {
+    "id": "rf_sc_014",
+    "name": "BOLOGNA (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.845
+  },
+  {
+    "id": "rf_sc_015",
+    "name": "WAFFLE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.331
+  },
+  {
+    "id": "rf_sc_016",
+    "name": "DONUT (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.171
+  },
+  {
+    "id": "rf_sc_017",
+    "name": "POSSUM (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.184
+  },
+  {
+    "id": "rf_sc_018",
+    "name": "RACCOON (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.5
+  },
+  {
+    "id": "rf_sc_019",
+    "name": "SWAMP (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.784
+  },
+  {
+    "id": "rf_sc_020",
+    "name": "SLAG (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.267
+  },
+  {
+    "id": "rf_sc_021",
+    "name": "KREBS (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.452
+  },
+  {
+    "id": "rf_sc_022",
+    "name": "CRUMB (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.645
+  },
+  {
+    "id": "rf_sc_023",
+    "name": "GRUMP (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.275
+  },
+  {
+    "id": "rf_sc_024",
+    "name": "STUMP (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.3
+  },
+  {
+    "id": "rf_sc_025",
+    "name": "SKUNK (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.303
+  },
+  {
+    "id": "rf_sc_026",
+    "name": "MOOSE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.91
+  },
+  {
+    "id": "rf_sc_027",
+    "name": "TOAST (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.99
+  },
+  {
+    "id": "rf_sc_028",
+    "name": "BRINE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.866
+  },
+  {
+    "id": "rf_sc_029",
+    "name": "SPOOL (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.827
+  },
+  {
+    "id": "rf_sc_030",
+    "name": "CHOP (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.55
+  },
+  {
+    "id": "rf_sc_031",
+    "name": "LAYUP '99 (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.719
+  },
+  {
+    "id": "rf_sc_032",
+    "name": "BENCHED (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.9
+  },
+  {
+    "id": "rf_sc_033",
+    "name": "HI MOM (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 2.123
+  },
+  {
+    "id": "rf_sc_034",
+    "name": "NO BUFF (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.471
+  },
+  {
+    "id": "rf_sc_035",
+    "name": "TRACK 12 (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.659
+  },
+  {
+    "id": "rf_sc_036",
+    "name": "BOISE '02 (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.27
+  },
+  {
+    "id": "rf_sc_037",
+    "name": "OMAHA '04 (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.674
+  },
+  {
+    "id": "rf_sc_038",
+    "name": "NEED COFFEE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.254
+  },
+  {
+    "id": "rf_sc_039",
+    "name": "LATE AGAIN (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.283
+  },
+  {
+    "id": "rf_sc_040",
+    "name": "STILL HERE (Raw Yard Tag)",
+    "category": "Scribbles",
+    "role": "scribble",
+    "weight": 28,
+    "aspect": 1.017
+  }
+]

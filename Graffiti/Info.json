@@ -3,7 +3,7 @@
   "version": "__VERSION__",
   "name": "Graffiti",
   "author": "jamesplotts",
-  "description": "1,000 railcar graffiti overlays (209 full-car-length ground-reach end-to-ends, 80 full-height wholecar murals including the OZZY gondola tribute, wildstyle, throw-ups, rollers, characters, hobo monikers, tags, stencils & buffs, plus 250 small scattered yard scribbles) + drop-in Custom Overlays folder for your own PNG artwork, projected over any livery on every car in the game.",
+  "description": "1,200 railcar graffiti overlays + drop-in Custom PNG folder projected over any livery on every car in Railroader 0.6 — featuring the Real-World Freight Wave (MAN IN BLACK, ACE OF SPADES, OZZY, realistic wildlife murals, crossing jokes, raw multi-writer straight-letters, gritty chrome backjumps, Markal streaks, and 290 scattered yard scribbles).",
   "assemblies": [
     "Graffiti.dll"
   ],

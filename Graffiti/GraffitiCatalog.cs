@@ -588,28 +588,49 @@ namespace Graffiti
             };
         }
 
-        // Picks a random small yard scribble / crew tag / street symbol (respecting Custom settings).
+        // Picks a weighted random small yard scribble / crew tag / street symbol (respecting Custom settings).
         public static GraffitiEntry PickRandomScribble(System.Random rng, HashSet<string> usedIds = null, bool includeCustom = true, bool customOnly = false)
         {
             if (ScribbleEntries.Count == 0)
                 return null;
 
-            List<GraffitiEntry> source = ScribbleEntries;
-            if (customOnly && CustomScribbleCount > 0)
-                source = ScribbleEntries.Where(e => e.IsCustom).ToList();
-            else if (!includeCustom && CustomScribbleCount > 0)
-                source = ScribbleEntries.Where(e => !e.IsCustom).ToList();
+            bool useCustomOnly = customOnly && CustomScribbleCount > 0;
+            var pool = new List<GraffitiEntry>(ScribbleEntries.Count);
+            int totalWeight = 0;
 
-            if (source.Count == 0)
+            foreach (GraffitiEntry e in ScribbleEntries)
+            {
+                if (useCustomOnly && !e.IsCustom) continue;
+                if (!useCustomOnly && !includeCustom && e.IsCustom) continue;
+                if (usedIds != null && usedIds.Contains(e.Id)) continue;
+                int w = Math.Max(1, e.Weight);
+                pool.Add(e);
+                totalWeight += w;
+            }
+
+            if (pool.Count == 0)
+            {
+                foreach (GraffitiEntry e in ScribbleEntries)
+                {
+                    if (useCustomOnly && !e.IsCustom) continue;
+                    if (!useCustomOnly && !includeCustom && e.IsCustom) continue;
+                    int w = Math.Max(1, e.Weight);
+                    pool.Add(e);
+                    totalWeight += w;
+                }
+            }
+            if (pool.Count == 0)
                 return null;
 
-            for (int attempt = 0; attempt < 12; attempt++)
+            int roll = rng.Next(totalWeight);
+            int acc = 0;
+            for (int i = 0; i < pool.Count; i++)
             {
-                GraffitiEntry cand = source[rng.Next(source.Count)];
-                if (usedIds == null || !usedIds.Contains(cand.Id))
-                    return cand;
+                acc += Math.Max(1, pool[i].Weight);
+                if (roll < acc)
+                    return pool[i];
             }
-            return source[rng.Next(source.Count)];
+            return pool[pool.Count - 1];
         }
 
         // Picks a weighted random main/accent overlay appropriate for the slot & car shape.

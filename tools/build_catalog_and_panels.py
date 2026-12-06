@@ -179,12 +179,19 @@ def build_panels():
     print(f"Wrote {len(panels)} car panel definitions to {out_path}")
 
 
-# Complete human-readable metadata for curated & AI-masterpiece overlays (159) + generated Mega Pack (591) + Scribbles (250) = 1,000!
+# Complete human-readable metadata for curated & AI-masterpiece overlays (167) + Real-World Freight Wave (192) + Mega Pack (591) + Scribbles (250) = 1,200!
 CATALOG_META = [
-    # Full-Car-Length Ground-Reach End-to-Ends (49 curated + 160 Mega Pack = 209)
-    ("e2e_chimp_mural",        "Wise Chimp & Chrome Tags Mural",   "End-to-Ends", "end2end", 28),
-    ("e2e_catrina_hopper",     "La Catrina Sugar-Skull Hopper",    "End-to-Ends", "end2end", 28),
-    ("e2e_writer_kraz",        "KRAZ & Spray Writer Character",    "End-to-Ends", "end2end", 28),
+    # Real-World Freight Wave AI Masterpiece End-to-Ends (High Weight = 42!)
+    ("e2e_snook_hoot_owl",     "SNOOK • Great Horned Owl • HOOT",  "End-to-Ends", "end2end", 42),
+    ("e2e_possum_burner",      "Screaming Possum • POSSUM Burner", "End-to-Ends", "end2end", 42),
+    ("e2e_clank_wolf",         "CLANK & Grey Timber Wolf Mural",   "End-to-Ends", "end2end", 42),
+    ("e2e_gumbo_hobo_cat",     "1930s Hobo Cat • GUMBO Freight",   "End-to-Ends", "end2end", 42),
+    ("e2e_kodiak_grizzly",     "Roaring Grizzly • KODIAK Burner",  "End-to-Ends", "end2end", 42),
+    ("e2e_sorry_late_boss",    "SORRY I'M LATE BOSS (Crossing)",   "End-to-Ends", "end2end", 42),
+    # Full-Car-Length Ground-Reach End-to-Ends (Curated + AI)
+    ("e2e_chimp_mural",        "Wise Chimp & Chrome Tags Mural",   "End-to-Ends", "end2end", 32),
+    ("e2e_catrina_hopper",     "La Catrina Sugar-Skull Hopper",    "End-to-Ends", "end2end", 32),
+    ("e2e_writer_kraz",        "KRAZ & Spray Writer Character",    "End-to-Ends", "end2end", 30),
     ("e2e_reckon_brick",       "RECKON Brick Wall & Bulldog",      "End-to-Ends", "end2end", 24),
     ("e2e_roam_drift",         "ROAM & DRIFT Alley Cats Clouds",   "End-to-Ends", "end2end", 24),
     ("e2e_chop_dek",           "CHOP • DEK Polka Bubble Splash",   "End-to-Ends", "end2end", 24),
@@ -265,9 +272,11 @@ CATALOG_META = [
     ("th_hollow_dusk", "DUSK (White Hollow Outline)",  "Throw-Ups", "both",    9),
     ("th_hollow_rail", "RAIL (Red Hollow Outline)",    "Throw-Ups", "both",    9),
 
-    # Wholecars (20 curated + 60 Mega Pack = 80) — Full-Height Sill-to-Eave Murals!
-    ("wc_ozzy_tribute",     "OZZY Rock Legend Gondola Tribute", "Wholecars", "wholecar", 32),
-    ("wc_rage_dragon",      "RAGE & Roaring Dragon (Wholecar)", "Wholecars", "wholecar", 22),
+    # Wholecars — Full-Height Sill-to-Eave Murals!
+    ("wc_man_in_black",     "MAN IN BLACK Outlaw Country Tribute","Wholecars", "wholecar", 44),
+    ("wc_ace_of_spades",    "ACE OF SPADES Rock Outlaw Tribute",  "Wholecars", "wholecar", 44),
+    ("wc_ozzy_tribute",     "OZZY Rock Legend Gondola Tribute",   "Wholecars", "wholecar", 42),
+    ("wc_rage_dragon",      "RAGE & Roaring Dragon (Wholecar)",   "Wholecars", "wholecar", 24),
     ("wc_ich_phantom",      "PHANTOM Towering Skull Wholecar",  "Wholecars", "wholecar", 22),
     ("wc_ich_colossus",     "COLOSSUS Towering Skull Wholecar", "Wholecars", "wholecar", 20),
     ("wc_ich_specter",      "SPECTER Towering Skull Wholecar",  "Wholecars", "wholecar", 20),
@@ -388,7 +397,8 @@ def build_catalog():
     for fid, name, cat, role, weight in CATALOG_META:
         add_entry(fid, name, cat, role, weight)
 
-    for extra_file in ("mega_meta.json", "scribbles_meta.json"):
+    # Put the new Real-World Freight Wave right after the AI headliners so players see them first!
+    for extra_file in ("real_freight_meta.json", "mega_meta.json", "scribbles_meta.json"):
         ep = os.path.join(HERE, extra_file)
         if os.path.exists(ep):
             with open(ep) as f:
