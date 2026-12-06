@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Text;
 using Model;
 using Newtonsoft.Json;
 using UnityEngine;
@@ -17,6 +18,9 @@ namespace Graffiti
         [JsonProperty("role")] public string Role { get; set; }       // "primary", "wholecar", "end2end", "accent", "both", "scribble"
         [JsonProperty("weight")] public int Weight { get; set; } = 10;
         [JsonProperty("aspect")] public float Aspect { get; set; } = 2.0f;
+
+        [JsonIgnore] public string FullPath { get; set; }
+        [JsonIgnore] public bool IsCustom { get; set; }
     }
 
     internal sealed class CarPanelDef
@@ -40,7 +44,9 @@ namespace Graffiti
 
     internal static class GraffitiCatalog
     {
-        // Main artwork categories (toggled under Allowed Styles in Settings)
+        public const string CustomCategory = "Custom";
+
+        // Main built-in artwork categories (toggled under Allowed Styles in Settings)
         public static readonly string[] CategoryOrder =
         {
             "End-to-Ends",
@@ -54,11 +60,12 @@ namespace Graffiti
             "Stencils & Buffs",
         };
 
-        // All browsable categories including Yard Scribbles
+        // All browsable categories in the picker (including Custom & Scribbles)
         public static readonly string[] PickerCategoryOrder =
         {
             "End-to-Ends",
             "Wholecars",
+            "Custom",
             "Wildstyle",
             "Throw-Ups",
             "Rollers",
@@ -69,22 +76,45 @@ namespace Graffiti
             "Scribbles",
         };
 
+        private static readonly string[] CustomSubfolders =
+        {
+            "End-to-Ends",
+            "Wholecars",
+            "Burners",
+            "Monikers",
+            "Scribbles",
+        };
+
         private static readonly List<GraffitiEntry> AllEntries = new List<GraffitiEntry>();
         private static readonly List<GraffitiEntry> ScribbleEntries = new List<GraffitiEntry>();
         private static readonly List<GraffitiEntry> MainEntries = new List<GraffitiEntry>();
         private static readonly Dictionary<string, GraffitiEntry> ById = new Dictionary<string, GraffitiEntry>(StringComparer.OrdinalIgnoreCase);
         private static readonly Dictionary<string, CarPanelDef> Panels = new Dictionary<string, CarPanelDef>(StringComparer.OrdinalIgnoreCase);
 
+        private static string _modDirectory;
+
         public static IReadOnlyList<GraffitiEntry> All => AllEntries;
         public static IReadOnlyList<GraffitiEntry> Scribbles => ScribbleEntries;
+        public static string PrimaryCustomDirectory { get; private set; }
+        public static string ModCustomDirectory { get; private set; }
+        public static int CustomMainCount { get; private set; }
+        public static int CustomScribbleCount { get; private set; }
+        public static int CustomTotalCount => CustomMainCount + CustomScribbleCount;
 
         public static void Load(string modDirectory)
         {
+            _modDirectory = modDirectory;
             AllEntries.Clear();
             ScribbleEntries.Clear();
             MainEntries.Clear();
             ById.Clear();
             Panels.Clear();
+            CustomMainCount = 0;
+            CustomScribbleCount = 0;
+
+            PrimaryCustomDirectory = ResolvePrimaryCustomDirectory(modDirectory);
+            ModCustomDirectory = Path.Combine(modDirectory, "Custom");
+            EnsureCustomFoldersCreated(PrimaryCustomDirectory);
 
             string catalogPath = Path.Combine(modDirectory, "Catalog.json");
             if (File.Exists(catalogPath))
@@ -131,7 +161,309 @@ namespace Graffiti
                 }
             }
 
-            ModEntry.Log?.Info($"Graffiti: loaded {AllEntries.Count} graffiti overlays ({MainEntries.Count} main + {ScribbleEntries.Count} scribbles) and {Panels.Count} car panel layouts.");
+            LoadCustomEntries();
+
+            ModEntry.Log?.Info(
+                $"Graffiti: loaded {AllEntries.Count} overlays ({MainEntries.Count} main + {ScribbleEntries.Count} scribbles, including {CustomTotalCount} custom) and {Panels.Count} car panel layouts.");
+        }
+
+        // Rescans Documents/Railroader/GraffitiCustom and Mods/Graffiti/Custom live without restarting!
+        public static int ReloadCustom()
+        {
+            if (string.IsNullOrEmpty(_modDirectory))
+                return 0;
+
+            GraffitiImages.ClearCustomCache();
+
+            // Strip previous custom entries while preserving all built-in entries
+            for (int i = AllEntries.Count - 1; i >= 0; i--)
+            {
+                if (AllEntries[i].IsCustom)
+                {
+                    ById.Remove(AllEntries[i].Id);
+                    AllEntries.RemoveAt(i);
+                }
+            }
+            MainEntries.RemoveAll(e => e.IsCustom);
+            ScribbleEntries.RemoveAll(e => e.IsCustom);
+            CustomMainCount = 0;
+            CustomScribbleCount = 0;
+
+            EnsureCustomFoldersCreated(PrimaryCustomDirectory);
+            LoadCustomEntries();
+
+            ModEntry.Log?.Info($"Graffiti: reloaded {CustomTotalCount} custom overlays ({CustomMainCount} main + {CustomScribbleCount} scribbles).");
+            GraffitiManager.RefreshAllCars();
+            return CustomTotalCount;
+        }
+
+        private static string ResolvePrimaryCustomDirectory(string modDirectory)
+        {
+            try
+            {
+                // <Documents>/Railroader/Mods/Graffiti -> <Documents>/Railroader/GraffitiCustom
+                DirectoryInfo modDir = new DirectoryInfo(modDirectory);
+                DirectoryInfo modsDir = modDir.Parent;
+                DirectoryInfo railroaderDir = modsDir?.Parent;
+                if (railroaderDir != null && railroaderDir.Exists)
+                    return Path.Combine(railroaderDir.FullName, "GraffitiCustom");
+            }
+            catch (Exception)
+            {
+            }
+
+            string docs = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+            return Path.Combine(docs, "Railroader", "GraffitiCustom");
+        }
+
+        private static void EnsureCustomFoldersCreated(string rootDir)
+        {
+            if (string.IsNullOrEmpty(rootDir))
+                return;
+            try
+            {
+                Directory.CreateDirectory(rootDir);
+                foreach (string sub in CustomSubfolders)
+                    Directory.CreateDirectory(Path.Combine(rootDir, sub));
+
+                string guidePath = Path.Combine(rootDir, "HOW_TO_ADD_CUSTOM_ART.txt");
+                if (!File.Exists(guidePath))
+                {
+                    File.WriteAllText(guidePath,
+                        "GRAFFITI MOD - CUSTOM OVERLAYS GUIDE\r\n" +
+                        "====================================\r\n\r\n" +
+                        "Drop transparent PNG images into any folder here, then click 'Reload Custom'\r\n" +
+                        "in the in-game Graffiti window (no restart or JSON editing needed!).\r\n" +
+                        "Files placed here survive mod updates.\r\n\r\n" +
+                        "SUBFOLDERS (choose how each image scales on railcars):\r\n" +
+                        "  End-to-Ends/  Full-car-length ground-reach strips (~3.5:1 to 4.5:1, e.g. 1600x420).\r\n" +
+                        "                Align art flush to the BOTTOM edge so it sits cleanly on the car sill.\r\n" +
+                        "  Wholecars/    Full-height sill-to-eave murals (~2.8:1 to 3.5:1, e.g. 1600x520).\r\n" +
+                        "  Burners/      Mid-size pieces, wildstyle, throw-ups, rollers, characters (~2:1, e.g. 1024x480).\r\n" +
+                        "  Monikers/     Secondary chalk monikers, slogans & side accents (~1.5:1 to 2:1, e.g. 720x440).\r\n" +
+                        "  Scribbles/    Small corner crew tags & symbols (~1.3:1 to 1.8:1, e.g. 380x240).\r\n" +
+                        "                Automatically scattered up to 5 per side with subtle organic tilt!\r\n\r\n" +
+                        "IMAGE FORMAT TIPS:\r\n" +
+                        "  - Format: 32-bit RGBA PNG or 8-bit indexed PNG with transparent background (.png).\r\n" +
+                        "            (.jpg/.jpeg also load for opaque full-panel banners, though PNG is recommended.)\r\n" +
+                        "  - Borders: Leave ~6-10 px of transparent padding on the left, right, and top edges\r\n" +
+                        "             so decal clamping never smears edge pixels. Keep the bottom flush (~2 px).\r\n" +
+                        "  - Max size: 2048 px wide is plenty crisp while keeping VRAM light.\r\n");
+                }
+            }
+            catch (Exception ex)
+            {
+                ModEntry.Log?.Warning("Graffiti: could not create custom folder " + rootDir + ": " + ex.Message);
+            }
+        }
+
+        private static void LoadCustomEntries()
+        {
+            var seenIds = new HashSet<string>(ById.Keys, StringComparer.OrdinalIgnoreCase);
+            ScanCustomRoot(PrimaryCustomDirectory, "user", seenIds);
+            if (!string.Equals(ModCustomDirectory, PrimaryCustomDirectory, StringComparison.OrdinalIgnoreCase))
+                ScanCustomRoot(ModCustomDirectory, "mod", seenIds);
+        }
+
+        private static void ScanCustomRoot(string rootDir, string prefix, HashSet<string> seenIds)
+        {
+            if (string.IsNullOrEmpty(rootDir) || !Directory.Exists(rootDir))
+                return;
+
+            string[] files;
+            try
+            {
+                files = Directory.GetFiles(rootDir, "*.*", SearchOption.AllDirectories);
+            }
+            catch (Exception ex)
+            {
+                ModEntry.Log?.Warning("Graffiti: error scanning custom folder " + rootDir + ": " + ex.Message);
+                return;
+            }
+
+            Array.Sort(files, StringComparer.OrdinalIgnoreCase);
+
+            foreach (string fullPath in files)
+            {
+                string ext = Path.GetExtension(fullPath);
+                if (!string.Equals(ext, ".png", StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(ext, ".jpg", StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(ext, ".jpeg", StringComparison.OrdinalIgnoreCase))
+                    continue;
+
+                string rel = fullPath.Substring(rootDir.Length).TrimStart(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+                string relNorm = rel.Replace('\\', '/');
+                string relNoExt = Path.ChangeExtension(relNorm, null) ?? relNorm;
+                string id = "custom/" + prefix + "/" + relNoExt.ToLowerInvariant();
+                if (seenIds.Contains(id))
+                    continue;
+
+                TryReadImageDimensions(fullPath, out int w, out int h);
+                float aspect = w > 0 && h > 0 ? Mathf.Clamp((float)w / h, 0.35f, 8.0f) : 2.0f;
+
+                string topFolder = relNorm.Contains("/") ? relNorm.Substring(0, relNorm.IndexOf('/')) : "";
+                string role = InferCustomRole(topFolder, Path.GetFileNameWithoutExtension(fullPath), w, h, aspect, out string roleBadge);
+                string prettyName = PrettifyFilename(Path.GetFileNameWithoutExtension(fullPath)) + roleBadge;
+
+                var entry = new GraffitiEntry
+                {
+                    Id = id,
+                    File = relNorm,
+                    Name = prettyName,
+                    Category = CustomCategory,
+                    Role = role,
+                    Weight = 18,
+                    Aspect = (float)Math.Round(aspect, 3),
+                    FullPath = fullPath,
+                    IsCustom = true,
+                };
+
+                seenIds.Add(id);
+                AllEntries.Add(entry);
+                ById[id] = entry;
+                if (role == "scribble")
+                {
+                    ScribbleEntries.Add(entry);
+                    CustomScribbleCount++;
+                }
+                else
+                {
+                    MainEntries.Add(entry);
+                    CustomMainCount++;
+                }
+            }
+        }
+
+        private static string InferCustomRole(string folder, string stem, int w, int h, float aspect, out string badge)
+        {
+            string f = (folder ?? "").Trim().ToLowerInvariant();
+            string s = (stem ?? "").Trim().ToLowerInvariant();
+
+            if (f == "wholecars" || f == "wholecar" || f == "wc")
+            {
+                badge = " [Wholecar]";
+                return "wholecar";
+            }
+            if (f == "end-to-ends" || f == "end2ends" || f == "end2end" || f == "e2e")
+            {
+                badge = " [E2E]";
+                return "end2end";
+            }
+            if (f == "scribbles" || f == "scribble" || f == "tags" || f == "sc")
+            {
+                badge = " [Scribble]";
+                return "scribble";
+            }
+            if (f == "monikers" || f == "moniker" || f == "accents" || f == "accent" || f == "stencils")
+            {
+                badge = " [Moniker]";
+                return "accent";
+            }
+            if (f == "characters" || f == "character" || f == "chars")
+            {
+                badge = " [Char]";
+                return "both";
+            }
+            if (f == "burners" || f == "wildstyle" || f == "throw-ups" || f == "throwups" || f == "rollers")
+            {
+                badge = " [Burner]";
+                return "primary";
+            }
+
+            // Loose file directly inside GraffitiCustom/ — infer smartly from filename & dimensions!
+            if (s.Contains("wholecar") || s.StartsWith("wc_"))
+            {
+                badge = " [Wholecar]";
+                return "wholecar";
+            }
+            if (s.Contains("scribble") || s.StartsWith("sc_") || (w > 0 && h > 0 && Math.Max(w, h) <= 420))
+            {
+                badge = " [Scribble]";
+                return "scribble";
+            }
+            if (s.Contains("e2e") || aspect >= 2.65f)
+            {
+                badge = " [E2E]";
+                return "end2end";
+            }
+            if (s.Contains("moniker") || s.StartsWith("mk_"))
+            {
+                badge = " [Moniker]";
+                return "accent";
+            }
+            badge = "";
+            return "primary";
+        }
+
+        private static string PrettifyFilename(string stem)
+        {
+            if (string.IsNullOrWhiteSpace(stem))
+                return "Custom Overlay";
+            var sb = new StringBuilder(stem.Length);
+            bool newWord = true;
+            for (int i = 0; i < stem.Length; i++)
+            {
+                char ch = stem[i];
+                if (ch == '_' || ch == '-')
+                {
+                    sb.Append(' ');
+                    newWord = true;
+                }
+                else
+                {
+                    sb.Append(newWord ? char.ToUpperInvariant(ch) : ch);
+                    newWord = ch == ' ';
+                }
+            }
+            return sb.ToString().Trim();
+        }
+
+        // Fast header-only dimension peek for PNG (24-byte IHDR) and JPEG (SOF0/SOF2) — zero pixel decode!
+        private static bool TryReadImageDimensions(string path, out int width, out int height)
+        {
+            width = 0;
+            height = 0;
+            try
+            {
+                using (var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite))
+                {
+                    byte[] hdr = new byte[24];
+                    int read = fs.Read(hdr, 0, 24);
+                    if (read >= 24 && hdr[0] == 0x89 && hdr[1] == 0x50 && hdr[2] == 0x4E && hdr[3] == 0x47)
+                    {
+                        width = (hdr[16] << 24) | (hdr[17] << 16) | (hdr[18] << 8) | hdr[19];
+                        height = (hdr[20] << 24) | (hdr[21] << 16) | (hdr[22] << 8) | hdr[23];
+                        return width > 0 && height > 0;
+                    }
+                    // JPEG SOF scan
+                    if (read >= 2 && hdr[0] == 0xFF && hdr[1] == 0xD8)
+                    {
+                        fs.Position = 2;
+                        while (fs.Position < fs.Length - 8)
+                        {
+                            int b = fs.ReadByte();
+                            if (b != 0xFF) continue;
+                            int marker = fs.ReadByte();
+                            while (marker == 0xFF) marker = fs.ReadByte();
+                            if (marker == 0xD9 || marker == 0xDA) break;
+                            int segLen = (fs.ReadByte() << 8) | fs.ReadByte();
+                            if (segLen < 2) break;
+                            if (marker == 0xC0 || marker == 0xC1 || marker == 0xC2)
+                            {
+                                fs.ReadByte(); // precision
+                                height = (fs.ReadByte() << 8) | fs.ReadByte();
+                                width = (fs.ReadByte() << 8) | fs.ReadByte();
+                                return width > 0 && height > 0;
+                            }
+                            fs.Position += segLen - 2;
+                        }
+                    }
+                }
+            }
+            catch (Exception)
+            {
+            }
+            return false;
         }
 
         public static void Unload()
@@ -141,6 +473,9 @@ namespace Graffiti
             MainEntries.Clear();
             ById.Clear();
             Panels.Clear();
+            CustomMainCount = 0;
+            CustomScribbleCount = 0;
+            _modDirectory = null;
         }
 
         public static GraffitiEntry Find(string id)
@@ -156,7 +491,6 @@ namespace Graffiti
             bool hasSearch = !string.IsNullOrWhiteSpace(searchQuery);
             string q = hasSearch ? searchQuery.Trim() : null;
 
-            // When searching across "All", search all 1,000 entries; otherwise respect category filter.
             if (!string.IsNullOrEmpty(category) && !string.Equals(category, "All", StringComparison.OrdinalIgnoreCase))
                 src = src.Where(e => string.Equals(e.Category, category, StringComparison.OrdinalIgnoreCase));
 
@@ -179,7 +513,6 @@ namespace Graffiti
             if (!string.IsNullOrEmpty(ident) && Panels.TryGetValue(ident, out CarPanelDef known))
                 return known;
 
-            // Runtime mesh-bounds fallback for third-party / modded cars (e.g. Rio Grande Stock Cars).
             return MeasureFallbackPanel(car);
         }
 
@@ -255,30 +588,47 @@ namespace Graffiti
             };
         }
 
-        // Picks a random small yard scribble / crew tag / street symbol.
-        public static GraffitiEntry PickRandomScribble(System.Random rng, HashSet<string> usedIds = null)
+        // Picks a random small yard scribble / crew tag / street symbol (respecting Custom settings).
+        public static GraffitiEntry PickRandomScribble(System.Random rng, HashSet<string> usedIds = null, bool includeCustom = true, bool customOnly = false)
         {
             if (ScribbleEntries.Count == 0)
                 return null;
 
+            List<GraffitiEntry> source = ScribbleEntries;
+            if (customOnly && CustomScribbleCount > 0)
+                source = ScribbleEntries.Where(e => e.IsCustom).ToList();
+            else if (!includeCustom && CustomScribbleCount > 0)
+                source = ScribbleEntries.Where(e => !e.IsCustom).ToList();
+
+            if (source.Count == 0)
+                return null;
+
             for (int attempt = 0; attempt < 12; attempt++)
             {
-                GraffitiEntry cand = ScribbleEntries[rng.Next(ScribbleEntries.Count)];
+                GraffitiEntry cand = source[rng.Next(source.Count)];
                 if (usedIds == null || !usedIds.Contains(cand.Id))
                     return cand;
             }
-            return ScribbleEntries[rng.Next(ScribbleEntries.Count)];
+            return source[rng.Next(source.Count)];
         }
 
         // Picks a weighted random main/accent overlay appropriate for the slot & car shape.
-        public static GraffitiEntry PickRandom(System.Random rng, CarPanelDef panel, bool accentSlot, HashSet<string> allowedCategories, string excludeId = null)
+        public static GraffitiEntry PickRandom(
+            System.Random rng,
+            CarPanelDef panel,
+            bool accentSlot,
+            HashSet<string> allowedCategories,
+            string excludeId = null,
+            bool includeCustom = true,
+            bool customOnly = false)
         {
             List<GraffitiEntry> source = MainEntries.Count > 0 ? MainEntries : AllEntries;
             if (source.Count == 0)
                 return null;
 
-            bool skinny = panel != null && panel.Height < 0.65f; // flatcar side sills
-            bool narrow = panel != null && panel.Length < 3.0f;  // steam loco cabs
+            bool useCustomOnly = customOnly && CustomMainCount > 0;
+            bool skinny = panel != null && panel.Height < 0.65f;
+            bool narrow = panel != null && panel.Length < 3.0f;
 
             var pool = new List<GraffitiEntry>();
             var weights = new List<int>();
@@ -288,8 +638,21 @@ namespace Graffiti
             {
                 if (e.Id == excludeId)
                     continue;
-                if (allowedCategories != null && allowedCategories.Count > 0 && !allowedCategories.Contains(e.Category))
-                    continue;
+                if (useCustomOnly)
+                {
+                    if (!e.IsCustom)
+                        continue;
+                }
+                else if (e.IsCustom)
+                {
+                    if (!includeCustom)
+                        continue;
+                }
+                else
+                {
+                    if (allowedCategories != null && allowedCategories.Count > 0 && !allowedCategories.Contains(e.Category))
+                        continue;
+                }
 
                 int w = Math.Max(1, e.Weight);
                 if (accentSlot)
@@ -324,17 +687,19 @@ namespace Graffiti
             {
                 foreach (GraffitiEntry e in source)
                 {
-                    if (e.Id != excludeId && (allowedCategories == null || allowedCategories.Count == 0 || allowedCategories.Contains(e.Category)))
-                    {
-                        int w = Math.Max(1, e.Weight);
-                        pool.Add(e);
-                        weights.Add(w);
-                        totalWeight += w;
-                    }
+                    if (e.Id == excludeId) continue;
+                    if (useCustomOnly && !e.IsCustom) continue;
+                    if (!useCustomOnly && e.IsCustom && !includeCustom) continue;
+                    if (!useCustomOnly && !e.IsCustom && allowedCategories != null && allowedCategories.Count > 0 && !allowedCategories.Contains(e.Category))
+                        continue;
+                    int w = Math.Max(1, e.Weight);
+                    pool.Add(e);
+                    weights.Add(w);
+                    totalWeight += w;
                 }
             }
             if (pool.Count == 0)
-                return source[rng.Next(source.Count)];
+                return accentSlot ? null : source[rng.Next(source.Count)];
 
             int roll = rng.Next(totalWeight);
             int acc = 0;

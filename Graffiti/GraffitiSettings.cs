@@ -27,6 +27,8 @@ namespace Graffiti
         private static bool _fallbackCaboose;
         private static bool _fallbackPassenger;
         private static bool _fallbackLoco;
+        private static bool _fallbackIncludeCustom = true;
+        private static bool _fallbackCustomOnly;
         private static HashSet<string> _fallbackCats = new HashSet<string>(GraffitiCatalog.CategoryOrder, StringComparer.OrdinalIgnoreCase);
 
         private static IKeyValueObject GameKvo
@@ -172,6 +174,20 @@ namespace Graffiti
         {
             get => TryProps(out var p) ? p["tLoco"].BoolValueOrDefault(false) : _fallbackLoco;
             set { _fallbackLoco = value; SetBool("tLoco", value); }
+        }
+
+        // Include PNGs dropped in Documents/Railroader/GraffitiCustom (or Mods/Graffiti/Custom) in Auto-Tag & Randomize.
+        public static bool AutoIncludeCustom
+        {
+            get => TryProps(out var p) ? p["incCustom"].BoolValueOrDefault(true) : _fallbackIncludeCustom;
+            set { _fallbackIncludeCustom = value; SetBool("incCustom", value); }
+        }
+
+        // When true (and custom overlays exist), Auto-Tag & Randomize pick exclusively from Custom overlays.
+        public static bool AutoCustomOnly
+        {
+            get => TryProps(out var p) ? p["onlyCustom"].BoolValueOrDefault(false) : _fallbackCustomOnly;
+            set { _fallbackCustomOnly = value; SetBool("onlyCustom", value); }
         }
 
         public static HashSet<string> EnabledCategories

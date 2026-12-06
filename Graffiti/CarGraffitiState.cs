@@ -433,12 +433,14 @@ namespace Graffiti
 
         private static SideSpec RollSide(System.Random rng, CarPanelDef panel, HashSet<string> cats, float accentChance, int weatherPreset, string excludePrimary)
         {
-            GraffitiEntry primary = GraffitiCatalog.PickRandom(rng, panel, accentSlot: false, cats, excludeId: excludePrimary);
+            bool incCustom = GraffitiSettings.AutoIncludeCustom;
+            bool customOnly = GraffitiSettings.AutoCustomOnly;
+            GraffitiEntry primary = GraffitiCatalog.PickRandom(rng, panel, accentSlot: false, cats, excludeId: excludePrimary, includeCustom: incCustom, customOnly: customOnly);
             GraffitiEntry accent = null;
             bool isFullStrip = primary != null && (primary.Role == "wholecar" || primary.Role == "end2end");
             float effAccentChance = isFullStrip ? accentChance * 0.42f : accentChance;
             if (primary != null && primary.Role != "wholecar" && rng.NextDouble() < effAccentChance)
-                accent = GraffitiCatalog.PickRandom(rng, panel, accentSlot: true, cats, excludeId: primary.Id);
+                accent = GraffitiCatalog.PickRandom(rng, panel, accentSlot: true, cats, excludeId: primary.Id, includeCustom: incCustom, customOnly: customOnly);
 
             PlacementZone zone;
             if (isFullStrip)
@@ -482,10 +484,12 @@ namespace Graffiti
                 int tmp = order[i]; order[i] = order[j]; order[j] = tmp;
             }
 
+            bool incCustom = GraffitiSettings.AutoIncludeCustom;
+            bool customOnly = GraffitiSettings.AutoCustomOnly;
             var list = new List<ScribbleSpec>(count);
             for (int i = 0; i < count && i < order.Length; i++)
             {
-                GraffitiEntry entry = GraffitiCatalog.PickRandomScribble(rng, usedIds);
+                GraffitiEntry entry = GraffitiCatalog.PickRandomScribble(rng, usedIds, includeCustom: incCustom, customOnly: customOnly);
                 if (entry == null)
                     break;
                 usedIds?.Add(entry.Id);

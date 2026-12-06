@@ -89,8 +89,11 @@ namespace Graffiti
             var state = new CarGraffitiState(car);
             bool canWrite = state.AuthorizedToWrite;
 
+            string libNote = GraffitiCatalog.CustomTotalCount > 0
+                ? $"Library: <b>{GraffitiCatalog.All.Count:N0}</b> overlays (<b>{GraffitiCatalog.CustomTotalCount}</b> custom)."
+                : $"Library: <b>{GraffitiCatalog.All.Count:N0}</b> overlays.";
             scroll.AddField("Status", state.Summary());
-            scroll.AddLabel($"<size=85%>Overlays sit on top of the car's existing livery without changing its paint scheme or colors. Library: <b>{GraffitiCatalog.All.Count:N0}</b> overlays.</size>");
+            scroll.AddLabel($"<size=85%>Overlays sit on top of the car's existing livery without changing its paint scheme or colors. {libNote}</size>");
             scroll.Spacer(4f);
 
             // Resolve what's currently displayed on each side so editing from Auto starts with what you see!
@@ -194,6 +197,22 @@ namespace Graffiti
                 else _leftCat = chosen;
                 root.Rebuild();
             }));
+
+            if (string.Equals(localCat, GraffitiCatalog.CustomCategory, StringComparison.OrdinalIgnoreCase))
+            {
+                sec.AddLabel(GraffitiCatalog.CustomTotalCount > 0
+                    ? $"<size=82%>Loaded <b>{GraffitiCatalog.CustomTotalCount}</b> custom overlays from <i>GraffitiCustom</i>.</size>"
+                    : "<size=82%>Drop transparent PNGs into <b>Documents\\Railroader\\GraffitiCustom</b>, then click <b>Reload Custom</b>.</size>");
+                sec.ButtonStrip(cs =>
+                {
+                    cs.AddButtonCompact("Reload Custom", () =>
+                    {
+                        GraffitiCatalog.ReloadCustom();
+                        root.Rebuild();
+                    });
+                    cs.AddButtonCompact("Open Custom Folder", OpenCustomFolder);
+                });
+            }
 
             // Fast text search across all 1,000 overlays (e.g. "Ozzy", "Chimp", "Catrina", "Skull", "BAMC")
             sec.AddField("Search Name", sec.AddInputField(localSearch, q =>
@@ -463,6 +482,40 @@ namespace Graffiti
                 sec.AddFieldToggle("Locomotives & Tenders", () => GraffitiSettings.TagLocomotives, v => { GraffitiSettings.TagLocomotives = v; }, canWrite);
             });
 
+            scroll.AddSection("Custom Overlays (Drop-In Folder)", sec =>
+            {
+                string customStatus = GraffitiCatalog.CustomTotalCount > 0
+                    ? $"Loaded <b>{GraffitiCatalog.CustomTotalCount}</b> custom overlays ({GraffitiCatalog.CustomMainCount} main + {GraffitiCatalog.CustomScribbleCount} scribbles)."
+                    : "No custom images loaded yet. Drop transparent PNGs into <b>Documents\\Railroader\\GraffitiCustom</b> (subfolders: End-to-Ends, Wholecars, Burners, Monikers, Scribbles) and click Reload Custom — no restart or JSON needed.";
+                sec.AddLabel($"<size=85%>{customStatus}</size>");
+                sec.ButtonStrip(strip =>
+                {
+                    strip.AddButtonCompact("Reload Custom", () =>
+                    {
+                        GraffitiCatalog.ReloadCustom();
+                        root.Rebuild();
+                    });
+                    strip.AddButtonCompact("Open Custom Folder", OpenCustomFolder);
+                });
+                sec.AddFieldToggle("Include Custom Overlays in Auto & Randomize", () => GraffitiSettings.AutoIncludeCustom, v =>
+                {
+                    GraffitiSettings.AutoIncludeCustom = v;
+                    if (!v && GraffitiSettings.AutoCustomOnly)
+                        GraffitiSettings.AutoCustomOnly = false;
+                    root.Rebuild();
+                }, canWrite);
+                if (GraffitiCatalog.CustomTotalCount > 0)
+                {
+                    sec.AddFieldToggle("Custom Only (Skip Built-In Overlays)", () => GraffitiSettings.AutoCustomOnly, v =>
+                    {
+                        if (v && !GraffitiSettings.AutoIncludeCustom)
+                            GraffitiSettings.AutoIncludeCustom = true;
+                        GraffitiSettings.AutoCustomOnly = v;
+                        root.Rebuild();
+                    }, canWrite);
+                }
+            });
+
             scroll.AddSection("Allowed Main Styles (Auto & Randomize)", sec =>
             {
                 sec.AddLabel($"<size=85%>Uncheck modern styles for a historic 1940s–60s hobo chalk & roller look, or leave all checked for the full <b>{GraffitiCatalog.All.Count:N0}-overlay</b> library (including <b>{GraffitiCatalog.Scribbles.Count}</b> small yard scribbles controlled by the slider above).</size>");
@@ -534,6 +587,23 @@ namespace Graffiti
                     });
                 });
             });
+        }
+
+        private static void OpenCustomFolder()
+        {
+            string dir = GraffitiCatalog.PrimaryCustomDirectory;
+            if (string.IsNullOrEmpty(dir))
+                return;
+            try
+            {
+                if (!System.IO.Directory.Exists(dir))
+                    System.IO.Directory.CreateDirectory(dir);
+                Application.OpenURL("file://" + dir.Replace('\\', '/'));
+            }
+            catch (Exception ex)
+            {
+                ModEntry.Log?.Warning("Graffiti: could not open custom folder " + dir + ": " + ex.Message);
+            }
         }
     }
 }
