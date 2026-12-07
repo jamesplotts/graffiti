@@ -3,7 +3,7 @@
   "version": "__VERSION__",
   "name": "Graffiti",
   "author": "jamesplotts",
-  "url": "https://www.nexusmods.com/railroader/mods/2546",
+  "url": "https://github.com/jamesplotts/graffiti",
   "description": "1,200 railcar graffiti overlays + drop-in Custom PNG folder projected over any livery on every car in Railroader 0.6 — featuring the Real-World Freight Wave (MAN IN BLACK, ACE OF SPADES, OZZY, realistic wildlife murals, crossing jokes, raw multi-writer straight-letters, gritty chrome backjumps, Markal streaks, and 290 scattered yard scribbles).",
   "assemblies": [
     "Graffiti.dll"
