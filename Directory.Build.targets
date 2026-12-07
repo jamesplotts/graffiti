@@ -32,7 +32,7 @@
     <Message Importance="high" Text="Graffiti deployed to $(ModDevDir)" />
   </Target>
 
-  <!-- Release: bin/Graffiti_<version>.zip for Nexus/GitHub. -->
+  <!-- Release: bin/Graffiti_<version>.zip for GitHub Releases. -->
   <Target Name="PackageRelease" AfterTargets="RenderManifest" Condition="'$(Configuration)' == 'Release'">
     <PropertyGroup>
       <PackRoot>$(MSBuildThisFileDirectory)bin/</PackRoot>
