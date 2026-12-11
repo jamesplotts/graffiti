@@ -1,5 +1,7 @@
 # Graffiti
 
+**Download:** [railroadermods.com/mod/graffiti](https://railroadermods.com/mod/graffiti) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Download: https://github.com/jamesplotts/graffiti/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=graffiti
 
