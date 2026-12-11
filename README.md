@@ -3,8 +3,6 @@
 **Download:** [railroadermods.com/mod/graffiti](https://railroadermods.com/mod/graffiti) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
 
 Download: https://github.com/jamesplotts/graffiti/releases
-Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=graffiti
-
 Overlays authentic freight train graffiti onto **every car in Railroader 0.6** — without changing the car's livery, paint scheme, or custom colors. Works seamlessly over vanilla liveries, Rio Grande Liveries, and modded rolling stock.
 
 ## Features
