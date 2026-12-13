@@ -44,3 +44,9 @@ Overlays authentic freight train graffiti onto **every car in Railroader 0.6** â
 ## Install
 
 Requires **Preferences > Features > Experimental > Allow Unsafe DLL Mods**. Unzip into `Documents/Railroader/Mods`, restart, and enable **Graffiti** under Mods.
+
+## Changelog
+
+### 0.4.1 (2026-12-12)
+
+- The Auto / Manual Settings tab now ends with a pointer to RailroaderMods.com for other mods.

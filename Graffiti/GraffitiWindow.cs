@@ -587,6 +587,8 @@ namespace Graffiti
                     });
                 });
             });
+
+            scroll.AddLabel("<size=90%>Find other great mods at RailroaderMods.com</size>");
         }
 
         private static void OpenCustomFolder()
